@@ -12,7 +12,7 @@ jobs:
   check_official_bulletins:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
       - name: Actualizar marca de verificación de boletines oficiales
         run: |
           node -e '
