@@ -35,6 +35,7 @@ interface AppPreferencesState {
   }) => void;
   clearGithubGistConfig: () => void;
   registerStudyActivityToday: () => void;
+  resetStudyStreak: () => void;
 }
 
 export const useAppStore = create<AppPreferencesState>()(
@@ -82,6 +83,7 @@ export const useAppStore = create<AppPreferencesState>()(
           githubGistIdLocal: '',
           lastGistSyncAt: null,
         }),
+      resetStudyStreak: () => set({ studyStreakDays: 0, lastStudyDay: null }),
       registerStudyActivityToday: () => {
         const today = new Date().toISOString().slice(0, 10);
         const last = get().lastStudyDay;

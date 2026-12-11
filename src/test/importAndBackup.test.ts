@@ -186,4 +186,56 @@ describe('OpoSAS TCAE — Importador CSV/JSON con Zod, Auditoría de Calidad y B
     expect(pushedBody).toContain('exam-mobile-1');
     expect(pushedBody).toContain('exam-pc-1');
   });
+
+  it('genera código aleatorio de 5 dígitos y borra todos los avances de estudio con resetAllStudyProgress', async () => {
+    const { generateRandomConfirmationCode, resetAllStudyProgress } = await import(
+      '../services/resetService'
+    );
+
+    const code = generateRandomConfirmationCode();
+    expect(code).toMatch(/^\d{5}$/);
+
+    // Seed fake study progress, exam attempt, highlight and reviewed flashcard
+    await db.topicProgress.put({
+      topicId: 1,
+      status: 'dominado',
+      lastStudiedAt: '2026-12-11T10:00:00.000Z',
+      readCount: 5,
+    });
+    await db.highlights.put({
+      id: 'hl-1',
+      topicId: 1,
+      epigraphId: 'T01-EP1',
+      color: 'yellow',
+      selectedText: 'Art. 43 CE',
+      note: 'Importante',
+      pinnedToDashboard: true,
+      createdAt: '2026-12-11T10:05:00.000Z',
+    });
+    await db.flashcards.put({
+      id: 'fc-custom',
+      topicId: 1,
+      epigraphId: 'T01-EP1',
+      category: 'legislacion',
+      front: 'Pregunta',
+      back: 'Respuesta',
+      origin: 'importado_usuario',
+      intervalDays: 21,
+      easeFactor: 2.7,
+      repetitions: 4,
+      nextReviewDate: '2027-01-01T00:00:00.000Z',
+    });
+
+    const summary = await resetAllStudyProgress({ factoryWipeCustomContent: false });
+    expect(summary.topicsCleared).toBe(1);
+    expect(summary.highlightsCleared).toBe(1);
+    expect(await db.topicProgress.count()).toBe(0);
+    expect(await db.highlights.count()).toBe(0);
+    expect(await db.examAttempts.count()).toBe(0);
+
+    // Custom flashcard preserved, but SM-2 progress reset back to repetitions=0, intervalDays=1
+    const resetCard = await db.flashcards.get('fc-custom');
+    expect(resetCard?.repetitions).toBe(0);
+    expect(resetCard?.intervalDays).toBe(1);
+  });
 });

@@ -2,6 +2,40 @@
 @tailwind components;
 @tailwind utilities;
 
+/* Base & Dark Mode Color Scheme Enforcement */
+html.dark {
+  color-scheme: dark;
+  background-color: #020617;
+  color: #f1f5f9;
+}
+
+/* Guarantee native form controls & dropdown options are always legible in Dark Mode */
+html.dark input,
+html.dark select,
+html.dark textarea {
+  color: #f8fafc;
+}
+
+html.dark select option {
+  background-color: #0f172a;
+  color: #f8fafc;
+}
+
+/* Syllabus Rich HTML Prose Styling (Light & Dark High-Contrast) */
+.prose-oposas {
+  color: inherit;
+}
+
+.prose-oposas p,
+.prose-oposas li {
+  color: inherit;
+}
+
+.prose-oposas strong {
+  font-weight: 700;
+  color: inherit;
+}
+
 .prose-oposas h4 {
   font-weight: 800;
   font-size: 1.05rem;
@@ -10,8 +44,42 @@
   color: #065f46;
 }
 
+html.dark .prose-oposas h4,
 .dark .prose-oposas h4 {
   color: #34d399;
+}
+
+html.dark .prose-oposas strong,
+.dark .prose-oposas strong {
+  color: #ffffff;
+}
+
+/* High-contrast dark overrides for light badges & alert boxes inside content */
+html.dark .bg-emerald-100.text-emerald-900 {
+  background-color: rgba(6, 95, 70, 0.55) !important;
+  color: #a7f3d0 !important;
+}
+
+html.dark .bg-amber-100.text-amber-900 {
+  background-color: rgba(146, 64, 14, 0.55) !important;
+  color: #fde68a !important;
+}
+
+html.dark .bg-rose-100.text-rose-900,
+html.dark .bg-rose-100.text-rose-800,
+html.dark .bg-rose-100.text-rose-950 {
+  background-color: rgba(159, 18, 57, 0.55) !important;
+  color: #fecdd3 !important;
+}
+
+html.dark .bg-indigo-100.text-indigo-900 {
+  background-color: rgba(55, 48, 163, 0.55) !important;
+  color: #c7d2fe !important;
+}
+
+html.dark .bg-sky-100.text-sky-900 {
+  background-color: rgba(7, 89, 133, 0.55) !important;
+  color: #bae6fd !important;
 }
 
 .prose-oposas ul {
@@ -32,11 +100,110 @@
   margin-bottom: 0.3rem;
 }
 
+/* ==========================================================================
+   THEME SKIN: ACADEMIA MODERNA (Online LMS Campus Identity)
+   Transforms palette to Indigo/Violet & Amber, softer 3xl cards, elevated shadows
+   ========================================================================== */
+[data-theme="academia"] {
+  background-color: #f3f1ff;
+  color: #1e1b4b;
+}
+
+[data-theme="academia"] .prose-oposas h4 {
+  color: #4338ca;
+}
+
+[data-theme="academia"] main .rounded-2xl {
+  border-radius: 1.35rem;
+  box-shadow: 0 8px 24px -6px rgba(67, 56, 202, 0.08), 0 2px 6px -2px rgba(67, 56, 202, 0.04);
+}
+
+[data-theme="academia"] main .bg-emerald-700,
+[data-theme="academia"] main .bg-emerald-600 {
+  background-color: #4f46e5 !important;
+}
+
+[data-theme="academia"] main .hover\:bg-emerald-800:hover,
+[data-theme="academia"] main .hover\:bg-emerald-700:hover {
+  background-color: #4338ca !important;
+}
+
+[data-theme="academia"] main .bg-emerald-800,
+[data-theme="academia"] main .bg-emerald-900 {
+  background-color: #312e81 !important;
+}
+
+[data-theme="academia"] main .text-emerald-700,
+[data-theme="academia"] main .text-emerald-800,
+[data-theme="academia"] main .text-emerald-600 {
+  color: #4338ca !important;
+}
+
+[data-theme="academia"] main .border-emerald-600,
+[data-theme="academia"] main .border-emerald-700,
+[data-theme="academia"] main .hover\:border-emerald-500:hover {
+  border-color: #4f46e5 !important;
+}
+
+[data-theme="academia"] main .bg-emerald-100 {
+  background-color: #e0e7ff !important;
+  color: #312e81 !important;
+}
+
+[data-theme="academia"] main .bg-emerald-50 {
+  background-color: #eef2ff !important;
+}
+
+/* ==========================================================================
+   THEME SKIN: MINIMALISTA EDITORIAL (Paper & Ink Distraction-Free Reader)
+   Warm ivory paper, pure black ink buttons, serif headings, crisp hairlines
+   ========================================================================== */
+[data-theme="minimalista"] {
+  background-color: #fafaf7;
+  color: #171717;
+}
+
+[data-theme="minimalista"] h1,
+[data-theme="minimalista"] h2,
+[data-theme="minimalista"] .prose-oposas h4 {
+  font-family: Georgia, Cambria, "Times New Roman", Times, serif;
+  letter-spacing: -0.01em;
+  color: #111111;
+}
+
+[data-theme="minimalista"] main .rounded-2xl,
+[data-theme="minimalista"] main .rounded-xl {
+  border-radius: 0.5rem;
+  box-shadow: none !important;
+}
+
+[data-theme="minimalista"] main .bg-emerald-700,
+[data-theme="minimalista"] main .bg-emerald-600,
+[data-theme="minimalista"] main .bg-indigo-600 {
+  background-color: #171717 !important;
+  color: #ffffff !important;
+}
+
+[data-theme="minimalista"] main .hover\:bg-emerald-800:hover {
+  background-color: #262626 !important;
+}
+
+[data-theme="minimalista"] main .bg-emerald-800,
+[data-theme="minimalista"] main .bg-emerald-900 {
+  background-color: #262626 !important;
+}
+
+[data-theme="minimalista"] main .text-emerald-700,
+[data-theme="minimalista"] main .text-emerald-800,
+[data-theme="minimalista"] main .text-emerald-600 {
+  color: #171717 !important;
+}
+
 @media print {
   .no-print {
     display: none !important;
   }
-  body {
+  body, html {
     background: #ffffff !important;
     color: #000000 !important;
   }

@@ -26,6 +26,7 @@ import { findExistingOpoSASGist, syncTwoWayWithGist } from '../services/gistSync
 import { db } from '../db/database';
 import { CATALOG_29_TOPICS } from '../data/catalog29';
 import { createFullBackup, validateAndRestoreBackup } from '../services/backupService';
+import { ResetProgressModal } from '../components/ResetProgressModal';
 import {
   generateQuestionCSVTemplate,
   parseAndValidateQuestionsCSV,
@@ -70,6 +71,7 @@ export const LibraryAdminPage: React.FC = () => {
   const [tokenDraft, setTokenDraft] = useState(githubGistTokenLocal);
   const [gistIdDraft, setGistIdDraft] = useState(githubGistIdLocal);
   const [gistBusy, setGistBusy] = useState(false);
+  const [resetModalOpen, setResetModalOpen] = useState(false);
 
   useEffect(() => {
     const t = searchParams.get('tab') as AdminTab | null;
@@ -995,6 +997,22 @@ Correcta: C`}
               <input type="file" accept=".json" onChange={handleImportBackup} className="hidden" />
             </label>
           </div>
+
+          <div className="mt-6 pt-5 border-t border-rose-200 dark:border-rose-900/60 space-y-2">
+            <h3 className="font-extrabold text-sm text-rose-700 dark:text-rose-400">
+              Zona de Peligro · Poner Preparación a Cero
+            </h3>
+            <p className="text-xs opacity-80">
+              Si quieres empezar una nueva vuelta limpia borrando todos tus resultados de test, mapa de calor, subrayados y estado de los temas (protegido mediante código numérico aleatorio):
+            </p>
+            <button
+              type="button"
+              onClick={() => setResetModalOpen(true)}
+              className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-rose-600 text-white text-xs font-extrabold hover:bg-rose-700 transition"
+            >
+              <RotateCcw className="w-4 h-4" /> Reiniciar Todos los Avances de Estudio...
+            </button>
+          </div>
         </div>
       )}
 
@@ -1137,6 +1155,15 @@ Correcta: C`}
         </div>
       )}
 
+      <ResetProgressModal
+        isOpen={resetModalOpen}
+        onClose={() => setResetModalOpen(false)}
+        onResetComplete={(s) =>
+          setStatusMsg(
+            `Preparación reiniciada con éxito: ${s.examsCleared} exámenes, ${s.topicsCleared} temas y ${s.highlightsCleared} notas borradas.`
+          )
+        }
+      />
     </div>
   );
 };

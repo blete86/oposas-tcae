@@ -372,8 +372,8 @@ export const ClinicalCasesPage: React.FC = () => {
               <div
                 className={`p-4 rounded-xl text-xs md:text-sm ${
                   isProcSolved
-                    ? 'bg-emerald-100 text-emerald-950 border border-emerald-400'
-                    : 'bg-amber-50 text-amber-950 border border-amber-300'
+                    ? 'bg-emerald-100 text-emerald-950 border border-emerald-400 dark:bg-emerald-950/70 dark:text-emerald-100 dark:border-emerald-600'
+                    : 'bg-amber-50 text-amber-950 border border-amber-300 dark:bg-amber-950/70 dark:text-amber-100 dark:border-amber-600'
                 }`}
               >
                 <div className="font-extrabold flex items-center gap-1.5">

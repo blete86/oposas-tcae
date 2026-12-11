@@ -1,4 +1,4 @@
-import React, { useMemo } from 'react';
+import React, { useMemo, useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { useLiveQuery } from 'dexie-react-hooks';
 import {
@@ -21,14 +21,19 @@ import {
   ArrowRight,
   Layers,
   Play,
+  GraduationCap,
+  RotateCcw,
+  Stethoscope,
 } from 'lucide-react';
 import { db } from '../db/database';
 import { CATALOG_29_TOPICS } from '../data/catalog29';
 import { useAppStore } from '../store/useAppStore';
+import { ResetProgressModal } from '../components/ResetProgressModal';
 
 export const DashboardPage: React.FC = () => {
   const navigate = useNavigate();
-  const { cutoffScore100, targetExamDate, studyStreakDays } = useAppStore();
+  const { cutoffScore100, targetExamDate, studyStreakDays, themeMode } = useAppStore();
+  const [resetOpen, setResetOpen] = useState(false);
 
   const attempts = useLiveQuery(() => db.examAttempts.orderBy('date').toArray(), []) || [];
   const topicProgress = useLiveQuery(() => db.topicProgress.toArray(), []) || [];
@@ -92,69 +97,187 @@ export const DashboardPage: React.FC = () => {
     corte: cutoffScore100,
   }));
 
+  const isDark = themeMode === 'oscuro';
+  const isAcademia = themeMode === 'academia';
+  const isMinimal = themeMode === 'minimalista';
+
   return (
     <div className="space-y-6">
-      {/* Hero Banner */}
-      <div className="rounded-2xl bg-gradient-to-r from-emerald-800 via-emerald-700 to-teal-700 text-white p-6 shadow-md flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4">
-        <div>
-          <span className="text-xs font-bold uppercase tracking-wider bg-white/15 px-3 py-1 rounded-full">
-            Servicio Andaluz de Salud · OEP TCAE Andalucía
-          </span>
-          <h1 className="text-2xl md:text-3xl font-extrabold mt-2">
-            Panel de Alto Rendimiento del Opositor
-          </h1>
-          <p className="text-emerald-100 text-sm mt-1 max-w-2xl">
-            Entrenamiento adaptado al BOJA n.º 153 (29 temas) y cuestionario oficial SAS sobre 100 puntos. Tus datos y apuntes privados viven únicamente en este dispositivo.
-          </p>
+      {/* Theme-Adaptive Hero / Header Section */}
+      {isAcademia ? (
+        <div className="rounded-3xl bg-gradient-to-br from-indigo-700 via-violet-700 to-purple-800 text-white p-6 md:p-8 shadow-xl space-y-5">
+          <div className="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4">
+            <div className="space-y-2">
+              <span className="inline-flex items-center gap-1.5 text-xs font-extrabold uppercase tracking-wider bg-amber-400 text-indigo-950 px-3 py-1 rounded-full">
+                <GraduationCap className="w-4 h-4" /> Campus Virtual · Curso OEP TCAE Andalucía
+              </span>
+              <h1 className="text-2xl md:text-3xl font-black">
+                Bienvenido/a a tu Aula de Alto Rendimiento
+              </h1>
+              <p className="text-indigo-100 text-xs md:text-sm max-w-2xl">
+                Itinerario guiado sobre los 29 temas oficiales del BOJA n.º 153: estudia las videoláminas y esquemas, entrena en el simulador oficial 75+3 y consolida tu memoria con repetición espaciada.
+              </p>
+            </div>
+            <div className="flex flex-wrap gap-2.5">
+              <button
+                onClick={() => navigate('/temario')}
+                className="inline-flex items-center gap-2 px-4 py-2.5 rounded-2xl bg-amber-400 text-indigo-950 font-black text-xs md:text-sm shadow hover:bg-amber-300 transition"
+              >
+                <BookOpen className="w-4 h-4" /> Entrar a las Aulas (29 Temas)
+              </button>
+              <button
+                onClick={() => navigate('/entrenamiento')}
+                className="inline-flex items-center gap-2 px-4 py-2.5 rounded-2xl bg-white text-indigo-950 font-extrabold text-xs md:text-sm shadow hover:bg-indigo-50 transition"
+              >
+                <Play className="w-4 h-4" /> Lanzar Simulacro SAS
+              </button>
+            </div>
+          </div>
+
+          {/* Academy Quick Modules Strip */}
+          <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-2 border-t border-white/15 text-xs">
+            <button
+              onClick={() => navigate('/supuestos')}
+              className="p-3 rounded-2xl bg-white/10 hover:bg-white/20 text-left transition flex items-center gap-2.5"
+            >
+              <Stethoscope className="w-5 h-5 text-amber-300 shrink-0" />
+              <div>
+                <div className="font-extrabold">Taller Práctico</div>
+                <div className="text-[11px] text-indigo-200">7 Casos Clínicos SAS</div>
+              </div>
+            </button>
+            <button
+              onClick={() => navigate('/tarjetas')}
+              className="p-3 rounded-2xl bg-white/10 hover:bg-white/20 text-left transition flex items-center gap-2.5"
+            >
+              <Layers className="w-5 h-5 text-emerald-300 shrink-0" />
+              <div>
+                <div className="font-extrabold">Mazo SM-2</div>
+                <div className="text-[11px] text-indigo-200">{dueFlashcards} tarjetas hoy</div>
+              </div>
+            </button>
+            <button
+              onClick={() => navigate('/planificador')}
+              className="p-3 rounded-2xl bg-white/10 hover:bg-white/20 text-left transition flex items-center gap-2.5"
+            >
+              <Calendar className="w-5 h-5 text-sky-300 shrink-0" />
+              <div>
+                <div className="font-extrabold">Calendario</div>
+                <div className="text-[11px] text-indigo-200">Faltan {daysUntilExam} días</div>
+              </div>
+            </button>
+            <button
+              onClick={() => setResetOpen(true)}
+              className="p-3 rounded-2xl bg-rose-500/25 hover:bg-rose-500/40 border border-rose-300/30 text-left transition flex items-center gap-2.5"
+            >
+              <RotateCcw className="w-5 h-5 text-rose-200 shrink-0" />
+              <div>
+                <div className="font-extrabold">Nueva Vuelta</div>
+                <div className="text-[11px] text-rose-100">Resetear avances</div>
+              </div>
+            </button>
+          </div>
         </div>
-        <div className="flex flex-wrap gap-3">
-          <button
-            onClick={() => navigate('/entrenamiento')}
-            className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-white text-emerald-900 font-bold text-sm shadow hover:bg-emerald-50 transition"
-          >
-            <Play className="w-4 h-4" /> Configurar Test / Simulacro
-          </button>
-          <button
-            onClick={() => navigate('/temario')}
-            className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-emerald-950/40 border border-white/25 text-white font-semibold text-sm hover:bg-emerald-950/60 transition"
-          >
-            <BookOpen className="w-4 h-4" /> Estudiar Temario
-          </button>
+      ) : isMinimal ? (
+        <div className="pb-5 border-b border-neutral-300 flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+          <div>
+            <div className="text-xs uppercase tracking-widest text-neutral-500 font-semibold">
+              Servicio Andaluz de Salud · BOJA n.º 153
+            </div>
+            <h1 className="text-2xl md:text-3xl font-bold mt-1">
+              Resumen de Preparación TCAE
+            </h1>
+          </div>
+          <div className="flex flex-wrap gap-2">
+            <button
+              onClick={() => navigate('/temario')}
+              className="px-4 py-2 rounded border border-neutral-900 bg-neutral-900 text-white text-xs font-semibold"
+            >
+              Abrir Temario
+            </button>
+            <button
+              onClick={() => navigate('/entrenamiento')}
+              className="px-4 py-2 rounded border border-neutral-400 bg-white text-neutral-900 text-xs font-semibold hover:bg-neutral-100"
+            >
+              Hacer Test
+            </button>
+            <button
+              onClick={() => setResetOpen(true)}
+              className="px-3 py-2 rounded border border-rose-300 text-rose-700 text-xs font-semibold hover:bg-rose-50 inline-flex items-center gap-1"
+            >
+              <RotateCcw className="w-3.5 h-3.5" /> Resetear
+            </button>
+          </div>
         </div>
-      </div>
+      ) : (
+        <div className="rounded-2xl bg-gradient-to-r from-emerald-800 via-emerald-700 to-teal-700 text-white p-6 shadow-md flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4">
+          <div>
+            <span className="text-xs font-bold uppercase tracking-wider bg-white/15 px-3 py-1 rounded-full">
+              Servicio Andaluz de Salud · OEP TCAE Andalucía
+            </span>
+            <h1 className="text-2xl md:text-3xl font-extrabold mt-2">
+              Panel de Alto Rendimiento del Opositor
+            </h1>
+            <p className="text-emerald-100 text-sm mt-1 max-w-2xl">
+              Entrenamiento adaptado al BOJA n.º 153 (29 temas) y cuestionario oficial SAS sobre 100 puntos. Tus datos y apuntes privados viven localmente en tu dispositivo.
+            </p>
+          </div>
+          <div className="flex flex-wrap gap-2.5">
+            <button
+              onClick={() => navigate('/entrenamiento')}
+              className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-white text-emerald-950 font-bold text-sm shadow hover:bg-emerald-50 transition"
+            >
+              <Play className="w-4 h-4" /> Configurar Test / Simulacro
+            </button>
+            <button
+              onClick={() => navigate('/temario')}
+              className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-emerald-950/40 border border-white/25 text-white font-semibold text-sm hover:bg-emerald-950/60 transition"
+            >
+              <BookOpen className="w-4 h-4" /> Estudiar Temario
+            </button>
+            <button
+              onClick={() => setResetOpen(true)}
+              className="inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-xl bg-rose-600/90 hover:bg-rose-600 text-white font-bold text-xs shadow transition"
+              title="Borrar todos los avances de estudio"
+            >
+              <RotateCcw className="w-4 h-4" /> Reset Avances
+            </button>
+          </div>
+        </div>
+      )}
 
       {/* KPI Metrics Grid */}
       <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
         <div className="p-4 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm">
-          <div className="flex items-center justify-between text-xs font-semibold opacity-70">
+          <div className="flex items-center justify-between text-xs font-semibold text-slate-600 dark:text-slate-400">
             <span>NOTA MEDIA SAS (0-100)</span>
-            <Award className="w-4 h-4 text-emerald-600" />
+            <Award className="w-4 h-4 text-emerald-600 dark:text-emerald-400" />
           </div>
           <div className="text-2xl md:text-3xl font-extrabold mt-2">
             {attempts.length ? `${avgScore100} pts` : '—'}
           </div>
-          <div className="text-xs opacity-75 mt-1">
+          <div className="text-xs text-slate-600 dark:text-slate-400 mt-1">
             Corte objetivo: {cutoffScore100} pts ({attempts.length} test realizados)
           </div>
         </div>
 
         <div className="p-4 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm">
-          <div className="flex items-center justify-between text-xs font-semibold opacity-70">
+          <div className="flex items-center justify-between text-xs font-semibold text-slate-600 dark:text-slate-400">
             <span>TEMARIO BOJA (29 TEMAS)</span>
-            <CheckCircle2 className="w-4 h-4 text-sky-600" />
+            <CheckCircle2 className="w-4 h-4 text-sky-600 dark:text-sky-400" />
           </div>
           <div className="text-2xl md:text-3xl font-extrabold mt-2">
             {studiedTopicsCount} / 29
           </div>
-          <div className="text-xs opacity-75 mt-1">
+          <div className="text-xs text-slate-600 dark:text-slate-400 mt-1">
             {CATALOG_29_TOPICS.filter((t) => t.hasFullContent).length} temas desarrollados + catálogo BOJA
           </div>
         </div>
 
         <div className="p-4 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm">
-          <div className="flex items-center justify-between text-xs font-semibold opacity-70">
+          <div className="flex items-center justify-between text-xs font-semibold text-slate-600 dark:text-slate-400">
             <span>TARJETAS HOY (SM-2)</span>
-            <Layers className="w-4 h-4 text-indigo-600" />
+            <Layers className="w-4 h-4 text-indigo-600 dark:text-indigo-400" />
           </div>
           <div className="text-2xl md:text-3xl font-extrabold mt-2">{dueFlashcards}</div>
           <Link to="/tarjetas" className="text-xs text-emerald-700 dark:text-emerald-400 font-semibold mt-1 inline-block">
@@ -163,12 +286,12 @@ export const DashboardPage: React.FC = () => {
         </div>
 
         <div className="p-4 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm">
-          <div className="flex items-center justify-between text-xs font-semibold opacity-70">
+          <div className="flex items-center justify-between text-xs font-semibold text-slate-600 dark:text-slate-400">
             <span>CUENTA ATRÁS & RACHA</span>
             <Flame className="w-4 h-4 text-amber-500" />
           </div>
           <div className="text-2xl md:text-3xl font-extrabold mt-2">{daysUntilExam} días</div>
-          <div className="text-xs opacity-75 mt-1 inline-flex items-center gap-1">
+          <div className="text-xs text-slate-600 dark:text-slate-400 mt-1 inline-flex items-center gap-1">
             <Calendar className="w-3.5 h-3.5" /> Racha: {studyStreakDays} día(s) seguidos
           </div>
         </div>
@@ -181,21 +304,21 @@ export const DashboardPage: React.FC = () => {
           <div className="flex items-center justify-between">
             <div>
               <h2 className="font-bold text-lg flex items-center gap-2">
-                <AlertTriangle className="w-5 h-5 text-rose-600" />
+                <AlertTriangle className="w-5 h-5 text-rose-600 dark:text-rose-400" />
                 Mapa de Calor: Epígrafes con más Fallos y Falsos Aciertos
               </h2>
-              <p className="text-xs opacity-75">
+              <p className="text-xs text-slate-600 dark:text-slate-400">
                 Detecta automáticamente tanto tus errores directos como las preguntas acertadas por azar o duda.
               </p>
             </div>
           </div>
 
           {weakEpigraphs.length === 0 ? (
-            <div className="p-4 rounded-xl bg-emerald-50 dark:bg-emerald-950/40 border border-emerald-200 dark:border-emerald-900 text-sm">
-              <p className="font-semibold text-emerald-900 dark:text-emerald-200">
+            <div className="p-4 rounded-xl bg-emerald-50 dark:bg-emerald-950/50 border border-emerald-200 dark:border-emerald-800 text-sm text-emerald-950 dark:text-emerald-100">
+              <p className="font-semibold">
                 Propuesta inteligente de estudio para empezar hoy:
               </p>
-              <ul className="mt-2 space-y-1.5 text-xs md:text-sm opacity-90">
+              <ul className="mt-2 space-y-1.5 text-xs md:text-sm">
                 <li>• 1. Estudia el <strong>Tema 15 (IRAS, Lavado de Manos y EPIs)</strong> o el <strong>Tema 1 (Constitución y Art. 43 Salud)</strong> con sus láminas de Visual Thinking.</li>
                 <li>• 2. Realiza tu primer test marcando tu nivel de confianza (Seguro / Duda / Azar) para activar el Mapa de Calor quirúrgico.</li>
               </ul>
@@ -207,7 +330,7 @@ export const DashboardPage: React.FC = () => {
                 return (
                   <div
                     key={item.epigraphId}
-                    className="p-3.5 rounded-xl border border-rose-200 dark:border-rose-900/60 bg-rose-50/60 dark:bg-rose-950/20 flex flex-wrap items-center justify-between gap-3"
+                    className="p-3.5 rounded-xl border border-rose-200 dark:border-rose-800 bg-rose-50/70 dark:bg-rose-950/35 flex flex-wrap items-center justify-between gap-3"
                   >
                     <div>
                       <div className="flex items-center gap-2">
@@ -218,7 +341,7 @@ export const DashboardPage: React.FC = () => {
                           {topic ? topic.title : `Tema ${item.topicId}`}
                         </span>
                       </div>
-                      <div className="text-xs opacity-80 mt-1">
+                      <div className="text-xs text-slate-700 dark:text-slate-300 mt-1">
                         Fallos reales: <strong>{item.wrong}</strong> · Aciertos con duda/azar:{' '}
                         <strong>{item.falseHits}</strong> (de {item.total} intentos)
                       </div>
@@ -243,15 +366,30 @@ export const DashboardPage: React.FC = () => {
                 <ResponsiveContainer width="100%" height="100%">
                   <AreaChart data={chartData}>
                     <CartesianGrid strokeDasharray="3 3" opacity={0.25} />
-                    <XAxis dataKey="name" fontSize={12} />
-                    <YAxis domain={[0, 100]} fontSize={12} />
-                    <Tooltip />
+                    <XAxis
+                      dataKey="name"
+                      fontSize={12}
+                      stroke={isDark ? '#94a3b8' : '#475569'}
+                    />
+                    <YAxis
+                      domain={[0, 100]}
+                      fontSize={12}
+                      stroke={isDark ? '#94a3b8' : '#475569'}
+                    />
+                    <Tooltip
+                      contentStyle={{
+                        backgroundColor: isDark ? '#0f172a' : '#ffffff',
+                        color: isDark ? '#f8fafc' : '#0f172a',
+                        borderColor: isDark ? '#334155' : '#cbd5e1',
+                        borderRadius: '12px',
+                      }}
+                    />
                     <Area
                       type="monotone"
                       dataKey="notaSAS"
                       name="Nota SAS (sobre 100)"
-                      stroke="#059669"
-                      fill="#10b981"
+                      stroke={isAcademia ? '#4f46e5' : '#059669'}
+                      fill={isAcademia ? '#6366f1' : '#10b981'}
                       fillOpacity={0.25}
                       strokeWidth={2.5}
                     />
@@ -269,9 +407,9 @@ export const DashboardPage: React.FC = () => {
             Mis Post-its y Subrayados Fijados
           </h2>
           {pinnedNotes.length === 0 ? (
-            <div className="p-4 rounded-xl bg-amber-50/70 dark:bg-amber-950/20 border border-amber-200 dark:border-amber-900/50 text-xs space-y-2">
+            <div className="p-4 rounded-xl bg-amber-50/80 dark:bg-amber-950/35 border border-amber-200 dark:border-amber-800/70 text-xs text-amber-950 dark:text-amber-100 space-y-2">
               <p className="font-semibold">Aún no has fijado ningún post-it.</p>
-              <p className="opacity-80">
+              <p className="opacity-90">
                 Selecciona cualquier frase mientras estudias un tema en el visor para subrayarla en amarillo, verde o rosa, convertirla en tarjeta o fijarla aquí.
               </p>
             </div>
@@ -280,7 +418,7 @@ export const DashboardPage: React.FC = () => {
               {pinnedNotes.map((note) => (
                 <div
                   key={note.id}
-                  className="p-3 rounded-xl border-l-4 border-amber-500 bg-amber-50/80 dark:bg-slate-800 text-xs space-y-1"
+                  className="p-3 rounded-xl border-l-4 border-amber-500 bg-amber-50/90 dark:bg-slate-800 text-slate-900 dark:text-slate-100 text-xs space-y-1"
                 >
                   <div className="font-bold text-amber-900 dark:text-amber-300 flex justify-between">
                     <span>{note.epigraphId}</span>
@@ -289,13 +427,15 @@ export const DashboardPage: React.FC = () => {
                     </Link>
                   </div>
                   <p className="italic font-medium">“{note.selectedText}”</p>
-                  {note.note && <p className="opacity-85 pt-1">{note.note}</p>}
+                  {note.note && <p className="opacity-90 pt-1">{note.note}</p>}
                 </div>
               ))}
             </div>
           )}
         </div>
       </div>
+
+      <ResetProgressModal isOpen={resetOpen} onClose={() => setResetOpen(false)} />
     </div>
   );
 };

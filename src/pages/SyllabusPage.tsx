@@ -310,9 +310,12 @@ export const SyllabusPage: React.FC = () => {
   ];
 
   const colorMap: Record<HighlightColor, string> = {
-    yellow: 'bg-yellow-100 border-yellow-400 text-yellow-950',
-    green: 'bg-emerald-100 border-emerald-500 text-emerald-950',
-    pink: 'bg-pink-100 border-pink-400 text-pink-950',
+    yellow:
+      'bg-yellow-100 border-yellow-400 text-yellow-950 dark:bg-yellow-950/60 dark:border-yellow-500 dark:text-yellow-100',
+    green:
+      'bg-emerald-100 border-emerald-500 text-emerald-950 dark:bg-emerald-950/60 dark:border-emerald-400 dark:text-emerald-100',
+    pink:
+      'bg-pink-100 border-pink-400 text-pink-950 dark:bg-pink-950/60 dark:border-pink-400 dark:text-pink-100',
   };
 
   return (
