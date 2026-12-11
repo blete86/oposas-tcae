@@ -1,0 +1,147 @@
+{
+  "id": 16,
+  "code": "T16",
+  "title": "Gestión de residuos sanitarios en el SSPA: clasificación, envases, transporte, eliminación y funciones del TCAE",
+  "block": "especifico",
+  "version": "1.1.0",
+  "lastReviewed": "2026-12-10",
+  "status": "validado",
+  "sources": [
+    "Plan de Gestión de Residuos del Servicio Andaluz de Salud (SAS)",
+    "Decreto 73/2012, Reglamento de Residuos de Andalucía y Ley 7/2022 de residuos",
+    "Protocolos de Manejo Seguro de Citostáticos del SSPA / INSST"
+  ],
+  "objectives": [
+    "Dominar la clasificación oficial de residuos del SAS en sus 5 Grupos (I, II, IIIA, IIIB, IV y V) y su código cromático propio (Grupo II bolsa marrón, Grupo IIIA contenedor verde/amarillo, Grupo IIIB citostáticos contenedor rojo).",
+    "Memorizar la regla de los >100 ml de sangre líquida, el llenado máximo al 75-80 % y los plazos de almacén final (72 h sin frío / 7 días refrigerado <=4 ºC).",
+    "Aplicar el protocolo exacto ante derrames biológicos y el Kit de Derrames de Citostáticos."
+  ],
+  "sections": [
+    {
+      "id": "T16-EP1",
+      "title": "T16-EP1: Clasificación Oficial en el Plan de Gestión de Residuos del SAS (Grupos I al V)",
+      "contentHtml": "<ul><li><strong>GRUPO I — Generales asimilables a urbanos (No peligrosos):</strong> Áreas no asistenciales (oficinas, despachos, cocina, cafetería, embalajes limpios, restos de comida de pacientes no infecciosos).</li><li><strong>GRUPO II — Sanitarios asimilables a urbanos (No peligrosos):</strong> Actividad asistencial sin riesgo infeccioso específico (gasas, vendajes, apósitos, yesos, pañales, guantes, sondas o bolsas de orina vacías de pacientes no infecciosos).</li><li><strong>GRUPO IIIA — Peligrosos Sanitarios (Biosanitarios infecciosos y Cortopunzantes):</strong> 1) <strong>TODOS los objetos cortantes y punzantes</strong> (agujas, bisturíes, lancetas, capilares, hayan estado o no con pacientes infecciosos); 2) Residuos de enfermedades infecciosas graves transmisibles (tuberculosis activa, fiebres hemorrágicas, cólera, brucelosis, difteria, Creutzfeldt-Jakob...); 3) Cultivos microbiológicos y vacunas vivas/atenuadas; 4) <strong>Sangre y hemoderivados en forma líquida en recipientes en cantidades &gt; 100 ml</strong>; 5) Restos anatómicos de pequeña entidad.</li><li><strong>GRUPO IIIB — Residuos Químicos y Citostáticos Sanitarios:</strong> Restos de medicamentos <strong>citostáticos/citotóxicos</strong> y todo material en contacto con ellos, más residuos químicos peligrosos (formol, xilol, líquidos radiológicos, glutaraldehído, mercurio, fármacos caducados).</li><li><strong>GRUPO IV — Residuos Radiactivos:</strong> Medicina Nuclear y Radioterapia; retirada y gestión <strong>competencia exclusiva de ENRESA</strong>.</li><li><strong>GRUPO V — Normativa singular:</strong> Restos anatómicos humanos de entidad suficiente (Reglamento de Policía Sanitaria Mortuoria), RAEE, baterías, escombros.</li></ul>",
+      "keyTrap": "En el Plan del SAS: 1) Citostáticos = Grupo IIIB en CONTENEDOR RÍGIDO ROJO. 2) Aguja usada en paciente sano = SIEMPRE Grupo IIIA (amarillo rígido). 3) Sangre líquida es Grupo IIIA cuando supera >100 ml en recipiente.",
+      "mnemonics": [
+        "I = Urbano (Negra) | II = Sanitario no peligroso (MARRÓN SAS) | IIIA = Biosanitario/Punzante (VERDE/AMARILLO) | IIIB = Citostático (ROJO) | IV = Radiactivo (ENRESA)."
+      ],
+      "normativeRefs": [
+        "Plan de Gestión de Residuos del SAS",
+        "Decreto 73/2012"
+      ]
+    },
+    {
+      "id": "T16-EP2",
+      "title": "T16-EP2: Código Oficial de Colores en el SAS y Normas Seguras de Llenado",
+      "contentHtml": "<ul><li><strong>Grupo I:</strong> <strong>Bolsa NEGRA</strong> + contenedores selectivos de reciclaje.</li><li><strong>Grupo II:</strong> <strong>Bolsa MARRÓN</strong> de galga reforzada sobre soporte con pedal.</li><li><strong>Grupo IIIA:</strong> <strong>Contenedor rígido VERDE</strong> (o bolsa roja de galga gruesa dentro de contenedor rígido) para biosanitarios voluminosos + <strong>Contenedor rígido AMARILLO</strong> imperforable para cortopunzantes (ambos con pictograma de <em>Riesgo Biológico</em>).</li><li><strong>Grupo IIIB (Citostáticos):</strong> <strong>Contenedor rígido ROJO</strong> hermético e inviolable con rótulo <em>«Citostáticos»</em>.</li><li><strong>Reglas de oro del TCAE:</strong> Segregación en origen, prohibido trasvasar o compactar bolsas, prohibido reencapuchar agujas y <strong>cerrar definitivamente envases al alcanzar el 75 % - 80 % de su capacidad</strong>.</li></ul>",
+      "tcaeRole": "Cerrar herméticamente los contenedores amarillos y rojos al llegar al 75-80 % de llenado, etiquetar unidad de origen y reponer sin forzar nunca la entrada de material.",
+      "keyTrap": "Muchos manuales nacionales dicen 'bolsa verde' para Grupo II y 'azul' para citostáticos; en el SAS el Grupo II es BOLSA MARRÓN, el contenedor VERDE es Grupo IIIA y el contenedor ROJO es Grupo IIIB (Citostáticos).",
+      "mnemonics": [
+        "Llenado máximo seguro = 75 % - 80 %."
+      ],
+      "normativeRefs": [
+        "Plan de Gestión de Residuos del SAS"
+      ]
+    },
+    {
+      "id": "T16-EP3",
+      "title": "T16-EP3: Almacenamiento, Plazos Máximos, Eliminación y Actuación ante Derrames",
+      "contentHtml": "<ul><li><strong>Plazos de almacenamiento:</strong> Intermedio en planta = máx. <strong>12-24 horas</strong>. Almacén final del centro para Grupo III = máximo <strong>72 horas</strong> a temperatura ambiente (ampliable hasta <strong>7 días si está refrigerado a &le; 4 °C</strong>).</li><li><strong>Tratamiento final:</strong> Grupo IIIA -> esterilización por autoclave + trituración o incineración (priones Creutzfeldt-Jakob: incineración obligatoria). Grupo IIIB Citostáticos -> <strong>incineración exclusiva a alta temperatura (1.000 °C - 1.200 °C)</strong>.</li><li><strong>Actuación ante derrames:</strong><ul><li><em>Sangre/fluidos:</em> Guantes, cubrir con celulosa absorbente, hipoclorito sódico (lejía 1:10 -> 5.000-10.000 ppm) 10 min, retirar a IIIA y lavar.</li><li><em>Citostáticos (Kit de Derrames):</em> Señalizar, bata impermeable, <strong>doble par de guantes</strong>, gafas estancas y respirador <strong>FFP3</strong>; recoger de fuera hacia dentro con paño absorbente seco si es líquido o <strong>humedecido si es polvo</strong> (para no levantar aerosoles), lavar 3 veces con agua y jabón neutro y desechar todo al <strong>contenedor rígido ROJO (IIIB)</strong>.</li></ul></li></ul>",
+      "keyTrap": "En derrame de polvo liofilizado citostático NUNCA barrer en seco: usar gasas/paños HUMEDECIDOS, doble guante y FFP3.",
+      "mnemonics": [
+        "Almacén final Grupo III: 72 h ambiente | 7 días a <=4 ºC. Citostáticos = Incineración >=1.000 ºC."
+      ],
+      "normativeRefs": [
+        "Protocolo Citostáticos SSPA"
+      ]
+    }
+  ],
+  "expressSummary": [
+    "Colores oficiales SAS: Grupo I = Bolsa negra/reciclaje | Grupo II = BOLSA MARRÓN | Grupo IIIA = Contenedor rígido VERDE (bolsa roja) y AMARILLO (cortopunzantes; sangre líquida >100 ml) | Grupo IIIB Citostáticos = Contenedor rígido ROJO | Grupo IV Radiactivos = ENRESA.",
+    "Límite de llenado de bolsas y contenedores rígidos: 75 %-80 %, sin compactar ni trasvasar. Prohibido reencapuchar agujas.",
+    "Almacenamiento final Grupo III: máx. 72 h a T.ª ambiente (hasta 7 días refrigerado a <=4 ºC).",
+    "Citostáticos (IIIB): Incineración a 1.000-1.200 ºC. Kit derrames: bata impermeable, doble guante, gafas y FFP3 (paño humedecido si es polvo)."
+  ],
+  "examRadar": [
+    {
+      "questionPattern": "Colores específicos de bolsas y contenedores en el SAS",
+      "whatTribunalAsks": "¿Dónde se deposita el Grupo II y dónde los citostáticos (Grupo IIIB) según el Plan del SAS?",
+      "classicTrap": "Contestar bolsa verde para Grupo II o contenedor azul para citostáticos.",
+      "goldenAnswer": "Grupo II en bolsa MARRÓN; Grupo IIIA en contenedor VERDE y AMARILLO; Grupo IIIB (citostáticos) en contenedor rígido ROJO.",
+      "frequencyTag": "Pregunta específica SAS muy repetida"
+    },
+    {
+      "questionPattern": "Sangre líquida > 100 ml y gestión por ENRESA",
+      "whatTribunalAsks": "¿A partir de qué volumen la sangre líquida en recipiente es Grupo IIIA y quién retira los radiactivos?",
+      "classicTrap": "Poner cualquier gasa con gotas de sangre como IIIA o 500 ml.",
+      "goldenAnswer": "Recipientes con > 100 ml de sangre/hemoderivados líquidos van a Grupo IIIA. Residuos radiactivos (Grupo IV): competencia exclusiva de ENRESA.",
+      "frequencyTag": "Frecuencia muy alta"
+    }
+  ],
+  "comparisonTables": [
+    {
+      "title": "Plan de Gestión de Residuos del SAS",
+      "headers": [
+        "Grupo",
+        "Contenido Clave",
+        "Envase SAS",
+        "Destino Final"
+      ],
+      "rows": [
+        [
+          "Grupo I",
+          "Oficinas, cocina, embalajes limpios",
+          "Bolsa NEGRA / Reciclaje",
+          "RSU / Reciclaje"
+        ],
+        [
+          "Grupo II",
+          "Curas, pañales, yesos, sondas NO infecciosos",
+          "Bolsa MARRÓN",
+          "RSU controlado"
+        ],
+        [
+          "Grupo IIIA",
+          "Cortopunzantes, infecciosos graves, sangre >100 ml",
+          "Rígido VERDE y AMARILLO",
+          "Autoclave + trituración / Incineración"
+        ],
+        [
+          "Grupo IIIB",
+          "Citostáticos y químicos peligrosos",
+          "Rígido ROJO ('Citostáticos')",
+          "Incineración 1.000-1.200 ºC"
+        ],
+        [
+          "Grupo IV",
+          "Material radiactivo",
+          "Contenedor blindado",
+          "ENRESA"
+        ]
+      ]
+    }
+  ],
+  "mindMap": {
+    "id": "mm-t16",
+    "label": "Tema 16: Residuos Sanitarios SAS",
+    "detail": "Llenado 75-80 % · Almacén 72h (7d <=4 ºC)",
+    "children": [
+      {
+        "id": "mm-t16-1",
+        "label": "No Peligrosos (I y II)",
+        "detail": "I Negra · II MARRÓN (asistencial no infeccioso)"
+      },
+      {
+        "id": "mm-t16-2",
+        "label": "Peligrosos (IIIA y IIIB)",
+        "detail": "IIIA Verde/Amarillo (punzantes, sangre >100ml) · IIIB ROJO Citostáticos (>=1000 ºC)"
+      },
+      {
+        "id": "mm-t16-3",
+        "label": "Radiactivos (IV)",
+        "detail": "Gestión exclusiva ENRESA"
+      }
+    ]
+  },
+  "visualThinkingType": "residuos_sas_colores"
+}

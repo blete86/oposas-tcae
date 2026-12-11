@@ -1,0 +1,129 @@
+{
+  "id": 11,
+  "code": "T11",
+  "title": "Sistemas de información en asistencia sanitaria: Diraya, Historia Digital de Salud y Base de Datos de Usuarios (BDU)",
+  "block": "especifico",
+  "version": "1.1.0",
+  "lastReviewed": "2026-12-10",
+  "status": "validado",
+  "sources": [
+    "Documentación funcional corporativa del Sistema Diraya (Servicio Andaluz de Salud / Subdirección TIC)",
+    "Ley 2/1998 de Salud de Andalucía (Historia de Salud Única) y Ley 41/2002 de Autonomía del Paciente",
+    "Decreto 204/1995 y normativa sobre Base de Datos de Usuarios (BDU) y Tarjeta Sanitaria Individual en Andalucía"
+  ],
+  "objectives": [
+    "Dominar el concepto de Diraya ('camino del conocimiento' en árabe), su objetivo de Historia Digital de Salud Única por ciudadano en el SSPA y la función exacta de cada uno de sus módulos (BDU, Estructura, MACO, Citación, Estación Clínica, Cuidados Azahar, Receta XXI, MPA, PDI).",
+    "Conocer la arquitectura de la Base de Datos de Usuarios (BDU) como columna vertebral de identificación en el SSPA y el significado del NUHSA (AN + 10 dígitos).",
+    "Aplicar las normas de confidencialidad, trazabilidad de accesos y funciones del TCAE en la Estación de Cuidados (Azahar)."
+  ],
+  "sections": [
+    {
+      "id": "T11-EP1",
+      "title": "T11-EP1: Arquitectura y Módulos Principales del Sistema Diraya",
+      "contentHtml": "<p><strong>Diraya</strong> (vocablo de origen árabe que significa <em>«conocimiento» o «camino del conocimiento»</em>) es el sistema integrado de información y gestión sanitaria del <strong>Sistema Sanitario Público de Andalucía (SSPA)</strong>. Su objetivo central es integrar toda la información sanitaria de cada ciudadano en una <strong>Historia Digital de Salud Única (HDS)</strong> accesible desde cualquier punto asistencial (Atención Primaria, Consultas Externas, Urgencias y Hospitalización) garantizando la continuidad asistencial.</p><h4>Módulos Principales de Diraya (¡Pregunta fija de relación en el SAS!)</h4><ul><li><strong>1. BDU (Base de Datos de Usuarios):</strong> Columna vertebral de identificación; asigna y custodia el <strong>NUHSA</strong> de cada usuario y su derecho a prestaciones/médico asignado.</li><li><strong>2. Módulo de Estructura / Unidades y Ubicación:</strong> Define el catálogo físico y funcional de centros, servicios, unidades de gestión clínica, agendas y profesionales del SSPA.</li><li><strong>3. MACO (Módulo de Acceso Centralizado de Operadores):</strong> Gestiona la <strong>seguridad, autenticación, perfiles y permisos de acceso</strong> de cada profesional según su categoría (ej. perfil TCAE vs Enfermería vs Facultativo) y unidad de destino.</li><li><strong>4. Citación:</strong> Gestión centralizada e integrada de agendas de Atención Primaria, Consultas Externas hospitalarias y pruebas diagnósticas (conectada con Salud Responde, ClicSalud+ y App Salud Andalucía).</li><li><strong>5. Estación Clínica (EC) y Módulo de Urgencias (DAE / Estación de Urgencias):</strong> Entorno de trabajo facultativo para anamnesis, hojas de seguimiento, clasificación/triaje en urgencias, informes de alta y codificación diagnóstica (CIE-10).</li><li><strong>6. Estación de Cuidados / Módulo «AZAHAR» (¡Muy preguntado en TCAE y Enfermería!):</strong> Módulo específico de gestión de cuidados de enfermería y auxiliares (valoración por necesidades de Virginia Henderson / patrones de Marjory Gordon, taxonomía NANDA-NIC-NOC, gráficas de constantes vitales, balance hídrico, escalas Braden/Norton/Barthel/Downton y registro de cuidados básicos del TCAE).</li><li><strong>7. Receta XXI:</strong> Sistema pionero de <strong>prescripción y dispensación electrónica</strong> de medicamentos y productos sanitarios en oficinas de farmacia mediante la Tarjeta Sanitaria, evitando desplazamientos repetidos de pacientes crónicos.</li><li><strong>8. MPA (Módulo de Pruebas Analíticas) y PDI (Pruebas Diagnósticas por Imagen):</strong> Petición electrónica y recepción integrada de resultados de laboratorio (MPA) e imágenes médicas radiológicas digitales PACS/DICOM (PDI).</li></ul>",
+      "keyTrap": "NO CONFUNDAS LOS MÓDULOS DE DIRAYA EN EL TEST: Permisos y control de perfiles de usuarios profesionales = MACO | Identificación de pacientes y NUHSA = BDU | Gestión de cuidados de enfermería, escalas y gráficas donde trabaja el TCAE = AZAHAR (Estación de Cuidados) | Prescripción farmacéutica electrónica = RECETA XXI.",
+      "mnemonics": [
+        "Módulos Diraya: BDU (Pacientes/NUHSA) · MACO (Permisos operadores) · AZAHAR (Cuidados Enfermería/TCAE) · MPA (Analíticas) · PDI (Imagen) · Receta XXI (Farmacia)."
+      ],
+      "normativeRefs": [
+        "Arquitectura Funcional Diraya — Servicio Andaluz de Salud"
+      ]
+    },
+    {
+      "id": "T11-EP2",
+      "title": "T11-EP2: La Base de Datos de Usuarios (BDU), el NUHSA y la Tarjeta Sanitaria en Andalucía",
+      "contentHtml": "<h4>1. La Base de Datos de Usuarios (BDU)</h4><p>La <strong>BDU</strong> es el fichero corporativo único que identifica de forma unívoca a todas las personas usuarias protegidas o atendidas en el SSPA, registrando sus datos administrativos de filiación, domicilio, aseguramiento/aportación farmacéutica y su <strong>clave médica / adscripción por libre elección</strong> a médico de familia o pediatra y centro de Atención Primaria.</p><h4>2. El NUHSA (Número Único de Historia de Salud de Andalucía — ¡Formato exacto!)</h4><ul><li>Es el identificador exclusivo, personal, vitalicio e invariable que vincula toda la documentación clínica de un ciudadano en Andalucía, con independencia del hospital o consultorio al que acuda.</li><li><strong>Estructura alfanumérica oficial del NUHSA:</strong> Consta de <strong>12 caracteres</strong> formados por el prefijo <strong>«AN»</strong> seguido de <strong>10 dígitos numéricos</strong> (ej. `AN0123456789`), impreso en el anverso de la Tarjeta Sanitaria Individual de Andalucía junto con el <strong>CITE / CIP-SNS</strong> (Código de Identificación Personal único interoperable en todo el Sistema Nacional de Salud).</li><li><em>Interoperabilidad con el SNS:</em> La Historia Digital de Salud de Diraya se conecta con la <strong>Historia Clínica Digital del Sistema Nacional de Salud (HCDSNS)</strong> y la Receta Electrónica Interoperable del SNS (RESNS) para que un ciudadano andaluz pueda ser atendido o retirar medicación en otra comunidad autónoma.</li></ul>",
+      "keyTrap": "PREGUNTA CLÁSICA DE DETALLE SAS: '¿Cuántos caracteres componen el NUHSA?' -> 12 caracteres en total: las dos letras 'AN' seguidas de 10 números. Es único para toda la vida del paciente en cualquier centro del SSPA.",
+      "mnemonics": [
+        "NUHSA = 'AN' + 10 dígitos = 12 caracteres (identificador vitalicio único en toda Andalucía)."
+      ],
+      "normativeRefs": [
+        "Normativa Tarjeta Sanitaria Individual Junta de Andalucía y RD 183/2004 SNS"
+      ]
+    },
+    {
+      "id": "T11-EP3",
+      "title": "T11-EP3: Confidencialidad, Trazabilidad de Accesos y Funciones del TCAE en el Registro Clínico",
+      "contentHtml": "<h4>1. Control de Accesos y Trazabilidad en Diraya</h4><ul><li><strong>Principio de acceso por rol y vínculo asistencial (MACO):</strong> Cada categoría profesional solo visualiza los módulos necesarios para sus competencias (el perfil administrativo ve BDU/Citación pero NO el contenido clínico; el perfil TCAE accede en Estación de Cuidados/Azahar a los pacientes ingresados o citados en su unidad funcional).</li><li><strong>Auditoría de Trazabilidad total:</strong> Cada consulta, alta o modificación en Diraya genera un rastro electrónico imborrable (<em>log</em>: usuario DMSAS, fecha, hora, puesto y NUHSA consultado). El acceso injustificado sin relación asistencial constituye falta disciplinaria <strong>muy grave</strong> (Art. 72.2.c Ley 55/2003) y posible delito de descubrimiento y revelación de secretos (Art. 197 del Código Penal).</li></ul><h4>2. Funciones Prácticas del TCAE en Diraya / Estación de Cuidados</h4><ul><li>Registro en tiempo real de <strong>constantes vitales</strong> (temperatura, frecuencia cardíaca, tensión arterial, frecuencia respiratoria, saturación $O_2$, glucemia capilar delegada/colaboración) e <strong>ingestas/eliminaciones</strong> (diuresis, deposiciones, vómitos, drenajes) para el cálculo automático del balance hídrico.</li><li>Registro de la ejecución de <strong>cuidados básicos e intervenciones delegadas</strong>: baño en cama, higiene bucal, rueda de cambios posturales preventivos de UPP, aplicación de ácidos grasos hiperoxigenados, preparación quirúrgica y acogida/alta de cama en el mapa de camas de la unidad.</li><li>Comprobación de etiquetas de muestras preanalíticas (MPA) y dietas pautadas a cocina (módulo de dietética).</li></ul>",
+      "tcaeRole": "En enfermería y cuidados rige la máxima legal: «Lo que no está registrado en Diraya, legalmente no está hecho». El TCAE debe registrar siempre desde su propia sesión DMSAS personal inmediatamente después de realizar el cuidado o tomar las constantes.",
+      "keyTrap": "Nunca registrar constantes ni cuidados usando la sesión abierta de la enfermera o de otro TCAE: en una auditoría judicial de trazabilidad, la actuación figura firmada electrónicamente por el titular de la sesión.",
+      "mnemonics": [
+        "Acceso legítimo a Diraya = Perfil MACO adecuado + Vínculo asistencial activo con ese paciente."
+      ],
+      "normativeRefs": [
+        "Art. 16 Ley 41/2002",
+        "Art. 72.2.c Ley 55/2003",
+        "Art. 197 Código Penal"
+      ]
+    }
+  ],
+  "expressSummary": [
+    "Diraya ('conocimiento'): Sistema integrado de información del SSPA que sostiene la Historia Digital de Salud Única por ciudadano conectando Primaria, Especializada y Urgencias.",
+    "Módulos clave: BDU (identificación usuarios y NUHSA), MACO (perfiles, seguridad y permisos de operadores), Citación, Estación Clínica, Estación de Cuidados / AZAHAR (enfermería y TCAE: constantes, balances, escalas y cuidados), Receta XXI (farmacia electrónica), MPA (laboratorio) y PDI (imagen médica digital).",
+    "NUHSA: Número Único de Historia de Salud de Andalucía = 12 caracteres ('AN' + 10 dígitos numéricos), vitalicio e invariable en todo el SSPA.",
+    "Confidencialidad y registro TCAE: Acceso restringido por perfil MACO y vínculo asistencial con trazabilidad total auditada (acceso indebido = falta muy grave y delito Art. 197 CP). El TCAE registra constantes, ingestas/diuresis y cuidados básicos con su propia credencial DMSAS."
+  ],
+  "examRadar": [
+    {
+      "questionPattern": "Identificar la función de los módulos BDU, MACO, Azahar y Receta XXI en Diraya",
+      "whatTribunalAsks": "¿Qué módulo de Diraya gestiona el acceso centralizado y los perfiles de permisos de los profesionales operadores, y cuál gestiona los planes de cuidados?",
+      "classicTrap": "Confundir MACO con BDU o MPA.",
+      "goldenAnswer": "MACO (Módulo de Acceso Centralizado de Operadores) gestiona perfiles y seguridad de profesionales; BDU gestiona la base de datos de pacientes y su NUHSA (AN + 10 dígitos); y Azahar / Estación de Cuidados gestiona los cuidados de enfermería y TCAE.",
+      "frequencyTag": "Pregunta específica andaluza muy frecuente"
+    }
+  ],
+  "comparisonTables": [
+    {
+      "title": "Diccionario Rápido de Módulos de Diraya para Examen TCAE",
+      "headers": [
+        "Módulo / Sigla",
+        "Significado Exacto y Función en el SSPA"
+      ],
+      "rows": [
+        [
+          "BDU",
+          "Base de Datos de Usuarios: filiación, aseguramiento, médico asignado y NUHSA ('AN' + 10 dígitos)"
+        ],
+        [
+          "MACO",
+          "Módulo de Acceso Centralizado de Operadores: autenticación, roles y permisos de los profesionales"
+        ],
+        [
+          "AZAHAR / Estación Cuidados",
+          "Planes de cuidados (NANDA-NIC-NOC), gráficas de constantes, balance hídrico, escalas y registros TCAE"
+        ],
+        [
+          "RECETA XXI",
+          "Prescripción médica electrónica continuada y dispensación en oficinas de farmacia con Tarjeta Sanitaria"
+        ],
+        [
+          "MPA / PDI",
+          "Módulo de Pruebas Analíticas (laboratorio) y Pruebas Diagnósticas por Imagen (radiología digital)"
+        ]
+      ]
+    }
+  ],
+  "mindMap": {
+    "id": "mm-t11",
+    "label": "Tema 11: Diraya, Historia Digital y BDU",
+    "detail": "Historia Única SSPA · NUHSA (AN + 10 dígitos)",
+    "children": [
+      {
+        "id": "mm-t11-1",
+        "label": "Núcleo Identificación y Acceso",
+        "detail": "BDU (Usuarios/NUHSA 12 caract.) · Estructura · MACO (Perfiles operadores)"
+      },
+      {
+        "id": "mm-t11-2",
+        "label": "Módulos Asistenciales",
+        "detail": "Estación Clínica · Urgencias · Cuidados AZAHAR (TCAE) · Receta XXI · MPA · PDI"
+      },
+      {
+        "id": "mm-t11-3",
+        "label": "Trazabilidad y Secreto",
+        "detail": "Vínculo asistencial obligatorio · Logs auditables · Sesión propia DMSAS"
+      }
+    ]
+  },
+  "visualThinkingType": "diraya_humanizacion_seguridad"
+}

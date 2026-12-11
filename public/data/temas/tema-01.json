@@ -1,0 +1,237 @@
+{
+  "id": 1,
+  "code": "T01",
+  "title": "La Constitución Española de 1978: valores superiores, derechos, deberes y protección de la salud",
+  "block": "comun",
+  "version": "1.0.0",
+  "lastReviewed": "2026-12-10",
+  "status": "validado",
+  "sources": [
+    "Constitución Española de 1978 (BOE núm. 311, de 29 de diciembre de 1978, texto consolidado con reformas de 1992, 2011 y 2024)",
+    "Programa Oficial TCAE SAS (BOJA núm. 153, de 7 de agosto de 2024)"
+  ],
+  "objectives": [
+    "Dominar las 4 fechas cronológicas de aprobación de la CE 1978 y sus 3 únicas reformas constitucionales (1992, 2011 y 2024).",
+    "Distinguir sin error los valores superiores (Art. 1.1) de los principios constitucionales (Art. 9.3) y fundamentos del orden político (Art. 10.1).",
+    "Clasificar cualquier derecho del Título I en su capítulo y sección exacta para saber qué garantías tiene (recurso de amparo, ley orgánica o ley ordinaria).",
+    "Memorizar literalmente el Artículo 43 (protección de la salud) y el reparto competencial sanitario entre Estado (Art. 149.1.16.ª) y Comunidades Autónomas (Art. 148.1.21.ª)."
+  ],
+  "sections": [
+    {
+      "id": "T01-EP1",
+      "title": "T01-EP1: Estructura, fechas clave, reformas y Valores Superiores (Art. 1.1)",
+      "contentHtml": "<p>La <strong>Constitución Española de 1978 (CE)</strong> es la norma suprema del ordenamiento jurídico español. Es una constitución escrita, codificada, consensuada, extensa y <strong>rígida</strong> (por la dificultad de sus procedimientos de reforma en el Título X).</p><h4>1. Las 4 Fechas Clave que pregunta el SAS</h4><ul><li><strong>31 de octubre de 1978:</strong> Aprobación del texto por los Plenos del Congreso y del Senado (en sesiones separadas).</li><li><strong>6 de diciembre de 1978:</strong> Ratificación por el pueblo español en <strong>referéndum nacional</strong>.</li><li><strong>27 de diciembre de 1978:</strong> Sanción y promulgación por el Rey Don Juan Carlos I ante las Cortes Generales.</li><li><strong>29 de diciembre de 1978:</strong> Publicación en el <strong>BOE n.º 311</strong> y <strong>entrada en vigor el mismo día</strong> de su publicación (Disposición Final) para evitar vacíos históricos.</li></ul><h4>2. Estructura formal exacta (169 artículos)</h4><ul><li><strong>Parte Dogmática:</strong> Preámbulo (sin fuerza normativa directa, sin artículos), <strong>Título Preliminar (Arts. 1 a 9)</strong> y <strong>Título I: De los derechos y deberes fundamentales (Arts. 10 a 55)</strong>.</li><li><strong>Parte Orgánica:</strong> Títulos II al X (Arts. 56 a 169): Corona (II), Cortes Generales (III), Gobierno y Administración (IV), Relaciones Gobierno-Cortes (V), Poder Judicial (VI), Economía y Hacienda (VII), Organización Territorial (VIII), Tribunal Constitucional (IX) y Reforma Constitucional (X).</li><li><strong>Disposiciones finales:</strong> <strong>4 Adicionales, 9 Transitorias, 1 Derogatoria y 1 Final</strong> (regla mnemotécnica: <em>4-9-1-1</em>).</li></ul><h4>3. Valores Superiores del Ordenamiento Jurídico (Art. 1.1 CE)</h4><p>España se constituye en un <strong>Estado social y democrático de Derecho</strong>, que propugna como valores superiores de su ordenamiento jurídico: la <strong>libertad</strong>, la <strong>justicia</strong>, la <strong>igualdad</strong> y el <strong>pluralismo político</strong>.</p><p>Además, el Art. 1.2 establece que la <strong>soberanía nacional</strong> reside en el pueblo español, del que emanan los poderes del Estado, y el Art. 1.3 fija como forma política del Estado la <strong>Monarquía parlamentaria</strong>.</p><h4>4. Las 3 Reformas de la Constitución Española (¡Actualizado!)</h4><ol><li><strong>Reforma de 27 de agosto de 1992 (Art. 13.2):</strong> Añadió las palabras <em>«y pasivo»</em> al sufragio de ciudadanos extranjeros en elecciones municipales (adaptación al Tratado de Maastricht). Vía ordinaria Art. 167, sin referéndum.</li><li><strong>Reforma de 27 de septiembre de 2011 (Art. 135):</strong> Consagró el principio de <strong>estabilidad presupuestaria</strong> de las Administraciones Públicas. Vía ordinaria Art. 167, sin referéndum.</li><li><strong>Reforma de 15 de febrero de 2024 (Art. 49):</strong> Sustituyó el término «disminuidos» por <strong>«personas con discapacidad»</strong>, reforzando su autonomía, inclusión social y atención específica a mujeres y menores con discapacidad (BOE de 17/02/2024, en vigor el mismo día). Vía ordinaria Art. 167, sin referéndum.</li></ol>",
+      "keyTrap": "TRAMPA CLÁSICA DEL TRIBUNAL SAS: Mezclar los 4 Valores Superiores del Art. 1.1 (Libertad, Justicia, Igualdad y Pluralismo político) con la 'Dignidad de la persona' o la 'Solidaridad'. La dignidad está en el Art. 10.1 (fundamento del orden político) y la solidaridad está en el Art. 2 (entre nacionalidades y regiones), NO son valores superiores del Art. 1.1.",
+      "mnemonics": [
+        "Fechas CE 78: 31-O (Cortes) -> 6-D (Urnas) -> 27-D (Rey) -> 29-D (BOE y vigor inmediato).",
+        "Valores Art. 1.1 -> 'LI-JU-IG-PLU' (Libertad, Justicia, Igualdad, Pluralismo político).",
+        "Disposiciones CE -> '49-11' (4 Adicionales, 9 Transitorias, 1 Derogatoria, 1 Final)."
+      ],
+      "normativeRefs": [
+        "Arts. 1, 2, 9, 13.2, 49 y 135 CE 1978"
+      ]
+    },
+    {
+      "id": "T01-EP2",
+      "title": "T01-EP2: Derechos y Deberes Fundamentales (Título I) y Niveles de Garantía (Art. 53)",
+      "contentHtml": "<p>El <strong>Título I (Arts. 10 a 55)</strong> se abre con el <strong>Artículo 10</strong> (pórtico de todo el título) y se divide en <strong>5 Capítulos</strong>. Conocer la ubicación exacta de un artículo permite responder al instante qué nivel de protección tiene según el <strong>Artículo 53 CE</strong>.</p><h4>Estructura del Título I</h4><ul><li><strong>Art. 10:</strong> Dignidad de la persona, libre desarrollo de la personalidad e interpretación conforme a la Declaración Universal de Derechos Humanos.</li><li><strong>Capítulo I (Arts. 11 a 13):</strong> De los españoles y los extranjeros (nacionalidad, mayoría de edad a los 18 años, derechos de extranjeros).</li><li><strong>Capítulo II (Arts. 14 a 38): Derechos y libertades</strong>. Inicia con el <strong>Art. 14 (Igualdad ante la ley)</strong> y se divide en dos secciones cruciales:<ul><li><strong>Sección 1.ª (Arts. 15 a 29):</strong> <em>De los derechos fundamentales y de las libertades públicas</em> (vida e integridad física Art. 15, libertad ideológica/religiosa Art. 16, libertad y seguridad Art. 17 -detención preventiva máx. 72 h-, honor/intimidad/propia imagen e inviolabilidad domicilio Art. 18, expresión Art. 20, reunión Art. 21, asociación Art. 22, tutela judicial efectiva Art. 24, educación Art. 27, sindicación y huelga Art. 28).</li><li><strong>Sección 2.ª (Arts. 30 a 38):</strong> <em>De los derechos y deberes de los ciudadanos</em> (servicio militar/objeción Art. 30, sistema tributario Art. 31, matrimonio Art. 32, propiedad privada Art. 33, trabajo Art. 35, colegios profesionales Art. 36, negociación colectiva Art. 37, libertad de empresa Art. 38).</li></ul></li><li><strong>Capítulo III (Arts. 39 a 52):</strong> <em>De los principios rectores de la política social y económica</em> (protección familia Art. 39, Seguridad Social Art. 41, <strong>protección de la salud Art. 43</strong>, medio ambiente Art. 45, vivienda Art. 47, personas con discapacidad Art. 49, tercera edad Art. 50, consumidores Art. 51).</li><li><strong>Capítulo IV (Arts. 53 y 54):</strong> Garantías de las libertades y derechos fundamentales y el <strong>Defensor del Pueblo (Art. 54)</strong>, alto comisionado de las Cortes Generales regulado por Ley Orgánica.</li><li><strong>Capítulo V (Art. 55):</strong> Suspensión de los derechos y libertades (estados de excepción y de sitio; nunca en estado de alarma).</li></ul><h4>Regla de Oro de Garantías (Art. 53 CE)</h4><ol><li><strong>Máxima protección (Art. 14 + Sección 1.ª Arts. 15-29):</strong> Vinculan a todos los poderes públicos, desarrollo por <strong>Ley Orgánica (Art. 81)</strong>, procedimiento judicial preferente y sumario ante tribunales ordinarios, <strong>Recurso de Amparo</strong> ante el Tribunal Constitucional (incluye también la objeción de conciencia del Art. 30.2) y reforma agravada (Art. 168 para la Sección 1.ª).</li><li><strong>Protección media (Sección 2.ª Arts. 30-38):</strong> Vinculan a los poderes públicos, reserva de <strong>Ley ordinaria</strong> que respete su contenido esencial y recurso de inconstitucionalidad, pero <strong>SIN recurso de amparo</strong> (salvo objeción de conciencia del 30.2).</li><li><strong>Protección de principios rectores (Capítulo III, Arts. 39-52 — ¡INCLUYE SALUD ART. 43!):</strong> Informarán la legislación positiva, la práctica judicial y la actuación de los poderes públicos. <strong>Solo podrán ser alegados ante la Jurisdicción ordinaria de acuerdo con lo que dispongan las leyes que los desarrollen</strong> (Art. 53.3).</li></ol>",
+      "keyTrap": "PREGUNTA RECURRENTE SAS: '¿Es el derecho a la protección de la salud (Art. 43 CE) un derecho fundamental susceptible de Recurso de Amparo ante el Tribunal Constitucional?' -> ¡NO! Está en el Capítulo III del Título I (Principios rectores), por lo que NO tiene Recurso de Amparo ni requiere Ley Orgánica para su desarrollo.",
+      "mnemonics": [
+        "Recurso de Amparo = 14 + [15 al 29] + 30.2 (Objeción de conciencia). El Art. 43 (Salud) queda FUERA.",
+        "Detención preventiva policial Art. 17.2: tiempo estrictamente necesario y, en todo caso, plazo MÁXIMO de 72 horas."
+      ],
+      "normativeRefs": [
+        "Arts. 10, 14, 15-29, 30-38, 39-52, 53, 54 y 55 CE 1978"
+      ]
+    },
+    {
+      "id": "T01-EP3",
+      "title": "T01-EP3: El Derecho a la Protección de la Salud (Art. 43) y Competencias Sanitarias",
+      "contentHtml": "<p>Para un opositor TCAE del SAS, el <strong>Artículo 43 CE</strong> debe saberse literalmente en sus tres apartados, ya que es la base constitucional de la Ley 14/1986 General de Sanidad y de la Ley 2/1998 de Salud de Andalucía.</p><h4>Texto íntegro analizado del Artículo 43 CE</h4><ul><li><strong>Art. 43.1:</strong> <em>«Se reconoce el derecho a la protección de la salud.»</em></li><li><strong>Art. 43.2:</strong> <em>«Compete a los poderes públicos organizar y tutelar la salud pública a través de medidas preventivas y de las prestaciones y servicios necesarios. La ley establecerá los derechos y deberes de todos al respecto.»</em></li><li><strong>Art. 43.3:</strong> <em>«Los poderes públicos fomentarán la <strong>educación sanitaria</strong>, la <strong>educación física</strong> y el <strong>deporte</strong>. Asimismo facilitarán la adecuada utilización del <strong>ocio</strong>.»</em></li></ul><h4>Otros artículos sanitarios conexos del Capítulo III</h4><ul><li><strong>Art. 41:</strong> Régimen público de Seguridad Social para todos los ciudadanos.</li><li><strong>Art. 45:</strong> Derecho a disfrutar de un medio ambiente adecuado para el desarrollo de la persona.</li><li><strong>Art. 49 (reformado en 2024):</strong> Atención integral a las personas con discapacidad en entornos universalmente accesibles.</li><li><strong>Art. 50:</strong> Pensiones adecuadas y servicios sociales para la tercera edad (promoción de su bienestar en salud, vivienda, cultura y ocio).</li><li><strong>Art. 51:</strong> Defensa de consumidores y usuarios, protegiendo mediante procedimientos eficaces su seguridad, su <strong>salud</strong> y sus legítimos intereses económicos.</li></ul><h4>Reparto Constitucional de Competencias Sanitarias (Título VIII)</h4><ul><li><strong>Competencias EXCLUSIVAS del Estado (Art. 149.1.16.ª CE):</strong><ul><li><strong>Sanidad exterior</strong> (control sanitario de fronteras, puertos, aeropuertos y tráfico internacional: competencia 100 % estatal indelegable).</li><li><strong>Bases y coordinación general de la sanidad</strong>.</li><li><strong>Legislación sobre productos farmacéuticos</strong> (nota: a las CC.AA. les puede corresponder la ejecución, pero la <em>legislación</em> farmacéutica es exclusiva estatal).</li><li>Además, el Art. 149.1.17.ª reserva al Estado la legislación básica y el régimen económico de la Seguridad Social.</li></ul></li><li><strong>Competencias asumibles por las Comunidades Autónomas (Art. 148.1.21.ª CE):</strong><ul><li><strong>Sanidad e higiene</strong> (desarrollada en Andalucía a través del Art. 55 del Estatuto de Autonomía LO 2/2007).</li></ul></li></ul>",
+      "tcaeRole": "En la práctica asistencial diaria, el TCAE materializa el Art. 10.1 (respeto a la dignidad humana), el Art. 18 (intimidad personal y confidencialidad de datos clínicos) y el Art. 43.3 (educación sanitaria básica en higiene, prevención y autocuidados).",
+      "keyTrap": "Cuidado con el Art. 43.3: dice que los poderes públicos 'fomentarán' la educación sanitaria, la educación física y el deporte, y 'facilitarán' (no 'obligarán' ni 'organizarán') la adecuada utilización del ocio. Y en el Art. 149.1.16.ª recuerda: el Estado tiene la LEGISLACIÓN sobre productos farmacéuticos, no solo las bases.",
+      "mnemonics": [
+        "Art. 43.3: 3 Fomentos (Educación Sanitaria + Educación Física + Deporte) + 1 Facilitación (Ocio).",
+        "Art. 149.1.16.ª Estado: E-B-C-L -> Exterior, Bases, Coordinación, Legislación farmacéutica."
+      ],
+      "normativeRefs": [
+        "Arts. 41, 43, 45, 49, 50, 51, 148.1.21.ª y 149.1.16.ª CE 1978"
+      ]
+    }
+  ],
+  "expressSummary": [
+    "Fechas CE 1978: 31 oct (aprobación Cortes), 6 dic (referéndum), 27 dic (sanción Rey), 29 dic (BOE y entrada en vigor el mismo día).",
+    "Estructura: Preámbulo + Título Preliminar + 10 Títulos = 169 artículos + 4 Adicionales, 9 Transitorias, 1 Derogatoria y 1 Final.",
+    "Valores superiores (Art. 1.1): Libertad, Justicia, Igualdad y Pluralismo político. Soberanía en el pueblo (1.2). Forma política: Monarquía parlamentaria (1.3).",
+    "Reformas constitucionales: solo 3 -> 1992 (Art. 13.2 sufragio pasivo municipal), 2011 (Art. 135 estabilidad presupuestaria) y febrero 2024 (Art. 49 personas con discapacidad). Todas por el Art. 167.",
+    "Art. 43 (Protección de la salud): Ubicado en Título I, Capítulo III (Principios rectores). NO es derecho fundamental de Sección 1.ª, NO requiere Ley Orgánica y NO tiene Recurso de Amparo.",
+    "Art. 43.3: Fomentar educación sanitaria, educación física y deporte; facilitar adecuada utilización del ocio.",
+    "Competencias exclusivas Estado (Art. 149.1.16.ª): Sanidad exterior + Bases y coordinación general de la sanidad + Legislación sobre productos farmacéuticos."
+  ],
+  "examRadar": [
+    {
+      "questionPattern": "Ubicación y garantías del Derecho a la Protección de la Salud (Art. 43 CE)",
+      "whatTribunalAsks": "¿En qué Título y Capítulo se ubica el Art. 43 y si cabe Recurso de Amparo ante su vulneración?",
+      "classicTrap": "Poner que está en el Capítulo II Sección 2.ª o afirmar que es protegible en amparo ante el Tribunal Constitucional.",
+      "goldenAnswer": "Título I, Capítulo III (Principios rectores de la política social y económica). Solo alegable ante jurisdicción ordinaria conforme a las leyes que lo desarrollen (Art. 53.3).",
+      "frequencyTag": "Cae en casi todas las OEP SAS"
+    },
+    {
+      "questionPattern": "Competencias exclusivas del Estado en materia sanitaria (Art. 149.1.16.ª)",
+      "whatTribunalAsks": "Identificar cuál de las opciones es competencia exclusiva estatal y no autonómica.",
+      "classicTrap": "Escribir 'Bases sobre productos farmacéuticos' en vez de 'Legislación sobre productos farmacéuticos', o asignar Sanidad Exterior a las CC.AA. costeras/fronterizas como Andalucía.",
+      "goldenAnswer": "Sanidad exterior, bases y coordinación general de la sanidad, y legislación sobre productos farmacéuticos.",
+      "frequencyTag": "Frecuencia muy alta"
+    },
+    {
+      "questionPattern": "Valores superiores (Art. 1.1) frente a Principios del Art. 9.3",
+      "whatTribunalAsks": "Señalar cuál NO es un valor superior del ordenamiento jurídico del Art. 1.1.",
+      "classicTrap": "Incluir 'seguridad jurídica', 'jerarquía normativa', 'solidaridad' o 'dignidad humana' como valores superiores.",
+      "goldenAnswer": "Solo son cuatro: Libertad, Justicia, Igualdad y Pluralismo político.",
+      "frequencyTag": "Frecuencia alta"
+    },
+    {
+      "questionPattern": "Reformas de la Constitución Española",
+      "whatTribunalAsks": "Qué artículos han sido reformados en la historia de la CE 1978.",
+      "classicTrap": "Olvidar la reforma de febrero de 2024 del Art. 49 ('personas con discapacidad') contestando que solo existen las de 1992 y 2011.",
+      "goldenAnswer": "Tres reformas: Art. 13.2 (1992), Art. 135 (2011) y Art. 49 (2024), todas tramitadas por el procedimiento ordinario del Art. 167.",
+      "frequencyTag": "Foco caliente 2025-2027"
+    }
+  ],
+  "comparisonTables": [
+    {
+      "title": "Niveles de Protección de los Derechos en el Título I (Art. 53 CE)",
+      "headers": [
+        "Bloque Constitucional",
+        "Artículos",
+        "Reserva de Ley",
+        "¿Recurso de Amparo TC?",
+        "Reforma Constitucional"
+      ],
+      "rows": [
+        [
+          "Igualdad + Sección 1.ª Cap. II",
+          "Art. 14 y Arts. 15 a 29",
+          "Ley Orgánica (Art. 81, para Arts. 15-29)",
+          "SÍ (más procedimiento preferente y sumario)",
+          "Agravada Art. 168 (para Sección 1.ª; Art. 14 por 167)"
+        ],
+        [
+          "Sección 2.ª Cap. II (Ciudadanos)",
+          "Arts. 30 a 38",
+          "Ley Ordinaria (respetando contenido esencial)",
+          "NO (única excepción: objeción conciencia Art. 30.2)",
+          "Ordinaria Art. 167"
+        ],
+        [
+          "Capítulo III (Principios Rectores - SALUD)",
+          "Arts. 39 a 52 (Art. 43 Salud)",
+          "Leyes ordinarias de desarrollo",
+          "NO (solo jurisdicción ordinaria según leyes)",
+          "Ordinaria Art. 167"
+        ]
+      ]
+    },
+    {
+      "title": "Procedimientos de Reforma Constitucional (Título X: Arts. 167 vs 168)",
+      "headers": [
+        "Característica",
+        "Vía Ordinaria (Art. 167)",
+        "Vía Agravada / Revisión Total (Art. 168)"
+      ],
+      "rows": [
+        [
+          "Materias afectadas",
+          "Cualquier artículo no reservado al 168 (ej. Art. 43, 49, 135)",
+          "Revisión total, Título Preliminar (1-9), Cap. II Secc. 1.ª (15-29) o Título II Corona (56-65)"
+        ],
+        [
+          "Mayoría inicial",
+          "3/5 de cada Cámara (o 2/3 Congreso + absoluta Senado tras Comisión Mixta)",
+          "2/3 de cada Cámara + Disolución inmediata de las Cortes"
+        ],
+        [
+          "Nuevas Cortes",
+          "No se disuelven las Cámaras",
+          "Las nuevas Cámaras ratifican la decisión y aprueban el nuevo texto por 2/3 de ambas"
+        ],
+        [
+          "Referéndum",
+          "Facultativo: solo si lo solicita 1/10 parte de Diputados o Senadores en 15 días",
+          "OBLIGATORIO y vinculante en todos los casos"
+        ]
+      ]
+    }
+  ],
+  "mindMap": {
+    "id": "mm-t01",
+    "label": "Constitución Española 1978 (169 arts.)",
+    "detail": "Norma suprema · En vigor 29/12/1978",
+    "children": [
+      {
+        "id": "mm-t01-1",
+        "label": "Título Preliminar (Arts. 1-9)",
+        "children": [
+          {
+            "id": "mm-t01-1a",
+            "label": "Art. 1.1 Valores Superiores",
+            "detail": "Libertad, Justicia, Igualdad, Pluralismo político"
+          },
+          {
+            "id": "mm-t01-1b",
+            "label": "Art. 1.3 Forma política",
+            "detail": "Monarquía parlamentaria"
+          },
+          {
+            "id": "mm-t01-1c",
+            "label": "Art. 9.3 Garantías jurídicas",
+            "detail": "Legalidad, jerarquía, publicidad, irretroactividad sancionadora"
+          }
+        ]
+      },
+      {
+        "id": "mm-t01-2",
+        "label": "Título I: Derechos y Deberes (Arts. 10-55)",
+        "children": [
+          {
+            "id": "mm-t01-2a",
+            "label": "Cap. II Secc. 1.ª (15-29) + Art. 14",
+            "detail": "Ley Orgánica + Recurso de Amparo TC"
+          },
+          {
+            "id": "mm-t01-2b",
+            "label": "Cap. II Secc. 2.ª (30-38)",
+            "detail": "Ley ordinaria · Sin amparo (salvo 30.2)"
+          },
+          {
+            "id": "mm-t01-2c",
+            "label": "Cap. III Principios Rectores (39-52)",
+            "detail": "Art. 43 Salud · Art. 49 Discapacidad (Ref. 2024)"
+          }
+        ]
+      },
+      {
+        "id": "mm-t01-3",
+        "label": "Sanidad en la CE",
+        "children": [
+          {
+            "id": "mm-t01-3a",
+            "label": "Art. 43 Protección de la Salud",
+            "detail": "43.2 Preventivas/prestaciones · 43.3 Ed. sanitaria, física, deporte y ocio"
+          },
+          {
+            "id": "mm-t01-3b",
+            "label": "Art. 149.1.16.ª Estado",
+            "detail": "Sanidad exterior + Bases y coordinación + Legislación farmacéutica"
+          },
+          {
+            "id": "mm-t01-3c",
+            "label": "Art. 148.1.21.ª CC.AA.",
+            "detail": "Sanidad e higiene (Andalucía LO 2/2007 Art. 55)"
+          }
+        ]
+      }
+    ]
+  },
+  "visualThinkingType": "constitucion_piramide"
+}

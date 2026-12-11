@@ -1,0 +1,193 @@
+{
+  "id": 23,
+  "code": "T23",
+  "title": "RCP básica y DEA, carro de paradas, obstrucción de vía aérea (OVACE), quemados, shock, hemorragias e intoxicaciones",
+  "block": "especifico",
+  "version": "1.1.0",
+  "lastReviewed": "2026-12-10",
+  "status": "validado",
+  "sources": [
+    "Recomendaciones vigentes del Consejo Europeo de Resucitación (ERC Guidelines for Resuscitation — SVB/DEA adulto y pediátrico)",
+    "Plan Andaluz de Urgencias y Emergencias (PAUE / CES 061 SAS) y Protocolos de Revisión de Carro de Paradas",
+    "Protocolos de Atención Inicial al Paciente Quemado, Politraumatizado y en Shock del SSPA"
+  ],
+  "objectives": [
+    "Dominar al detalle el algoritmo ERC vigente de Soporte Vital Básico (SVB) y DEA en adultos (30:2, profundidad 5-6 cm, ritmo 100-120/min) frente al algoritmo pediátrico (5 ventilaciones iniciales de rescate seguidas de 15:2 para profesionales sanitarios), así como la actuación ante OVACE (5 palmadas interescapulares + 5 compresiones abdominales de Heimlich, o torácicas en lactantes/embarazadas).",
+    "Conocer la composición, revisión y precintado del Carro de Paradas, la valoración ABCDE y la Escala de Coma de Glasgow (rango 3 a 15 puntos: Ocular 4, Verbal 5, Motora 6).",
+    "Clasificar las hemorragias, los tipos de shock, los grados de quemaduras (1.º, 2.º superficial/profundo, 3.º) y calcular sin fallo la superficie corporal quemada mediante la Regla de los 9 de Wallace."
+  ],
+  "sections": [
+    {
+      "id": "T23-EP1",
+      "title": "T23-EP1: Cadena de Supervivencia, Algoritmo ERC de SVB y DEA (Adulto vs Pediátrico) y OVACE",
+      "contentHtml": "<h4>1. Cadena de Supervivencia (4 eslabones ERC) y Algoritmo SVB en ADULTO</h4><ul><li><strong>4 Eslabones:</strong> 1.º Reconocimiento precoz y pedir ayuda (112 / 061 o timbre parada intrahospitalaria) -> 2.º <strong>RCP precoz</strong> de alta calidad -> 3.º <strong>Desfibrilación precoz (DEA/DESA)</strong> -> 4.º Cuidados post-resucitación avanzados.</li><li><strong>Secuencia paso a paso SVB Adulto (ERC):</strong><ol><li>Garantizar <strong>seguridad de la escena</strong> (reanimador y víctima).</li><li>Comprobar <strong>consciencia</strong> sacudiendo suavemente los hombros y hablando alto.</li><li>Si NO responde: abrir la vía aérea mediante la <strong>maniobra Frente-Mentón</strong> (<em>¡excepción!: si hay sospecha de traumatismo cervical, NO hiperextender el cuello -> usar <strong>tracción mandibular</strong></em>) y comprobar si respira normalmente (<strong>Ver, Oír, Sentir durante NO MÁS de 10 segundos</strong>). <em>¡Ojo!: las respiraciones agónicas o «boqueadas/gasping» NO son respiración normal -> son signo de parada cardíaca e indican iniciar RCP inmediata.</em></li><li>Si no respira con normalidad: alertar al 112/equipo de paradas, pedir un <strong>DEA</strong> e iniciar inmediatamente <strong>30 COMPRESIONES TORÁCICAS : 2 VENTILACIONES DE RESCATE</strong>:<ul><li><em>Punto exacto:</em> <strong>Centro del tórax (mitad inferior del esternón)</strong> con el talón de una mano y la otra entrelazada encima, brazos rectos perpendiculares.</li><li><em>Profundidad adulto:</em> Al menos <strong>5 cm sin superar los 6 cm</strong>, permitiendo la descompresión/reexpansión completa del tórax tras cada compresión.</li><li><em>Frecuencia:</em> De <strong>100 a 120 compresiones por minuto</strong>. (Relevo de reanimador cada 2 minutos para evitar fatiga).</li></ul></li><li><strong>Uso del DEA/DESA:</strong> Encender en cuanto llegue, pegar parches sobre pecho desnudo y seco (<strong>parche derecho infraclavicular paraesternal; parche izquierdo en línea media axilar bajo la mama/ápex</strong>; si lleva marcapasos colocar a &ge;8 cm; si lleva parche transdérmico de nitroglicerina retirarlo y limpiar piel para evitar chispazo/quemadura). Nadie toca al paciente durante el análisis ni durante la descarga, reanudando <strong>inmediatamente 2 minutos de RCP 30:2</strong> tras la descarga. <em>*(Nota clínica: el DEA desfibrila 2 ritmos: <strong>Fibrilación Ventricular —FV— y Taquicardia Ventricular sin pulso —TVsp—</strong>; NO desfibrila asistolia ni actividad eléctrica sin pulso —AESP—).*</em></li></ol></li></ul><h4>2. Diferencias Cruciales en RCP PEDIÁTRICA (ERC para Sanitarios — ¡Muy preguntado!)</h4><ul><li>Como en niños y lactantes (&lt;1 año) la causa principal de parada es <strong>hipóxica/respiratoria</strong> (y no cardíaca primaria), el algoritmo sanitario inicia con <strong>5 VENTILACIONES INICIALES DE RESCATE</strong> antes de empezar las compresiones (boca a boca-nariz en lactante; boca a boca en niño &gt;1 año).</li><li><strong>Relación para sanitarios entrenados en pediatría:</strong> <strong>15 compresiones : 2 ventilaciones</strong> (un reanimador lego no sanitario puede usar 30:2), deprimiendo <strong>1/3 del diámetro anteroposterior del tórax</strong> (~<strong>4 cm en lactantes</strong> con 2 dedos o técnica de los 2 pulgares abrazando el tórax entre 2 sanitarios; ~<strong>5 cm en niños</strong> con 1 o 2 manos).</li></ul><h4>3. Obstrucción de la Vía Aérea por Cuerpo Extraño — OVACE (Atragantamiento)</h4><ul><li><strong>Obstrucción LEVE / Incompleta (tose con fuerza, habla o llora):</strong> <strong>Animar únicamente a TOSER</strong> y vigilar; <strong>PROHIBIDO dar golpes en la espalda</strong> (podrían enclavar el cuerpo extraño convirtiéndola en completa).</li><li><strong>Obstrucción GRAVE / Completa (tos ineficaz/silenciosa, no puede hablar, cianosis, signo universal llevándose manos al cuello):</strong><ul><li><em>Consciente (&gt;1 año y adulto):</em> Alternar ciclos de <strong>5 golpes/palmadas interescapulares</strong> en la espalda (inclinado hacia delante) + <strong>5 compresiones abdominales (Maniobra de Heimlich</strong>: puño entre ombligo y apéndice xifoides empujando hacia dentro y hacia arriba).</li><li><em>Excepciones donde está PROHIBIDO Heimlich abdominal (¡Pregunta fija!):</em> En <strong>LACTANTES (&lt; 1 año)</strong> (por riesgo de rotura hepática/esplénica: se alternan <strong>5 golpes interescapulares boca abajo sobre el antebrazo + 5 compresiones TORÁCICAS</strong> con dos dedos en el esternón) y en <strong>embarazadas avanzadas u obesos mórbidos</strong> (donde se realizan compresiones torácicas).</li><li><em>Si en cualquier momento queda INCONSCIENTE:</em> Tumbar suavemente en el suelo, avisar a emergencias e <strong>iniciar RCP inmediata (30:2)</strong> revisando visualmente la boca antes de ventilar (nunca hacer barrido digital a ciegas).</li></ul></li></ul>",
+      "keyTrap": "CUATRO PREGUNTAS FIJAS DE SVB EN EL SAS: 1) Adulto = 30:2, profundidad 5-6 cm, ritmo 100-120/min. Pediátrico sanitario = 5 ventilaciones de rescate iniciales + secuencia 15:2 (profundidad 1/3 tórax: 4 cm lactante, 5 cm niño). 2) Si la víctima de atragantamiento TOSE con eficacia -> SOLO animar a toser (no golpear la espalda). 3) En lactantes (<1 año) está PROHIBIDA la maniobra abdominal de Heimlich -> 5 golpes espalda + 5 compresiones TORÁCICAS. 4) Ritmos desfibrilables por el DEA = Fibrilación Ventricular (FV) y Taquicardia Ventricular sin pulso (TVsp) (la asistolia NO se desfibrila).",
+      "mnemonics": [
+        "RCP Adulto ERC: '30:2 · 5-6 cm · 100-120 lpm'. RCP Niño Sanitario: '5 soplos rescate + 15:2 (4 cm lactante / 5 cm niño)'.",
+        "OVACE grave: 5 Espalda + 5 Heimlich (en Lactante <1 año y Embarazada: 5 Espalda + 5 TORÁCICAS, cero abdomen)."
+      ],
+      "normativeRefs": [
+        "Guías ERC Soporte Vital Básico y Pediátrico"
+      ]
+    },
+    {
+      "id": "T23-EP2",
+      "title": "T23-EP2: Carro de Paradas, Valoración ABCDE y Escala de Coma de Glasgow (3 a 15 Puntos)",
+      "contentHtml": "<h4>1. Organización y Revisión del Carro de Paradas</h4><ul><li>Ubicado en lugar accesible, señalizado y conocido por todo el turno, con <strong>tabla rígida de RCP</strong> adosada detrás, desfibrilador monitor comprobado, balón resucitador autohinchable (<strong>Ambú®</strong> con reservorio de $O_2$ para alcanzar concentraciones cercanas al 90-100 % y mascarillas transparentes), cánulas orofaríngeas de <strong>Guedel / Mayo</strong> (longitud medida desde comisura labial al lóbulo de la oreja/ángulo mandibular; se introduce en adultos con la concavidad hacia el paladar girándola <strong>180º</strong> al avanzar, mientras que en <strong>lactantes/niños pequeños se introduce directamente en su posición anatómica con ayuda de depresor sin girar 180º</strong> para no lesionar el paladar blando), laringoscopio con pilas/luz operativas, tubos endotraqueales, sistema de aspiración y cajetín de fármacos de emergencia (<strong>Adrenalina 1 mg/ml —fármaco de elección en parada cardíaca y anafilaxia—</strong>, Amiodarona, Atropina, Bicarbonato, Glucosa hipertónica, Naloxona —antídoto de opioides—, Flumazenilo —antídoto de benzodiacepinas—).</li><li><em>Función del TCAE:</em> Colaborar con Enfermería en la revisión periódica de caducidades, limpieza/desinfección inmediata tras cada uso, reposición completa según listado oficial y colocación del <strong>precinto de seguridad numerado</strong> registrando fecha y firma.</li></ul><h4>2. Valoración Primaria ABCDE y Escala de Coma de Glasgow (¡Memorizar Puntuaciones!)</h4><ul><li><strong>Valoración ABCDE:</strong> <strong>A</strong> (<em>Airway</em>: vía aérea permeable + control cervical), <strong>B</strong> (<em>Breathing</em>: ventilación y oxigenación), <strong>C</strong> (<em>Circulation</em>: pulso, perfusión y control de hemorragias; en hemorragia exanguinante masiva externa se aplica <em><C>ABCDE</em> cohibiendo el sangrado primero), <strong>D</strong> (<em>Disability</em>: estado neurológico -> pupilas y Glasgow) y <strong>E</strong> (<em>Exposure</em>: exposición corporal previniendo hipotermia).</li><li><strong>Escala de Coma de Glasgow (Teasdale y Jennett — Rango de 3 a 15 puntos, ¡JAMÁS existe el 0, 1 ni 2!):</strong> Evalúa <strong>3 parámetros</strong> (regla <strong>O4 - V5 - M6</strong>):<ol><li><strong>Apertura Ocular (1 a 4 puntos):</strong> Espontánea (<strong>4</strong>), A la orden verbal (<strong>3</strong>), Al estímulo doloroso/presión (<strong>2</strong>), Ninguna (<strong>1</strong>).</li><li><strong>Respuesta Verbal (1 a 5 puntos):</strong> Orientado (<strong>5</strong>), Confuso/desorientado (<strong>4</strong>), Palabras inapropiadas/sueltas (<strong>3</strong>), Sonidos incomprensibles (<strong>2</strong>), Ninguna (<strong>1</strong>).</li><li><strong>Respuesta Motora (1 a 6 puntos):</strong> Obedece órdenes (<strong>6</strong>), Localiza el dolor (<strong>5</strong>), Retirada en flexión normal al dolor (<strong>4</strong>), Flexión anormal / <em>decorticación</em> (<strong>3</strong>), Extensión anormal / <em>descerebración</em> (<strong>2</strong>), Ninguna (<strong>1</strong>).</li></ol><em>Interpretación TCE:</em> 13-15 Leve | 9-12 Moderado | <strong>&le; 8 puntos = Coma / TCE Grave (indicación clásica de intubación para proteger vía aérea)</strong> | Puntuación mínima posible (incluso en muerte encefálica) = <strong>3 puntos</strong>.</li></ul>",
+      "keyTrap": "TRES DARDOS DE GLASGOW Y ANTÍDOTOS EN TEST SAS: 1) La puntuación MÍNIMA de la Escala de Glasgow es SIEMPRE 3 PUNTOS (nunca 0) y la máxima 15 (Ocular 4 + Verbal 5 + Motora 6; <=8 indica coma grave). 2) Cánula de Guedel: en adulto se mete invertida y se gira 180º; en lactante NO se gira 180º (entra directa). 3) Antídotos de carro de urgencias: Opioides (morfina/fentanilo) = NALOXONA | Benzodiacepinas (diazepam/midazolam) = FLUMAZENILO | Paracetamol = N-ACETILCISTEÍNA.",
+      "mnemonics": [
+        "Glasgow (3 a 15 pts) = 'O-4, V-5, M-6' (Ojos 4, Verbal 5, Motora 6). <= 8 = Coma / Intubar.",
+        "Antídotos fijos: Opioides -> Naloxona | Benzodiacepinas -> Flumazenilo | Paracetamol -> N-Acetilcisteína."
+      ],
+      "normativeRefs": [
+        "PAUE Andalucía",
+        "Protocolos Carro de Paradas SAS"
+      ]
+    },
+    {
+      "id": "T23-EP3",
+      "title": "T23-EP3: Hemorragias, Tipos de Shock y Quemaduras (Grados y Regla de los 9 de Wallace)",
+      "contentHtml": "<h4>1. Hemorragias y Tipos de Shock</h4><ul><li><strong>Terminología de hemorragias exteriorizadas por orificios naturales (¡Pregunta clásica!):</strong><ul><li><strong>Epistaxis:</strong> Sangrado por fosas nasales (actuación: sentar con la <strong>cabeza inclinada hacia DELANTE</strong> —nunca hacia atrás para que no trague/aspire sangre— y comprimir alas nasales 5-10 min).</li><li><strong>Otorragia:</strong> Por el oído (¡ojo!: tras un TCE sugiere <strong>fractura de base de cráneo</strong> -> <strong>PROHIBIDO taponar</strong> el conducto auditivo; colocar sobre ese costado con gasa estéril superficial si no hay lesión cervical).</li><li><strong>Hemoptisis vs Hematemesis (¡Duelo estrella!):</strong> <strong>Hemoptisis</strong> = procede del aparato <strong>respiratorio</strong>, expulsada con la <strong>TOS</strong>, sangre <strong>roja brillante, aireada y espumosa</strong> (pH alcalino). <strong>Hematemesis</strong> = procede del aparato <strong>digestivo alto</strong>, expulsada con el <strong>VÓMITO</strong>, sangre roja oscura o en <strong>«posos de café»</strong> con restos alimentarios (pH ácido).</li><li><strong>Control de hemorragia externa en extremidad:</strong> 1.º <strong>Compresión directa</strong> firme con apósitos estériles (si se empapa el primer apósito, <strong>NO retirarlo</strong> para no arrancar el coágulo en formación: colocar otro encima). El <em>torniquete</em> queda reservado exclusivamente para hemorragias exanguinantes vitales en extremidades o amputaciones traumáticas que no ceden a compresión directa, anotando siempre la <strong>hora exacta de colocación</strong>.</li></ul></li><li><strong>Los 4 Grandes Tipos de Shock (hipoperfusión tisular generalizada con hipoxia celular):</strong> 1) <strong>Hipovolémico</strong> (el más frecuente: hemorragia masiva, quemaduras extensas, deshidratación grave -> piel fría, pálida, sudorosa, taquicardia, hipotensión y oliguria), 2) <strong>Cardiogénico</strong> (fallo de bomba: IAM masivo), 3) <strong>Obstructivo</strong> (taponamiento cardíaco, neumotórax a tensión, TEP masivo) y 4) <strong>Distributivo</strong> (vasodilatación periférica masiva: incluye el <strong>Shock Séptico</strong>, el <strong>Shock Anafiláctico</strong> —adrenalina IM— y el <strong>Shock Neurogénico</strong> medular —único que suele cursar con bradicardia y piel caliente/seca inicial—).</li></ul><h4>2. Quemaduras: Clasificación por Profundidad y Regla de los 9 de Wallace</h4><ul><li><strong>Grados de Profundidad (¡Signo doloroso diferencial!):</strong><ul><li><strong>1.er Grado (Epidérmica):</strong> <strong>Eritema</strong> rojo seco, dolorosa/escozor, <strong>SIN flictenas</strong> (ej. quemadura solar leve).</li><li><strong>2.º Grado (Dérmica):</strong> Presencia característica de <strong>FLICTENAS (ampollas)</strong>. <em>Superficial</em> (dermis papilar: muy dolorosa, lecho rosado húmedo) y <em>Profunda</em> (dermis reticular: lecho blanquecino/moteado, menos dolorosa).</li><li><strong>3.er Grado (Subdérmica / Espesor total):</strong> Destruye epidermis, dermis e hipodermis/terminaciones nerviosas -> aspecto de <strong>escara seca acartonada blanquecina, nacarada o negruzca carbonizada</strong> y es <strong>INDOLORA (anestésica) en su centro</strong> por destrucción total de los receptores nerviosos.</li></ul></li><li><strong>Cálculo de Extensión en Adulto — Regla de los 9 de Wallace (¡Suma 100 %!):</strong><ul><li><strong>Cabeza y cuello completos:</strong> <strong>9 %</strong> (4,5 % anterior + 4,5 % posterior).</li><li><strong>Tronco ANTERIOR (tórax 9 % + abdomen 9 %):</strong> <strong>18 %</strong>.</li><li><strong>Tronco POSTERIOR (espalda dorsal 9 % + lumbar/glúteos 9 %):</strong> <strong>18 %</strong>.</li><li><strong>Cada Miembro Superior completo (brazo, antebrazo y mano):</strong> <strong>9 %</strong> (4,5 % delante + 4,5 % detrás -> los dos brazos = 18 %).</li><li><strong>Cada Miembro Inferior completo (muslo, pierna y pie):</strong> <strong>18 %</strong> (9 % cara anterior + 9 % cara posterior -> las dos piernas = 36 %).</li><li><strong>Periné / Genitales:</strong> <strong>1 %</strong>. <em>*(Regla de la palma de la mano del paciente con dedos cerrados = equivale a ~<strong>1 %</strong> de su superficie corporal para quemaduras parcheadas; en lactantes/niños se usa la tabla modificada de Lund-Browder porque su cabeza representa hasta un 18-19 %).*</em></li></ul></li><li><em>Primeros auxilios térmicos:</em> Enfriar con agua corriente templada/fresca (15-20 °C, nunca hielo directo), retirar anillos/relojes precozmente antes del edema, <strong>NO despegar la ropa adherida a la piel</strong> (recortar alrededor) y cubrir con paños/apósitos estériles limpios previniendo la hipotermia.</li></ul>",
+      "tcaeRole": "Ante una epistaxis en planta inclinar la cabeza del paciente hacia DELANTE (nunca atrás); ante una otorragia post-traumática JAMÁS taponar el oído; y en una compresión de herida sangrante nunca levantar la primera gasa empapada, sino añadir otra encima.",
+      "keyTrap": "CUATRO CLÁSICOS DE URGENCIAS QUE CAEN SIEMPRE: 1) Hemoptisis (TOS, roja espumosa aireada = pulmón) vs Hematemesis (VÓMITO, oscura/posos de café = estómago). 2) Epistaxis = cabeza hacia DELANTE. Otorragia tras TCE = PROHIBIDO taponar. 3) Quemadura de 3.er grado = INDOLORA por destrucción de terminaciones nerviosas (la de 2.º grado tiene FLICTENAS y duele mucho). 4) Cuidado al sumar en la Regla de Wallace: 'Cara anterior de UN brazo' es 4,5 % (9 % es el brazo entero por delante y detrás); 'UNA pierna entera' es 18 % (9 % delante + 9 % detrás).",
+      "mnemonics": [
+        "Regla de Wallace Adulto (100 %): Cabeza 9 % + 2 Brazos (9+9=18 %) + Tronco Ant. 18 % + Tronco Post. 18 % + 2 Piernas (18+18=36 %) + Genitales 1 % = 100 %.",
+        "Quemaduras: 1.º = Eritema | 2.º = Flictena (muy dolorosa) | 3.º = Escara acartonada INDOLORA."
+      ],
+      "normativeRefs": [
+        "Guías ERC Primeros Auxilios",
+        "PAI Trauma Grave y Quemados SSPA"
+      ]
+    }
+  ],
+  "expressSummary": [
+    "SVB Adulto (ERC): Maniobra frente-mentón (tracción mandibular si trauma cervical), VOS <=10 s (gasping = parada), secuencia 30:2 en centro del tórax, profundidad 5-6 cm, ritmo 100-120/min. DEA desfibrila FV y TV sin pulso.",
+    "SVB Pediátrico sanitario (ERC): 5 ventilaciones iniciales de rescate + secuencia 15:2 (profundidad 1/3 tórax: 4 cm lactante con 2 dedos/pulgares, 5 cm niño). Cánula Guedel: giro 180º en adulto, directa sin girar en lactante.",
+    "OVACE: Si tose eficazmente -> solo animar a toser. Si obstrucción grave consciente -> 5 golpes interescapulares + 5 Heimlich abdominales (en lactante <1 año y embarazada: 5 golpes espalda + 5 compresiones TORÁCICAS, prohibido Heimlich abdominal). Si pierde consciencia -> RCP 30:2.",
+    "Escala de Coma de Glasgow: Rango de 3 (mínimo absoluto) a 15 puntos -> Ocular (4) + Verbal (5) + Motora (6). <= 8 puntos = coma grave / intubación. Antídotos: Naloxona (opioides), Flumazenilo (benzodiacepinas), N-acetilcisteína (paracetamol).",
+    "Hemorragias: Hemoptisis (tos, roja brillante espumosa, respiratoria) vs Hematemesis (vómito, posos de café, digestiva). Epistaxis: cabeza hacia DELANTE. Otorragia post-TCE: prohibido taponar. Apósito empapado: poner otro encima sin quitar el primero.",
+    "Quemaduras: 1.º grado (eritema), 2.º grado (flictenas, dolorosa), 3.er grado (escara acartonada INDOLORA). Regla de Wallace adulto: Cabeza 9 %, cada brazo entero 9 %, tronco anterior 18 %, tronco posterior 18 %, cada pierna entera 18 %, periné 1 % (palma mano paciente = 1 %)."
+  ],
+  "examRadar": [
+    {
+      "questionPattern": "Cálculo de superficie quemada con la Regla de los 9 de Wallace y grados de quemadura",
+      "whatTribunalAsks": "Un paciente adulto sufre quemaduras que afectan a todo el miembro inferior derecho, toda la cara anterior del tronco y todo el miembro superior derecho. ¿Qué porcentaje de superficie corporal quemada presenta según Wallace?",
+      "classicTrap": "Contar una pierna entera como 9 % en vez de 18 %, o contar solo el tórax (9 %) olvidando el abdomen (9 %) en el tronco anterior.",
+      "goldenAnswer": "Miembro inferior derecho completo (18 %) + Tronco anterior completo (18 %) + Miembro superior derecho completo (9 %) = 45 % de superficie corporal quemada.",
+      "frequencyTag": "Problema numérico clásico en todas las OEP TCAE"
+    },
+    {
+      "questionPattern": "Algoritmo SVB Adulto vs Pediátrico (ERC) y OVACE en lactantes",
+      "whatTribunalAsks": "¿Cuál es la actuación correcta de un profesional sanitario ante una parada cardiorrespiratoria o un atragantamiento grave en un lactante de 6 meses?",
+      "classicTrap": "Empezar en el lactante por 30 compresiones sin ventilaciones de rescate o aplicar la maniobra abdominal de Heimlich.",
+      "goldenAnswer": "En parada pediátrica sanitaria se administran 5 ventilaciones iniciales de rescate seguidas de relación 15:2 (4 cm profundidad en lactante). En OVACE grave del lactante consciente: 5 golpes interescapulares + 5 compresiones TORÁCICAS (Heimlich abdominal prohibido en <1 año).",
+      "frequencyTag": "Frecuencia altísima"
+    }
+  ],
+  "comparisonTables": [
+    {
+      "title": "Comparativa ERC Soporte Vital Básico: Adulto vs Niño vs Lactante (<1 año)",
+      "headers": [
+        "Parámetro ERC",
+        "Adulto",
+        "Niño (>1 año a pubertad)",
+        "Lactante (<1 año)"
+      ],
+      "rows": [
+        [
+          "Inicio RCP (Sanitarios)",
+          "Directo 30 compresiones",
+          "5 ventilaciones rescate iniciales",
+          "5 ventilaciones rescate (boca a boca-nariz)"
+        ],
+        [
+          "Relación Compresión:Ventilación",
+          "30 : 2",
+          "15 : 2 (sanitarios entrenados)",
+          "15 : 2 (sanitarios entrenados)"
+        ],
+        [
+          "Técnica y Profundidad",
+          "2 manos centro tórax · 5 a 6 cm",
+          "1 o 2 manos · ~5 cm (1/3 tórax)",
+          "2 dedos (o 2 pulgares) · ~4 cm (1/3 tórax)"
+        ],
+        [
+          "Frecuencia compresiones",
+          "100 - 120 / min",
+          "100 - 120 / min",
+          "100 - 120 / min"
+        ],
+        [
+          "OVACE Grave Consciente",
+          "5 espalda + 5 Heimlich abdominal",
+          "5 espalda + 5 Heimlich abdominal",
+          "5 espalda + 5 compresiones TORÁCICAS (NO Heimlich)"
+        ]
+      ]
+    },
+    {
+      "title": "Regla de los 9 de Wallace en el Adulto (Suma = 100 % SCQ)",
+      "headers": [
+        "Región Anatómica",
+        "Completo (%)",
+        "Desglose Anterior / Posterior (¡Cuidado en enunciados parciales!)"
+      ],
+      "rows": [
+        [
+          "Cabeza y cuello",
+          "9 %",
+          "4,5 % cara anterior + 4,5 % parte posterior"
+        ],
+        [
+          "Tronco Anterior (Pecho + Abdomen)",
+          "18 %",
+          "9 % tórax anterior + 9 % abdomen"
+        ],
+        [
+          "Tronco Posterior (Espalda + Glúteos)",
+          "18 %",
+          "9 % dorso superior + 9 % región lumboglútea"
+        ],
+        [
+          "Cada Miembro Superior (x2 = 18 %)",
+          "9 % cada brazo",
+          "4,5 % cara anterior + 4,5 % cara posterior"
+        ],
+        [
+          "Cada Miembro Inferior (x2 = 36 %)",
+          "18 % cada pierna",
+          "9 % cara anterior + 9 % cara posterior"
+        ],
+        [
+          "Periné / Genitales",
+          "1 %",
+          "Referencia parcheada: Palma de la mano del paciente = ~1 %"
+        ]
+      ]
+    }
+  ],
+  "mindMap": {
+    "id": "mm-t23",
+    "label": "Tema 23: RCP/DEA, OVACE, Glasgow, Hemorragias y Quemados",
+    "detail": "Guías ERC · Carro Paradas · Regla de Wallace",
+    "children": [
+      {
+        "id": "mm-t23-1",
+        "label": "SVB ERC y OVACE",
+        "detail": "Adulto 30:2 (5-6 cm, 100-120/m) · Niño sanitario: 5 rescates + 15:2 · Lactante OVACE: torácicas"
+      },
+      {
+        "id": "mm-t23-2",
+        "label": "Carro Paradas y Glasgow",
+        "detail": "Guedel (180º adulto / directo bebé) · Glasgow 3 a 15 (O4-V5-M6; <=8 coma) · Adrenalina/Naloxona"
+      },
+      {
+        "id": "mm-t23-3",
+        "label": "Hemorragias y Quemados",
+        "detail": "Hemoptisis(tos) vs Hematemesis(vómito) · Otorragia NO taponar · 3.er grado indolora · Wallace 9-18-36-1%"
+      }
+    ]
+  },
+  "visualThinkingType": "rcp_wallace_urgencias"
+}

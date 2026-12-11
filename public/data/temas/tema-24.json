@@ -1,0 +1,148 @@
+{
+  "id": 24,
+  "code": "T24",
+  "title": "Medicamentos, vías de administración, cadena de frío de vacunas, oxigenoterapia, aerosolterapia y frío/calor",
+  "block": "especifico",
+  "version": "1.1.0",
+  "lastReviewed": "2026-12-10",
+  "status": "validado",
+  "sources": [
+    "Programa de Vacunaciones de Andalucía (PVA — Andavac / Manual de Cadena de Frío de Vacunas del SAS)",
+    "Manual de Procedimientos de Oxigenoterapia, Aerosolterapia y Administración Segura de Medicamentos del SAS"
+  ],
+  "objectives": [
+    "Dominar el ciclo farmacocinético LADME, las reglas de seguridad de administración ('los 5/10 correctos'), las vías en las que colabora el TCAE (oral, sublingual, rectal, tópica, oftálmica, ótica —tracción del pabellón adulto vs niño pequeño— e inhalatoria) y los símbolos del cartonaje de medicamentos (termolábil *, estupefaciente ●, psicótropo ◐).",
+    "Memorizar al milímetro el protocolo Andavac/SAS de Cadena de Frío de las Vacunas (rango +2 ºC a +8 ºC, temperatura óptima +5 ºC, ubicación en estantes centrales sin tocar paredes ni puerta, registro máx/mín).",
+    "Diferenciar sin error los componentes de la fuente de oxígeno (manómetro vs caudalímetro/flujómetro vs humidificador con agua destilada) y los sistemas de BAJO FLUJO (gafas nasales, mascarilla simple, mascarilla con reservorio) frente a los de ALTO FLUJO (mascarilla tipo Venturi)."
+  ],
+  "sections": [
+    {
+      "id": "T24-EP1",
+      "title": "T24-EP1: Farmacocinética (LADME), Símbolos de Envases y Vías de Administración Permitidas al TCAE",
+      "contentHtml": "<h4>1. Ciclo Farmacocinético «LADME» y Símbolos Oficiales del Cartonaje</h4><ul><li><strong>LADME (lo que el organismo le hace al fármaco):</strong> 1) <strong>L</strong>iberación, 2) <strong>A</strong>bsorción (paso a sangre; la vía intravenosa NO tiene fase de absorción, biodisponibilidad 100 %), 3) <strong>D</strong>istribución, 4) <strong>M</strong>etabolismo o biotransformación (principalmente en el <strong>hígado</strong>; las vías sublingual, intravenosa y rectal inferior evitan total o parcialmente el «primer paso hepático») y 5) <strong>E</strong>xcreción o eliminación (principalmente <strong>renal</strong> por orina, además de biliar, pulmonar o leche materna). <em>(Farmacodinamia = mecanismo de acción y efecto que el fármaco produce en el organismo).</em></li><li><strong>Símbolos del envase exterior (¡Muy preguntados en test!):</strong><ul><li><strong>Estrella / Copo de nieve (✱):</strong> Medicamento <strong>TERMOLÁBIL</strong> -> conservar en frigorífico entre <strong>+2 °C y +8 °C</strong>.</li><li><strong>Círculo totalmente negro (●):</strong> <strong>Estupefaciente</strong> (requiere receta oficial especial de estupefacientes y custodia en caja fuerte con libro de contabilidad).</li><li><strong>Círculo mitad negro / mitad blanco (◐) o vacío (○):</strong> <strong>Psicótropo</strong> / receta médica. <strong>SIGRE:</strong> Punto de reciclaje ciudadano en farmacias.</li></ul></li></ul><h4>2. Vías No Parenterales (Colaboración del TCAE bajo supervisión de Enfermería)</h4><ul><li><strong>Los Correctos de Seguridad:</strong> Paciente correcto (pulsera), medicamento correcto, dosis correcta, vía correcta, hora correcta, caducidad verificada y registro inmediato.</li><li><strong>Vía Oral y Sublingual:</strong> Paciente incorporado (Fowler). En la <em>sublingual</em> (ej. nitroglicerina en angina) colocar bajo la lengua para absorción venosa rápida directa <strong>sin tragar ni masticar ni beber agua encima</strong>. No triturar jamás comprimidos de liberación retardada (<em>Retard</em>) ni con cubierta gastrorresistente/entérica.</li><li><strong>Vía Oftálmica (colirios y pomadas):</strong> Limpiar ojo del ángulo interno al externo; instilar la gota en el <strong>saco conjuntival inferior</strong> (nunca directamente sobre la córnea central sensible) sin que el gotero toque pestañas; si coinciden colirio y pomada oftálmica, aplicar <strong>1.º el colirio, esperar 5 minutos y 2.º la pomada</strong> (del ángulo interno al externo).</li><li><strong>Vía Ótica (¡Diferencia anatómica Adulto vs Niño pequeño en Examen!):</strong> Atemperar el frasco en la mano (frío en el oído provoca vértigo laberíntico), cabeza ladeada hacia el lado sano y rectificar el conducto auditivo externo tirando del pabellón auricular:<ul><li>En <strong>ADULTOS (y niños &gt; 3 años):</strong> Tirar del pabellón <strong>hacia ARRIBA y hacia ATRÁS</strong>.</li><li>En <strong>LACTANTES y NIÑOS PEQUEÑOS (&lt; 3 años):</strong> Tirar del lóbulo/pabellón <strong>hacia ABAJO y hacia ATRÁS</strong>.</li></ul></li><li><strong>Vía Rectal:</strong> Posición de <strong>Sims izquierda</strong>. (Un supositorio se introduce por su extremo plano/romo hacia dentro —contraintuitivo pero fisiológico— para que al contraerse el esfínter anal sobre la punta cónica lo impulse hacia arriba impidiendo su expulsión).</li></ul>",
+      "keyTrap": "DOS DETALLES FINOS DE ADMINISTRACIÓN: 1) Gotas óticas: en ADULTO se tira de la oreja hacia ARRIBA y ATRÁS; en NIÑO <3 AÑOS hacia ABAJO y ATRÁS. 2) Si hay pautados colirio y pomada oftálmica a la misma hora: primero SIEMPRE el colirio y 5 minutos después la pomada (si pones antes la pomada grasa impermeabiliza el ojo y el colirio resbala fuera).",
+      "mnemonics": [
+        "LADME: Liberación -> Absorción -> Distribución -> Metabolismo (Hígado) -> Excreción (Riñón).",
+        "Oreja gotas óticas: Adulto = ARRIBA y atrás | Bebé (<3 años) = ABAJO y atrás. Termolábil (*) = +2 ºC a +8 ºC."
+      ],
+      "normativeRefs": [
+        "Guía Administración Segura de Medicamentos SAS"
+      ]
+    },
+    {
+      "id": "T24-EP2",
+      "title": "T24-EP2: Cadena de Frío de las Vacunas en Andalucía (+2 ºC a +8 ºC — Protocolo Andavac SAS)",
+      "contentHtml": "<p>El mantenimiento de la <strong>Cadena de Frío</strong> desde el laboratorio fabricante hasta la administración al usuario es crítico para garantizar la inmunogenicidad vacunal.</p><h4>Reglas Exactas de Almacenamiento Vacunal en Frigorífico de Consulta (Andavac / SAS)</h4><ul><li><strong>Rango térmico obligatorio:</strong> Entre <strong>+2 °C y +8 °C</strong> (siendo la temperatura ideal de consigna <strong>+4 °C / +5 °C</strong>). Lectura y registro de temperatura actual, máxima y mínima <strong>dos veces al día</strong> (al inicio y al final de la jornada) con termómetro digital de máximas y mínimas.</li><li><strong>Prohibiciones y organización interna del frigorífico exclusivo de vacunas:</strong><ul><li><strong>PROHIBIDO guardar alimentos, bebidas o muestras biológicas</strong> en la nevera de vacunas, y <strong>PROHIBIDO colocar vacunas en los estantes de la PUERTA</strong> o en el cajón inferior de verduras (son las zonas con mayor oscilación térmica al abrir).</li><li>Se colocan en las <strong>bandejas centrales perforadas</strong> dentro de sus envases originales (protegidas de la luz), dejando espacio entre cajas para que circule el aire frío y separadas al menos <strong>5 cm de las paredes/fondo</strong> para evitar que se congelen por contacto con la placa evaporadora.</li><li>En los estantes inferiores y en el congelador (si lo tiene) se colocan <strong>acumuladores de frío y botellas de agua salada/coloreada</strong> no apta para beber como <strong>estabilizadores térmicos</strong> ante cortes eléctricos.</li><li><em>Sensibilidad térmica:</em> Las vacunas <strong>víricas vivas atenuadas</strong> (Triple Vírica, Varicela, Rotavirus, Polio oral) suelen ser las más sensibles al <strong>calor y a la luz</strong> (se sitúan en la zona más fría estable), mientras que las vacunas <strong>inactivadas/toxoide con adyuvante de aluminio</strong> (DTPa, Td, Hepatitis B, Meningococo, Neumococo, VPH) <strong>se destruyen irreversiblemente si se CONGELAN (&lt; 0 °C)</strong> (Test de agitación de floculación ante sospecha de congelación).</li></ul></li></ul>",
+      "tcaeRole": "En el Centro de Salud, el TCAE comprueba y registra a primera y última hora las temperaturas máxima y mínima de la nevera de vacunas (+2 ºC a +8 ºC), aplica rotación FEFO (primero que caduca, primero delante) y jamás coloca cajas de vacunas en la puerta ni pegadas a la pared trasera.",
+      "keyTrap": "PREGUNTA FIJA DE CADENA DE FRÍO SAS: Rango exacto = +2 ºC a +8 ºC (óptima ~+5 ºC). NUNCA poner vacunas en la puerta del frigorífico, y recuerda que las vacunas con adyuvante (Hepatitis B, tétanos/difteria) NUNCA pueden congelarse.",
+      "mnemonics": [
+        "Nevera Vacunas SAS: '+2 ºC a +8 ºC' (ideal +5 ºC) · Estantes CENTRALES · CERO puerta · CERO comida · Botellas agua abajo como masa térmica."
+      ],
+      "normativeRefs": [
+        "Manual Cadena de Frío Programa Vacunaciones Andalucía (Andavac)"
+      ]
+    },
+    {
+      "id": "T24-EP3",
+      "title": "T24-EP3: Oxigenoterapia (Bajo vs Alto Flujo: Venturi), Aerosolterapia y Termoterapia / Crioterapia",
+      "contentHtml": "<h4>1. Componentes del Sistema de Oxigenoterapia</h4><ul><li><strong>1. Fuente de $O_2$:</strong> Central hospitalaria de pared (toma blanca según código europeo de colores gases medicinales) o <strong>bombona/bala portátil</strong> (ojiva blanca; precauciones: siempre vertical y anclada, lejos de chispas/calor y <strong>prohibido usar grasas, aceites o vaselina en válvulas o labios del paciente a altos flujos</strong> por riesgo de combustión violenta).</li><li><strong>2. Manómetro de presión (con manorreductor):</strong> Mide la <strong>presión interna que queda dentro de la bala/cilindro</strong> (en $\\text{kg/cm}^2$ o bares; en toma central de pared ya viene reducida a ~3-4 bares y no lleva manómetro de cilindro).</li><li><strong>3. Caudalímetro o Flujómetro:</strong> Regula y mide el <strong>flujo de oxígeno que sale hacia el paciente en Litros por minuto ($\\text{L/min}$)</strong> (lectura en el centro de la bolita flotante).</li><li><strong>4. Humidificador:</strong> Recipiente con <strong>AGUA DESTILADA ESTÉRIL</strong> hasta la marca (nunca suero salino ni agua del grifo; en flujos bajos &le;3-4 L/min por gafas nasales hoy las guías suelen desaconsejar humidificar de rutina para reducir riesgo de contaminación bacteriana, usándose en flujos altos/prolongados).</li></ul><h4>2. Dispositivos de Administración: BAJO FLUJO vs ALTO FLUJO (¡Pregunta estrella SAS!)</h4><p><em>Nota conceptual clave:</em> «Alto» o «Bajo flujo» NO depende de si da mucho porcentaje de oxígeno, sino de si el dispositivo suministra la totalidad de la mezcla gaseosa inspirada con una <strong>$FiO_2$ (Fracción Inspirada de Oxígeno) fija e independiente del patrón respiratorio del paciente</strong>. (Aire atmosférico ambiental = <strong>21 % de $O_2$</strong>).</p><ul><li><strong>Sistemas de BAJO FLUJO ($FiO_2$ variable / aproximada según cuánto aire ambiente inspire el paciente):</strong><ul><li><strong>Gafas o cánulas nasales:</strong> Flujo de <strong>1 a 4-5 L/min</strong> ($FiO_2$ aprox. <strong>24 % - 40 %</strong>). Cómodas: permiten comer, hablar y expectorar sin quitárselas.</li><li><strong>Mascarilla facial simple:</strong> Flujo de <strong>5 a 8 L/min</strong> ($FiO_2$ ~40 % - 60 %). <em>¡Peligro!:</em> Nunca pautar menos de 5 L/min en mascarilla simple porque no lavaría el $CO_2$ espirado acumulándolo dentro (reinhalación hipercápnica).</li><li><strong>Mascarilla con bolsa Reservorio (¡Es de BAJO FLUJO pero de ALTA CONCENTRACIÓN!):</strong> Flujo de <strong>10 a 15 L/min</strong> manteniendo la bolsa siempre inflada: <em>De reinhalación parcial</em> ($FiO_2$ ~60-80 %) y <em>De NO reinhalación</em> (con válvulas unidireccionales -> alcanza la mayor concentración sin intubar: <strong>$FiO_2$ ~80 % - 95 %/cercana al 100 %</strong>, indicada en hipoxemia crítica o intoxicación por monóxido de carbono $CO$).</li></ul></li><li><strong>Sistemas de ALTO FLUJO ($FiO_2$ exacta, constante y conocida con independencia del patrón respiratorio):</strong><ul><li><strong>Mascarilla tipo VENTURI (Efecto Venturi / principio de Bernoulli):</strong> Mezcla $O_2$ puro con aire ambiente a través de ventanas regulables según flujo marcado ($FiO_2$ exactas habituales del <strong>24 %, 28 %, 31 %, 35 %, 40 % hasta 50 %</strong>). <strong>¡Es el dispositivo de ELECCIÓN en pacientes con EPOC agudizado retenedores crónicos de $CO_2$!</strong> (porque si a un EPOC retenedor le das $O_2$ descontrolado al 100 % anulas su estímulo hipóxico respiratorio provocándole depresión respiratoria / narcosis hipercápnica). <em>(También es sistema de alto flujo la Cánula Nasal de Alto Flujo —CNAF/Optiflow— calentada y humidificada hasta 60 L/min).</em></li></ul></li><li><em>Pulsioximetría ($SpO_2$ normal 95 %-100 %; en EPOC objetivo prudente 88 %-92 %):</em> Falla o da lecturas falsas ante mala perfusión periférica/hipotermia, movimiento, esmalte de uñas oscuro/uñas acrílicas o <strong>intoxicación por monóxido de carbono</strong> (la carboxihemoglobina engaña al sensor marcando falso 99-100 %).</li></ul><h4>3. Aplicación Terapéutica de Frío (Crioterapia) y Calor (Termoterapia)</h4><ul><li><strong>Frío local (Vasoconstricción):</strong> Efecto <strong>antiinflamatorio, antiedematoso, antihemorrágico, anestésico local y antipirético</strong>. Indicado en las <strong>primeras 24 - 48 horas de un traumatismo agudo</strong> (esguince, contusión). Métodos secos (bolsa de hielo, <em>cold-packs</em> siempre envueltos en paño —nunca hielo directo sobre piel— y máximo 15-20 min para evitar quemadura por frío o vasodilatación refleja paradójica) y húmedos (compresas frías, baño tibio antipirético).</li><li><strong>Calor local (Vasodilatación):</strong> Aumenta flujo sanguíneo, <strong>relajante muscular/antiespasmódico, analgésico en dolores crónicos/contracturas y favorece cicatrización/maduración de abscesos</strong>. <em>Contraindicado</em> en traumatismos agudos recientes (&lt;24-48 h), hemorragias activas, inflamaciones agudas viscerales (<strong>apendicitis aguda -> riesgo de perforación</strong>), tumores malignos o zonas con sensibilidad alterada/isquemia arterial.</li></ul>",
+      "tcaeRole": "Antes de comer, si un paciente lleva Mascarilla Venturi y tiene disnea, se solicita indicación a Enfermería para pasar temporalmente a gafas nasales equivalentes; y en mascarilla con reservorio el TCAE vigila que la bolsa esté SIEMPRE INFLADA y sin fugas.",
+      "keyTrap": "TRES TRAMPAS CLÁSICAS DE OXIGENOTERAPIA EN EL SAS: 1) La Mascarilla con Reservorio da altísima concentración de O2 (80-95 %), PERO técnicamente pertenece a los sistemas de BAJO FLUJO; el sistema clásico de ALTO FLUJO que garantiza FiO2 fija exacta para pacientes EPOC es la MASCARILLA VENTURI. 2) Manómetro mide PRESIÓN interna de la bala (kg/cm2 o bar); Caudalímetro mide FLUJO administrado (Litros/minuto). 3) El humidificador lleva AGUA DESTILADA ESTÉRIL (prohibido suero fisiológico).",
+      "mnemonics": [
+        "Oxigenoterapia: Manómetro = Presión bala (bar) | Caudalímetro = Litros/min | Humidificador = Agua destilada.",
+        "Bajo Flujo = Gafas nasales + Mascarilla simple + Mascarilla Reservorio (alta FiO2 pero bajo flujo) | Alto Flujo (FiO2 fija exacta, elección EPOC) = Mascarilla VENTURI."
+      ],
+      "normativeRefs": [
+        "Protocolos Oxigenoterapia y Aerosolterapia SAS"
+      ]
+    }
+  ],
+  "expressSummary": [
+    "Farmacología: Ciclo LADME (metabolismo principal = hígado; excreción principal = riñón). Símbolos envase: (*) Termolábil (+2 ºC a +8 ºC), (●) Estupefaciente, (◐) Psicótropo. Gotas óticas: adulto pabellón ARRIBA y atrás; niño <3 años ABAJO y atrás. Ojos: 1.º colirio y 5 min después pomada.",
+    "Cadena de frío de vacunas (Andavac SAS): Rango +2 ºC a +8 ºC (óptima +5 ºC), control máx/mín 2 veces al día, estantes centrales sin tocar paredes, PROHIBIDO en la puerta y prohibido congelar vacunas inactivadas/con adyuvante (VHB, tétanos).",
+    "Equipos O2: Manómetro (presión interna de la bombona en bar/kg·cm²), Caudalímetro (flujo en L/min), Humidificador (agua destilada estéril). Prohibidas grasas/vaselina con O2 a alta presión.",
+    "Bajo Flujo (FiO2 variable): Gafas nasales (1-4 L/min, 24-40 %), Mascarilla simple (5-8 L/min, nunca <5 L/min) y Mascarilla con Reservorio (10-15 L/min, alcanza 80-95 % sin intubar). Alto Flujo (FiO2 fija constante, elección en EPOC retenedor de CO2): Mascarilla tipo VENTURI (24-50 %) y CNAF.",
+    "Frío local (vasoconstrictor: antihemorrágico/antiedema en traumatismo agudo <24-48 h) vs Calor local (vasodilatador: contracturas crónicas; contraindicado en trauma agudo, hemorragias y apendicitis)."
+  ],
+  "examRadar": [
+    {
+      "questionPattern": "Sistemas de Alto Flujo (Venturi) frente a Bajo Flujo (Gafas, Simple y Reservorio) y Manómetro vs Caudalímetro",
+      "whatTribunalAsks": "¿Cuál de los siguientes dispositivos de oxigenoterapia es un sistema de ALTO FLUJO que proporciona una FiO2 fija e independiente del patrón respiratorio (de elección en EPOC), y qué mide el caudalímetro?",
+      "classicTrap": "Marcar la 'Mascarilla con bolsa reservorio' como sistema de alto flujo por dar casi 100 % de concentración, o confundir manómetro con caudalímetro.",
+      "goldenAnswer": "La Mascarilla tipo Venturi es el sistema clásico de ALTO FLUJO (FiO2 constante y exacta; la mascarilla con reservorio es de bajo flujo y alta concentración). El caudalímetro mide el flujo en Litros/minuto y el manómetro la presión interna de la bala.",
+      "frequencyTag": "Cae prácticamente en todos los exámenes TCAE SAS"
+    },
+    {
+      "questionPattern": "Rango térmico y colocación de vacunas en la Cadena de Frío",
+      "whatTribunalAsks": "¿Entre qué temperaturas deben conservarse las vacunas en el frigorífico del centro de salud y dónde deben ubicarse?",
+      "classicTrap": "Poner 'entre 0 ºC y 10 ºC colocando las de uso diario en los estantes de la puerta'.",
+      "goldenAnswer": "Entre +2 ºC y +8 ºC (ideal ~+5 ºC), colocadas en las bandejas centrales perforadas dejando circular el aire, separadas de las paredes y NUNCA en la puerta.",
+      "frequencyTag": "Frecuencia muy alta"
+    }
+  ],
+  "comparisonTables": [
+    {
+      "title": "Dispositivos de Oxigenoterapia: Bajo Flujo vs Alto Flujo",
+      "headers": [
+        "Dispositivo",
+        "Sistema",
+        "Flujo Habitual",
+        "FiO2 Aprox.",
+        "Indicación / Regla Clave"
+      ],
+      "rows": [
+        [
+          "Gafas Nasales",
+          "BAJO FLUJO",
+          "1 - 4 (5) L/min",
+          "24 % - 40 %",
+          "Permite comer y hablar · Cómoda en hipoxemia leve"
+        ],
+        [
+          "Mascarilla Simple",
+          "BAJO FLUJO",
+          "5 - 8 L/min",
+          "40 % - 60 %",
+          "NUNCA bajar de 5 L/min (riesgo reinhalar CO2)"
+        ],
+        [
+          "Mascarilla con Reservorio",
+          "BAJO FLUJO (Alta conc.)",
+          "10 - 15 L/min",
+          "80 % - 95 %+",
+          "Máxima FiO2 sin intubar (intoxicación CO / hipoxia grave) · Bolsa inflada"
+        ],
+        [
+          "Mascarilla VENTURI",
+          "ALTO FLUJO",
+          "3 - 15 L/min (según ventana)",
+          "24 % a 50 % EXACTA",
+          "FiO2 fija independiente del patrón · ELECCIÓN EN EPOC"
+        ]
+      ]
+    }
+  ],
+  "mindMap": {
+    "id": "mm-t24",
+    "label": "Tema 24: Farmacología, Vacunas, Oxigenoterapia y Frío/Calor",
+    "detail": "LADME · Andavac +2/+8 ºC · Venturi vs Reservorio",
+    "children": [
+      {
+        "id": "mm-t24-1",
+        "label": "Fármacos y Vías",
+        "detail": "LADME · Termolábil (*) · Ótica: adulto arriba/atrás, bebé abajo/atrás · 1.º colirio, 2.º pomada"
+      },
+      {
+        "id": "mm-t24-2",
+        "label": "Cadena Frío Vacunas",
+        "detail": "+2 ºC a +8 ºC (ideal +5 ºC) · Estantes centrales · CERO puerta · No congelar adyuvadas"
+      },
+      {
+        "id": "mm-t24-3",
+        "label": "Oxígeno y Frío/Calor",
+        "detail": "Manómetro(bar) vs Caudalímetro(L/m) · Venturi = Alto flujo (EPOC) · Reservorio = Bajo flujo alta FiO2"
+      }
+    ]
+  },
+  "visualThinkingType": "oxigeno_vacunas_farmacos"
+}

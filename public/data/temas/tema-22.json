@@ -1,0 +1,160 @@
+{
+  "id": 22,
+  "code": "T22",
+  "title": "Sistema músculo-esquelético, mecánica corporal, posiciones anatómicas, movilización, transferencias y caídas",
+  "block": "especifico",
+  "version": "1.1.0",
+  "lastReviewed": "2026-12-10",
+  "status": "validado",
+  "sources": [
+    "Manual de Movilización y Transferencia Segura de Pacientes del Servicio Andaluz de Salud (PRL / Ergonomía SAS)",
+    "Estrategia para la Seguridad del Paciente del SSPA: Prevención de Caídas (Escala de J.H. Downton y Morse)"
+  ],
+  "objectives": [
+    "Dominar la anatomofisiología osteoarticular básica (206 huesos, tipos de huesos y articulaciones sinartrosis/anfiartrosis/diartrosis, planos sagital/frontal/transversal) y las reglas de Mecánica Corporal ergonómica del TCAE.",
+    "Distinguir sin un solo error TODAS las posiciones anatómicas básicas y quirúrgicas (Supino, Prono, Lateral, Fowler/Semi-Fowler, Sims, Trendelenburg, Morestin/Antitrendelenburg, Litotomía/Ginecológica, Genupectoral/Mahometana, Roser/Proetz y Kraske/Navaja sevillana) con sus indicaciones clínicas.",
+    "Aplicar las técnicas seguras de movilización, transferencia cama-sillón-camilla, uso de grúa, muletas/bastón (¡en qué mano va el bastón!) y escalas de prevención de caídas del SAS (Downton y Morse)."
+  ],
+  "sections": [
+    {
+      "id": "T22-EP1",
+      "title": "T22-EP1: Anatomía Osteoarticular Básica, Planos Anatómicos y Reglas de Mecánica Corporal del TCAE",
+      "contentHtml": "<h4>1. Esqueleto Humano (206 huesos en el adulto), Articulaciones y Planos</h4><ul><li><strong>Estructura ósea y tipos de huesos:</strong><ul><li><em>Huesos largos</em> (predomina longitud; constan de <strong>diáfisis</strong> central con canal medular amarillo, dos extremos o <strong>epífisis</strong> con hueso esponjoso y médula ósea roja hematopoyética, <strong>metáfisis</strong> o cartílago de crecimiento entre ambas y membrana externa vascularizada e inervada llamada <strong>periostio</strong>; ej. fémur —el más largo—, húmero, tibia, radio, cúbito).</li><li><em>Huesos cortos</em> (carpo: 8 huesos; tarso: 7 huesos como calcáneo y astrágalo), <em>Huesos planos</em> (escápula, esternón, costillas —12 pares: 7 verdaderas, 3 falsas y 2 flotantes—, coxal y bóveda craneal) e <em>Irregulares</em> (<strong>columna vertebral: 33-34 vértebras -> 7 cervicales —C1 Atlas, C2 Axis—, 12 dorsales/torácicas, 5 lumbares, 5 sacras fusionadas y 4-5 coccígeas</strong>).</li><li><em>Células óseas:</em> <strong>Osteoblastos</strong> (forman matriz ósea joven), <strong>Osteocitos</strong> (células óseas maduras) y <strong>Osteoclastos</strong> (resorción/destrucción remodeladora del hueso).</li></ul></li><li><strong>Clasificación Funcional de las Articulaciones (¡Pregunta fija!):</strong><ol><li><strong>Sinartrosis (Fibrosas — INMÓVILES):</strong> Sin movimiento (ej. suturas de los huesos del cráneo).</li><li><strong>Anfiartrosis (Cartilaginosas — SEMIMÓVILES):</strong> Movimiento limitado (ej. sínfisis del pubis y discos intervertebrales).</li><li><strong>Diartrosis (Sinoviales — MUY MÓVILES):</strong> Poseen cápsula articular, membrana y líquido sinovial, cartílago hialino y ligamentos (ej. hombro enartrosis, rodilla tróclea, cadera). <em>Nota:</em> Los <strong>ligamentos</strong> unen hueso con hueso; los <strong>tendones</strong> unen músculo con hueso.</li></ol></li><li><strong>Los 3 Planos Anatómicos (sobre la posición anatómica estándar: bipedestación erguida con palmas hacia delante en supinación):</strong><ul><li><strong>Plano Sagital (o Medio):</strong> Vertical anteroposterior que divide el cuerpo en mitad <strong>derecha e izquierda</strong>.</li><li><strong>Plano Frontal o Coronal:</strong> Vertical lateral que divide el cuerpo en parte <strong>anterior (ventral) y posterior (dorsal)</strong>.</li><li><strong>Plano Transversal u Horizontal (Axial):</strong> Divide el cuerpo en parte <strong>superior (craneal) e inferior (caudal)</strong>.</li></ul></li></ul><h4>2. Reglas de Oro de la Mecánica Corporal Ergonómica del TCAE</h4><ul><li><strong>1. Espalda recta y rodillas flexionadas:</strong> Mantener la columna alineada y hacer la fuerza con los grandes músculos de las <strong>piernas (cuádriceps y glúteos)</strong>, nunca doblando la cintura con las piernas rígidas.</li><li><strong>2. Ampliar la base de sustentación y bajar el centro de gravedad:</strong> Separar los pies (~30 cm) adelantando ligeramente uno en la dirección del movimiento.</li><li><strong>3. Acercar la carga lo máximo posible al propio cuerpo</strong> (centro de gravedad del paciente pegado al del TCAE) y subir la cama a la altura de la cadera/pelvis del profesional.</li><li><strong>4. PROHIBIDO girar el tronco (torsión lumbar) mientras se sostiene peso:</strong> Se debe pivotar moviendo los pies en bloque.</li><li><strong>5. Deslizar o empujar mejor que levantar</strong> (usar sábanas deslizantes/transfer) y contraer musculatura abdominal y glútea antes del esfuerzo espirando durante el levantamiento.</li></ul>",
+      "keyTrap": "TRES CONCEPTOS ANATÓMICOS CLÁSICOS: 1) Sinartrosis = inmóvil (cráneo) | Anfiartrosis = semimóvil (sínfisis pubis/vértebras) | Diartrosis = móvil sinovial (rodilla/hombro). 2) Columna vertebral = 7 Cervicales (C1 Atlas, C2 Axis), 12 Dorsales, 5 Lumbares, 5 Sacras, 4-5 Coccígeas. 3) Osteoblasto = fabrica hueso; Osteoclasto = destruye/reabsorbe hueso.",
+      "mnemonics": [
+        "Vértebras: 'Desayuno a las 7 (Cervicales), Almuerzo a las 12 (Dorsales), Merienda a las 5 (Lumbares)' + 5 Sacras + 4-5 Cóccix.",
+        "Articulaciones (de menos a más movimiento): 'S-A-D' -> Sinartrosis (0), Anfiartrosis (semi), Diartrosis (móvil sinovial)."
+      ],
+      "normativeRefs": [
+        "Guía Ergonómica Manipulación Manual de Pacientes SAS / INSST"
+      ]
+    },
+    {
+      "id": "T22-EP2",
+      "title": "T22-EP2: Todas las Posiciones Anatómicas y Quirúrgicas (Indicaciones Clínicas Exactas)",
+      "contentHtml": "<p>Este apartado es una mina de preguntas directas en todas las convocatorias TCAE del SAS. Debes identificar cada posición por sus grados, postura e indicación clínica:</p><ul><li><strong>1. Decúbito Supino o Dorsal:</strong> Tumbado boca arriba en plano horizontal. <em>Indicaciones:</em> exploración física anterior (tórax/abdomen), postoperatorio sin riesgo de vómito, RCP básica sobre plano duro, cambios posturales.</li><li><strong>2. Decúbito Prono o Ventral:</strong> Tumbado boca abajo con cabeza ladeada. <em>Indicaciones:</em> cirugía/exploración dorsal, alternativa postural en UPP sacras y <strong>mejora de la oxigenación en Síndrome de Distrés Respiratorio Agudo (SDRA grave en UCI)</strong>.</li><li><strong>3. Decúbito Lateral (Derecho o Izquierdo):</strong> De costado (a <strong>30º</strong> con almohadas para prevención de UPP; con almohada entre rodillas y bajo brazo superior).</li><li><strong>4. Posición de Fowler y variantes (¡Grados de examen!):</strong><ul><li><strong>Fowler estándar (45º - 60º):</strong> Semisentado con rodillas ligeramente flexionadas. <em>Indicaciones estrella:</em> pacientes con <strong>patología respiratoria / disnea (EPOC, asma, insuficiencia cardíaca)</strong> porque baja el diafragma y facilita la expansión pulmonar, alimentación oral/SNG, drenaje torácico.</li><li><strong>Semi-Fowler:</strong> Cabecero a <strong>30º</strong> (ideal en Nutrición Enteral continua y límite anticizalla UPP).</li><li><strong>Fowler Alta:</strong> Cabecero a <strong>80º - 90º</strong> (alimentación en disfagia, exploración ORL).</li></ul></li><li><strong>5. Posición de Sims (o Semiprona / Inglesa / Seguridad modificada):</strong> Intermedia entre decúbito lateral y decúbito prono (brazo inferior extendido detrás del cuerpo, brazo superior flexionado y pierna superior muy flexionada hacia el abdomen, pierna inferior casi recta). <em>Indicaciones estrella:</em> <strong>administración de enemas y medicación rectal (Sims izquierda)</strong>, exploración rectal y <strong>pacientes inconscientes con respiración espontánea</strong> para evitar aspiración de vómito/secreciones (Posición Lateral de Seguridad).</li><li><strong>6. Posición de Trendelenburg:</strong> Decúbito supino pero con todo el plano de la cama inclinado (~30º-45º) de modo que la <strong>CABEZA queda MÁS BAJA que los pies</strong>. <em>Indicaciones:</em> <strong>lipotimia / síncope</strong> (favorece retorno venoso cerebral; en shock hipovolémico actual se prefiere supino horizontal con solo elevación pasiva de piernas 30º sin bajar la cabeza), drenaje postural bronquial de lóbulos inferiores y <strong>cirugía pélvica / abdominal inferior</strong> (desplaza las asas intestinales hacia el diafragma despejando la pelvis).</li><li><strong>7. Posición de Antitrendelenburg, Trendelenburg Inversa o de MORESTIN (¡Sinónimo muy preguntado!):</strong> Plano inclinado completo pero con la <strong>CABEZA MÁS ALTA que los pies</strong>. <em>Indicaciones:</em> <strong>reflujo gastroesofágico / hernia de hiato</strong>, <strong>hipertensión intracraneal (HTIC) / traumatismo craneoencefálico</strong> (favorece drenaje venoso yugular sin flexionar cuello) y cirugía de tiroides, vesícula biliar o abdomen superior.</li><li><strong>8. Posición Ginecológica o de Litotomía:</strong> Decúbito supino con pelvis al borde de la mesa y piernas flexionadas y separadas apoyadas en <strong>perneras o estribos</strong>. <em>Indicaciones:</em> parto, exploraciones e intervenciones ginecológicas, lavado genital, sondaje vesical femenino, cirugía perineal/transuretral (RTU).</li><li><strong>9. Posición Genupectoral o Mahometana:</strong> Paciente arrodillado apoyando el pecho y la cabeza ladeada sobre la cama, con caderas elevadas y muslos perpendiculares a la cama. <em>Indicaciones:</em> <strong>exploraciones rectales, prostáticas y sigmoidoscopias / colonoscopias</strong>.</li><li><strong>10. Posición de Roser o Proetz:</strong> Decúbito supino con hombros en el borde superior del colchón y la <strong>cabeza colgando fuera en hiperextensión</strong>. <em>Indicaciones:</em> <strong>lavado del cabello en paciente encamado</strong>, intubación endotraqueal, exploraciones faríngeas y cirugía de bocio/cuello o instilación nasal.</li><li><strong>11. Posición de Kraske, Jackknife o en «Navaja Sevillana»:</strong> Decúbito prono pero con la mesa quebrada en ángulo a nivel de las caderas (pelvis/glúteos en el punto más alto y cabeza y piernas inclinadas hacia abajo). <em>Indicación exclusiva de examen:</em> <strong>cirugía proctológica / anorrectal (hemorroides, fístulas anales, sinus pilonidal / quiste sacro)</strong>.</li></ul>",
+      "keyTrap": "CINCO SINÓNIMOS QUE DECIDEN PREGUNTAS EN EL SAS: 1) MORESTIN = Antitrendelenburg (cabeza más alta que pies -> hernia de hiato / HTIC / tiroides). 2) ROSER = Proetz (cabeza colgando -> lavar pelo en cama / intubación). 3) KRASKE = Navaja Sevillana o Jackknife (prono con caderas elevadas -> cirugía hemorroidal/proctológica). 4) MAHOMETANA = Genupectoral (rodillas y pecho -> exploración rectal/próstata). 5) LITOTOMÍA = Ginecológica (perneras).",
+      "mnemonics": [
+        "Morestin ('Más arriba') = Antitrendelenburg (cabeza alta) vs Trendelenburg (cabeza baja).",
+        "Kraske = Navaja Sevillana = Cirugía proctológica (hemorroides/sinus pilonidal) · Roser = Pelo colgando · Sims Izquierda = Enemas."
+      ],
+      "normativeRefs": [
+        "Manual Procedimientos Enfermería y Quirófano SAS"
+      ]
+    },
+    {
+      "id": "T22-EP3",
+      "title": "T22-EP3: Técnicas de Movilización, Transferencias, Uso de Bastón/Muletas y Prevención de Caídas SAS",
+      "contentHtml": "<h4>1. Movilizaciones y Transferencias Fundamentales</h4><ul><li><strong>Movilización activa vs pasiva:</strong> <em>Activa</em> = realizada voluntariamente por el propio paciente (asistida o resistida); <em>Pasiva</em> = realizada por el profesional sobre segmentos de un paciente que no puede moverlos por sí mismo (previene anquilosis, contracturas y trombosis venosa profunda). Al levantar por primera vez a un paciente tras encamamiento prolongado, hacerlo de forma <strong>gradual</strong> (primero Fowler -> luego sentado al borde de la cama con piernas colgando unos minutos vigilando pulso/palidez/mareo por <strong>hipotensión ortostática</strong> -> finalmente bipedestación/sillón).</li><li><strong>Subir al paciente hacia la cabecera de la cama:</strong><ul><li><em>Si colabora (1 TCAE):</em> Cama horizontal (frenada siempre primero), almohada apoyada contra el cabecero para evitar golpes, paciente flexiona rodillas apoyando plantas de los pies y se agarra al triángulo de Balkan (o el TCAE pasa brazos bajo hombros/caderas) impulsándose a la señal.</li><li><em>Si NO colabora (2 TCAE obligatorios):</em> Un TCAE a cada lado frente a frente, cama horizontal y a altura de cadera, sábana entremetida o deslizante bajo hombros-pelvis y desplazamiento coordinado basculando el peso de un pie al otro sin girar espalda.</li></ul></li><li><strong>Transferencia Cama -> Sillón / Silla de ruedas:</strong> Frenar <strong>AMBOS</strong> (cama y silla de ruedas con reposapiés abatidos/retirados), situar el sillón paralelo o en ángulo de 30-45º pegado a la cama <strong>en el LADO SANO (lado más fuerte) del paciente</strong> (ej. en hemipléjico derecho, colocar el sillón a su izquierda para que pivote sobre su pierna izquierda sana). Si no mantiene bipedestación en absoluto: usar <strong>grúa de movilización con arnés</strong> (cruzando las bandas de las piernas del arnés para que no resbale por el hueco central).</li><li><strong>Paso Cama -> Camilla con paciente no colaborador:</strong> Mínimo <strong>3 profesionales</strong> colocados todos del mismo lado (el de la camilla o en triángulo), sujetando: 1.º cabeza-hombros-tórax, 2.º espalda-caderas-glúteos y 3.º muslos-piernas-tobillos, acercándolo primero al pecho de los tres al unísono antes de depositarlo (o usando tabla rígida deslizante / <em>rollboard</em> entre 2 personas).</li></ul><h4>2. Ayudas para la Deambulación: ¿En qué mano se lleva el Bastón? (¡Trampa Clásica!)</h4><ul><li><strong>Regla biomecánica del bastón (¡Mucha gente la falla por intuición errónea!):</strong> El bastón o muleta única se sujeta <strong>SIEMPRE con la MANO DEL LADO SANO (contralateral a la pierna lesionada o débil)</strong>, a la altura del <strong>trocánter mayor del fémur</strong> (con el codo ligeramente flexionado ~20-30º), avanzando simultáneamente el bastón y la pierna afectada para repartir la carga.</li><li><strong>Subir y bajar escaleras con muletas/bastón:</strong> Regla de oro hospitalaria: <strong><em>«El bueno sube al cielo y el malo baja al infierno»</em></strong> -> Al <strong>SUBIR</strong> escalones avanza primero la <strong>pierna SANA</strong> (y detrás suben muletas + pierna mala); al <strong>BAJAR</strong> escalones bajan primero las <strong>muletas + pierna AFECTADA</strong> (sosteniendo el peso atrás con la pierna sana).</li></ul><h4>3. Prevención de Caídas en el SSPA (Escalas de Downton y Morse)</h4><ul><li>En la Estrategia para la Seguridad del Paciente del SAS se evalúa el riesgo de caídas al ingreso mediante la <strong>Escala de J.H. Downton</strong> (5 dimensiones: caídas previas, medicamentos sedantes/hipotensores/diuréticos, déficits sensoriales, estado mental confuso y deambulación insegura -> <strong>&ge; 3 puntos = ALTO RIESGO de caídas</strong>) o la <strong>Escala de Morse</strong> (&ge; 45-50 alto riesgo).</li><li><em>Medidas preventivas del TCAE:</em> Cama frenada en su <strong>posición más baja</strong>, timbre y objetos personales al alcance, iluminación nocturna tenue, calzado cerrado antideslizante (prohibidas zapatillas destalonadas tipo chancla o caminar solo con calcetines), suelos secos señalizados y barandillas laterales según valoración individualizada.</li></ul>",
+      "tcaeRole": "Recordar que en un paciente con hemiparesia/hemiplejia la silla de ruedas se coloca por su LADO SANO para la transferencia, y cuando camina con un bastón debe llevarlo en la MANO DEL LADO SANO a la altura del trocánter mayor.",
+      "keyTrap": "TRES PREGUNTAS CAZADORAS DE NOTA EN MOVILIZACIÓN Y CAÍDAS: 1) Si un paciente tiene lesionada la cadera o rodilla DERECHA, ¿en qué mano lleva el bastón? -> En la mano IZQUIERDA (lado SANO, nunca en el lado lesionado). 2) Al subir escaleras con muletas sube primero la pierna SANA; al bajar, bajan primero muletas + pierna LESIONADA. 3) En la Escala de riesgo de caídas de J.H. Downton usada en Diraya/SAS, puntuación >= 3 puntos indica ALTO RIESGO de caídas.",
+      "mnemonics": [
+        "Bastón = SIEMPRE en la mano del LADO SANO (altura trocánter mayor, codo 20-30º).",
+        "Escaleras con muletas: 'La pierna SANA sube primero al cielo; la MALA (con muleta) baja primero al infierno'.",
+        "Escala de Caídas J.H. Downton: >= 3 puntos = Alto Riesgo."
+      ],
+      "normativeRefs": [
+        "Estrategia Seguridad Paciente SSPA (Prevención Caídas)",
+        "Manual Movilización SAS"
+      ]
+    }
+  ],
+  "expressSummary": [
+    "Esqueleto adulto: 206 huesos. Columna: 7 cervicales (Atlas/Axis), 12 dorsales, 5 lumbares, 5 sacras, 4-5 coccígeas. Articulaciones: Sinartrosis (inmóvil, cráneo), Anfiartrosis (semimóvil, pubis/vértebras), Diartrosis (móvil sinovial). Planos: Sagital (derecha/izquierda), Frontal/Coronal (anterior/posterior), Transversal (superior/inferior).",
+    "Mecánica corporal TCAE: Espalda recta, rodillas flexionadas (fuerza con piernas), pies separados (amplia base), carga pegada al cuerpo y prohibido girar el tronco con peso (pivotar pies).",
+    "Posiciones clave: Fowler 45-60º (disnea/respiratorios, SNG), Semi-Fowler 30º (NE continua), Sims izquierda (enemas e inconscientes), Trendelenburg (cabeza más baja que pies: lipotimia, cirugía pélvica), Morestin/Antitrendelenburg (cabeza más alta: hernia hiato, HTIC, tiroides), Litotomía (ginecológica), Genupectoral/Mahometana (rodillas-pecho: exploración rectal/próstata), Roser/Proetz (cabeza colgando: lavar pelo en cama, intubación), Kraske/Navaja Sevillana (prono quebrado con caderas arriba: cirugía hemorroides/proctológica).",
+    "Transferencia y deambulación: En hemiplejia colocar el sillón en el LADO SANO. El bastón se lleva SIEMPRE en la mano del LADO SANO (altura trocánter). Escaleras: sube primero pierna sana; bajan primero muletas + pierna lesionada.",
+    "Prevención de caídas SAS: Escala J.H. Downton (>= 3 puntos = alto riesgo); cama frenada en posición baja, timbre accesible, luz nocturna y calzado cerrado antideslizante."
+  ],
+  "examRadar": [
+    {
+      "questionPattern": "Sinónimos e indicaciones quirúrgicas/clínicas de las Posiciones (Morestin, Kraske, Roser, Sims, Genupectoral)",
+      "whatTribunalAsks": "¿Con qué otro nombre se conoce la posición de Antitrendelenburg o qué posición se emplea en cirugía hemorroidal/proctológica (Kraske)?",
+      "classicTrap": "Confundir Trendelenburg con Morestin (Antitrendelenburg), o confundir Genupectoral con Litotomía o Kraske.",
+      "goldenAnswer": "Antitrendelenburg = Posición de Morestin (cabeza más alta que pies: hernia de hiato, HTIC, tiroides). Kraske = Navaja Sevillana (cirugía proctológica/hemorroides). Roser = Proetz (cabeza colgando: lavar pelo/intubar). Sims izquierda = enemas.",
+      "frequencyTag": "Cae en el 100 % de las OEP TCAE del SAS"
+    },
+    {
+      "questionPattern": "Mano correcta del bastón, técnica en escaleras y Escala de Downton",
+      "whatTribunalAsks": "En un paciente con artrosis o lesión en miembro inferior derecho, ¿en qué mano debe sujetar el bastón y a qué altura debe regularse?",
+      "classicTrap": "Contestar 'En la mano derecha (mismo lado afectado) a la altura de la cintura'.",
+      "goldenAnswer": "En la mano IZQUIERDA (lado sano, contralateral al miembro afectado), regulado a la altura del trocánter mayor del fémur (codo en flexión de 20-30º). En la escala de caídas de Downton, >= 3 puntos indica alto riesgo.",
+      "frequencyTag": "Pregunta discriminadora muy frecuente"
+    }
+  ],
+  "comparisonTables": [
+    {
+      "title": "Tabla Maestra de Posiciones Anatómicas y Quirúrgicas para Examen SAS",
+      "headers": [
+        "Posición (y Sinónimo)",
+        "Descripción Postural Exacta",
+        "Indicaciones Estrella en Preguntas de Test"
+      ],
+      "rows": [
+        [
+          "Fowler (45º-60º) / Semi-Fowler (30º)",
+          "Semisentado con cabecero elevado",
+          "Disnea / EPOC / Insuf. cardíaca, SNG y alimentación"
+        ],
+        [
+          "Sims (Inglesa / Semiprona)",
+          "Entre lateral y prono, pierna superior flexionada",
+          "Enemas y vía rectal (Sims izq.) · Paciente inconsciente"
+        ],
+        [
+          "Trendelenburg",
+          "Supino en plano inclinado: CABEZA MÁS BAJA que pies",
+          "Lipotimia/síncope, cirugía pélvica, drenaje postural basal"
+        ],
+        [
+          "Morestin (Antitrendelenburg)",
+          "Supino en plano inclinado: CABEZA MÁS ALTA que pies",
+          "Hernia de hiato / RGE, Hipertensión intracraneal, cirugía tiroides/vesícula"
+        ],
+        [
+          "Roser (o Proetz)",
+          "Supino con hombros al borde y CABEZA COLGANDO",
+          "Lavado de cabello en cama, intubación endotraqueal, ORL/bocio"
+        ],
+        [
+          "Litotomía (Ginecológica)",
+          "Supino con piernas flexionadas y abiertas en perneras",
+          "Parto, ginecología, lavado genital, sondaje vesical femenino"
+        ],
+        [
+          "Genupectoral (Mahometana)",
+          "Arrodillado apoyando pecho sobre cama y pelvis alta",
+          "Exploraciones rectales, próstata y rectosigmoidoscopia"
+        ],
+        [
+          "Kraske (Navaja Sevillana / Jackknife)",
+          "Prono quebrado con caderas/glúteos en la cima",
+          "Cirugía proctológica (hemorroides, fístulas anales, quiste pilonidal)"
+        ]
+      ]
+    }
+  ],
+  "mindMap": {
+    "id": "mm-t22",
+    "label": "Tema 22: Osteoarticular, Mecánica Corporal, Posiciones y Caídas",
+    "detail": "206 huesos · Atlas Posiciones · Escala Downton",
+    "children": [
+      {
+        "id": "mm-t22-1",
+        "label": "Anatomía y Ergonomía",
+        "detail": "Columna 7C-12D-5L-5S-4C · Sinartrosis/Anfiartrosis/Diartrosis · Espalda recta, piernas flexionadas"
+      },
+      {
+        "id": "mm-t22-2",
+        "label": "Posiciones Estrella",
+        "detail": "Fowler(disnea) · Sims(enema) · Morestin(cabeza alta) · Roser(pelo) · Kraske(navaja, hemorroides)"
+      },
+      {
+        "id": "mm-t22-3",
+        "label": "Movilización y Caídas",
+        "detail": "Sillón y Bastón en LADO SANO (trocánter) · Escaleras: sana sube, mala baja · Downton >=3 riesgo"
+      }
+    ]
+  },
+  "visualThinkingType": "posiciones_movilizacion"
+}

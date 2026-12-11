@@ -1,0 +1,160 @@
+{
+  "id": 21,
+  "code": "T21",
+  "title": "Alimentación y nutrición: nutrientes, dietas terapéuticas, disfagia, nutrición enteral (SNG/PEG) y parenteral",
+  "block": "especifico",
+  "version": "1.1.0",
+  "lastReviewed": "2026-12-10",
+  "status": "validado",
+  "sources": [
+    "Manual de Dietética Hospitalaria y Nutrición Clínica de Unidades de Nutrición del SSPA",
+    "Protocolos de Cuidados en Disfagia Orofaríngea (MECV-V) y Nutrición Enteral/Parenteral (SENPE / SAS)"
+  ],
+  "objectives": [
+    "Diferenciar alimentación de nutrición, calcular el valor calórico exacto de Atwater (Glúcidos 4 kcal/g, Proteínas 4 kcal/g, Lípidos 9 kcal/g) y memorizar las vitaminas liposolubles (A, D, E, K) e hidrosolubles (complejo B y C) con sus enfermedades carenciales clásicas.",
+    "Dominar la progresión de las dietas terapéuticas hospitalarias (absoluta -> hídrica -> líquida -> semiblanda -> blanda -> basal) y las dietas específicas por patología, así como el manejo seguro de la disfagia.",
+    "Conocer todos los tipos de sondas digestivas (Levin, Salem de 2 luces, Sengstaken-Blakemore de 3 luces para varices esofágicas, Cantor/Miller-Abbott nasoentéricas, gastrostomía PEG) y los cuidados críticos del TCAE en nutrición enteral (posición Fowler 30-45º) y parenteral."
+  ],
+  "sections": [
+    {
+      "id": "T21-EP1",
+      "title": "T21-EP1: Nutrientes (Energéticos, Plásticos y Reguladores), Números de Atwater y Vitaminas",
+      "contentHtml": "<h4>1. Conceptos Base y Clasificación Funcional de los Nutrientes</h4><ul><li><strong>Alimentación vs Nutrición:</strong> La <em>alimentación</em> es un acto externo, <strong>voluntario, consciente y educable</strong> de elección e ingestión de alimentos; la <em>nutrición</em> es un conjunto de procesos fisiológicos internos, <strong>involuntarios e inconscientes</strong> (digestión, absorción, metabolismo y excreción celular).</li><li><strong>Función y Valor Energético (Números de Atwater — ¡Cifras fijas!):</strong><ul><li><strong>Glúcidos o Hidratos de Carbono (Función energética inmediata, 50 %-55 % kcal totales):</strong> Aportan <strong>4 kcal / gramo</strong> (monosacáridos: glucosa, fructosa, galactosa; disacáridos: sacarosa, lactosa, maltosa; polisacáridos: almidón, glucógeno y fibra celulósica no digerible reguladora del tránsito).</li><li><strong>Lípidos o Grasas (Función energética de reserva, 30 %-35 % kcal totales — &lt;7-10 % saturadas, priorizando monoinsaturado ácido oleico AOVE):</strong> Aportan <strong>9 kcal / gramo</strong> (ácidos grasos esenciales: linoleico omega-6 y linolénico omega-3).</li><li><strong>Proteínas o Prótidos (Función PLÁSTICA o estructural de tejidos, enzimas y anticuerpos, 12 %-15 % kcal totales):</strong> Aportan <strong>4 kcal / gramo</strong> (aminoácidos esenciales que el cuerpo no sintetiza).</li><li><em>Nota:</em> El alcohol etílico aporta <strong>7 kcal/g</strong> («calorías vacías» sin valor nutricional).</li><li><strong>Agua, Minerales (Ca, P, Fe, Na, K, I, F) y Vitaminas:</strong> Tienen función <strong>REGULADORA</strong> (y plástica ósea en Ca/P) y aportan <strong>0 kcal</strong>.</li></ul></li></ul><h4>2. Tabla Sagrada de Vitaminas y Enfermedades Carenciales (¡Favorita en exámenes SAS y tipo MAD!)</h4><ul><li><strong>Vitaminas LIPOSOLUBLES (Regla «K-E-D-A» — solubles en grasas, se almacenan en hígado/tejido adiposo y su exceso puede causar hipervitaminosis tóxica):</strong><ul><li><strong>Vitamina A (Retinol):</strong> Visión crepuscular y epitelios -> Déficit: <strong>Ceguera nocturna (hemeralopía) y xeroftalmia</strong> (manchas de Bitot).</li><li><strong>Vitamina D (Calciferol):</strong> Absorción intestinal de calcio y fósforo -> Déficit: <strong>Raquitismo</strong> en niños y <strong>Osteomalacia</strong> en adultos.</li><li><strong>Vitamina E (Tocoferol):</strong> Antioxidante celular de membranas y fertilidad -> Déficit: anemia hemolítica en prematuros.</li><li><strong>Vitamina K (Filoquinona / Menaquinona):</strong> Síntesis hepática de factores de <strong>coagulación</strong> (II, VII, IX, X) -> Déficit: <strong>Hemorragias</strong> (por eso se administra profilaxis intramuscular al recién nacido; antagonizada por el Sintrom®/acenocumarol).</li></ul></li><li><strong>Vitaminas HIDROSOLUBLES (Complejo B y Vitamina C — solubles en agua, no se acumulan salvo $B_{12}$ hepática y se eliminan por orina):</strong><ul><li><strong>$B_1$ (Tiamina):</strong> Déficit -> <strong>Beriberi</strong> y encefalopatía de <strong>Wernicke-Korsakoff</strong> (típica en alcoholismo crónico).</li><li><strong>$B_2$ (Riboflavina):</strong> Déficit -> Queilosis/boqueras, glositis.</li><li><strong>$B_3$ (Niacina / Ácido nicotínico):</strong> Déficit -> <strong>Pelagra</strong> («las 3 D»: Dermatitis fotosensible, Diarrea y Demencia).</li><li><strong>$B_6$ (Piridoxina):</strong> Polineuropatías (se da junto a isoniazida antituberculosa).</li><li><strong>$B_9$ (Ácido Fólico):</strong> Déficit -> Anemia megaloblástica y <strong>defectos del tubo neural fetal (espina bífida / anencefalia)</strong> en el embarazo.</li><li><strong>$B_{12}$ (Cianocobalamina, requiere Factor Intrínseco gástrico de Castle):</strong> Déficit -> <strong>Anemia perniciosa / megaloblástica</strong> y degeneración neurológica (atención en gastrectomizados y veganos estrictos sin suplemento).</li><li><strong>Vitamina C (Ácido Ascórbico):</strong> Síntesis de colágeno y favorece absorción del hierro -> Déficit -> <strong>Escorbuto</strong> (encías sangrantes, petequias, mala cicatrización).</li></ul></li></ul>",
+      "keyTrap": "TRES PREGUNTAS CLÁSICAS DE NUTRIENTES: 1) Función principal de las PROTEÍNAS = PLÁSTICA o estructural (aportan 4 kcal/g, igual que los glúcidos, mientras que los lípidos aportan 9 kcal/g). 2) Las únicas 4 vitaminas LIPOSOLUBLES son A, D, E y K ('KEDA'); todas las demás (C y grupo B) son hidrosolubles. 3) Parejas déficit-enfermedad: B1 = Beriberi/Wernicke | B3 = Pelagra (3 D) | B9 = Espina bífida | B12 = Anemia perniciosa | C = Escorbuto | D = Raquitismo/Osteomalacia | K = Hemorragias.",
+      "mnemonics": [
+        "Atwater kcal/g: '4 - 9 - 4' (Glúcidos 4, Lípidos 9, Proteínas 4). Vitaminas Liposolubles = 'K-E-D-A'.",
+        "Déficits estrella: C -> esCorbuto | D -> raquitismo/osteomalacia | B1 -> Beriberi | B3 -> Pelagra (3D) | B12 -> Perniciosa."
+      ],
+      "normativeRefs": [
+        "Recomendaciones Nutricionales SENC / Unidades Nutrición SSPA"
+      ]
+    },
+    {
+      "id": "T21-EP2",
+      "title": "T21-EP2: Progresión de Dietas Terapéuticas Hospitalarias y Manejo Seguro de la Disfagia",
+      "contentHtml": "<h4>1. Dietas Progresivas Postoperatorias (Orden exacto de tolerancia)</h4><ol><li><strong>Dieta Absoluta (NPO — <em>Nil per os</em>):</strong> Prohibición total de ingerir sólidos y líquidos por vía oral (ni siquiera agua). Indicada en preoperatorio inmediato (ayuno general ~6-8 h sólidos / 2 h líquidos claros según protocolo anestésico), postoperatorio inmediato hasta recuperar reflejos/peristaltismo, pancreatitis aguda inicial, coma sin vía enteral o hemorragia digestiva activa.</li><li><strong>Dieta Hídrica:</strong> Inicio de tolerancia oral (~6-24 h): exclusivamente agua, infusiones suaves (manzanilla/tila) o caldo vegetal desgrasado a pequeños sorbos a temperatura ambiente.</li><li><strong>Dieta Líquida (completa):</strong> Añade leche (a veces se pospone por meteorismo), zumos colados, caldos y batidos líquidos.</li><li><strong>Dieta Semilíquida / Semiblanda o Triturada (Turmix):</strong> Purés, cremas, yogur, natillas, flan, compotas (textura homogénea sin grumos).</li><li><strong>Dieta Blanda (de fácil digestión / protección gástrica y masticación suave):</strong> Alimentos cocidos, hervidos, al vapor o plancha suave (pescado blanco, pollo tierno, tortilla francesa, arroz/pasta bien cocida), poca grasa, sin fritos, picantes ni fibra cruda dura.</li><li><strong>Dieta Basal o Normal:</strong> Dieta equilibrada completa (~2.000-2.500 kcal) para el paciente hospitalizado que no requiere ninguna restricción dietética específica.</li></ol><h4>2. Dietas Terapéuticas Específicas según Patología</h4><ul><li><strong>Hiposódica (baja en sodio/sal):</strong> Hipertensión arterial, insuficiencia cardíaca congestiva, ascitis cirrótica, edemas o síndrome nefrótico.</li><li><strong>Astringente (pobre en residuos/fibra insoluble y sin lactosa inicial):</strong> Diarreas agudas/gastroenteritis (arroz blanco hervido, zanahoria cocida, manzana rallada oxidada/asada —pectina—, plátano maduro, membrillo, pollo/pescado hervido).</li><li><strong>Rica en fibra / Laxante:</strong> Estreñimiento y enfermedad diverticular no complicada (abundante agua + cereales integrales, legumbres, verduras, frutas con piel).</li><li><strong>Hipoproteica (y control de potasio/fósforo):</strong> <strong>Insuficiencia renal crónica</strong> en prediálisis y <strong>encefalopatía hepática</strong> (Nota: cuando el paciente renal ya entra en programa de <em>hemodiálisis o diálisis peritoneal</em> pasa a requerir mayor aporte proteico porque pierde aminoácidos en el dializado).</li><li><strong>Hiperproteica e Hipercalórica:</strong> Pacientes con <strong>Úlceras por Presión (UPP)</strong>, grandes quemados, politraumatizados, sepsis o desnutrición proteico-calórica.</li><li><strong>Pobre en purinas:</strong> Hiperuricemia y <strong>gota</strong> (restringe vísceras, mariscos, carnes rojas de caza, anchoas/sardinas y alcohol/cerveza).</li><li><strong>Sin gluten (Celiaquía — Regla «TACC»):</strong> Exclusión estricta de por vida de <strong>Trigo (incluyendo espelta/kamut), Cebada, Centeno</strong> (y avena no certificada sin contaminación cruzada). <em>Sí pueden tomar:</em> arroz, maíz, patata, quinoa, mijo, legumbres, carnes, pescados, huevos y frutas naturales.</li></ul><h4>3. Alimentación Oral en el Paciente con Disfagia Orofaríngea (¡Seguridad del Paciente SAS!)</h4><ul><li><strong>Cribado clínico (Enfermería):</strong> Método de Exploración Clínica Volumen-Viscosidad (<strong>MECV-V</strong>) adaptando líquidos con espesantes a textura <strong>néctar, miel o pudin</strong> (o marco internacional IDDSI).</li><li><strong>Actuación obligatoria del TCAE al dar de comer a un paciente con disfagia:</strong><ul><li>Paciente despierto y sentado erguido en <strong>Fowler alta (60º - 90º)</strong>, con ligera <strong>flexión anterior del cuello (maniobra mentón-esternón / <em>chin-down</em>)</strong> al tragar porque cierra y protege la vía aérea (¡<strong>jamás</strong> extender el cuello hacia atrás al tragar!).</li><li><strong>Prohibidas las pajitas y las jeringas de alimentación a presión</strong> (descontrolan el bolo y provocan broncoaspiración), y <strong>prohibidas las «dobles texturas»</strong> (como sopa de fideos con caldo líquido y tropezones sólidos, leche con galletas enteras o naranja jugosa con pulpa fibrosa).</li><li>Cucharadas pequeñas (cuchara de postre), colocarse frente al paciente a la altura de sus ojos o más abajo, no hablarle mientras traga, comprobar que no queden restos en carrillos (<em>pocketing</em>), realizar higiene bucal y <strong>mantener incorporado 30 - 60 minutos después de comer</strong>.</li></ul></li></ul>",
+      "tcaeRole": "Sentarse a la altura visual del paciente con disfagia (si el TCAE le da la comida de pie desde arriba obliga al paciente a hiperextender el cuello hacia atrás abriendo la glotis, multiplicando el riesgo de neumonía aspirativa), espesar líquidos a la viscosidad pautada y desterrar pajitas, jeringas orales y sopas de doble textura.",
+      "keyTrap": "TRES TRAMPAS CLÍNICAS EN DIETAS Y DISFAGIA: 1) Usar jeringa de 50 ml en la boca o pajita para dar líquidos a un anciano con disfagia -> CONTRAINDICADO por alto riesgo de broncoaspiración. 2) Posición del cuello al deglutir en disfagia = ligera FLEXIÓN hacia el pecho (mentón-esternón), nunca extensión. 3) En celiaquía se excluyen Trigo, Cebada y Centeno (el arroz y el maíz SÍ son aptos).",
+      "mnemonics": [
+        "Celiaquía prohibido 'T-A-C-C': Trigo, Avena (no certificada), Cebada y Centeno. Permitido: Arroz y Maíz.",
+        "Disfagia segura: Fowler 90º + Mentón al pecho + Textura homogénea (espesante) + CERO pajitas, CERO jeringas, CERO dobles texturas + 30-60 min sentado post-ingesta."
+      ],
+      "normativeRefs": [
+        "Guía Disfagia y Seguridad Paciente SSPA"
+      ]
+    },
+    {
+      "id": "T21-EP3",
+      "title": "T21-EP3: Sondas Digestivas (Levin, Salem, Sengstaken), Nutrición Enteral (SNG/PEG) y Parenteral",
+      "contentHtml": "<h4>1. Catálogo de Sondas Digestivas que Pregunta el Tribunal SAS</h4><ul><li><strong>Sonda de Levin (SNG clásica):</strong> Sonda nasogástrica flexible de <strong>1 sola luz</strong> con orificios laterales distales (para alimentación enteral o aspiración gástrica suave intermitente; longitud medida <strong>Nariz -> Lóbulo de la oreja -> Apéndice xifoides: regla NOX</strong>).</li><li><strong>Sonda de Salem:</strong> Sonda nasogástrica de <strong>2 luces (doble vía)</strong>: una luz principal para aspiración gástrica continua conectada a vacío y una segunda luz más fina de ventilación («toma de aire» atmosférica) que evita el efecto ventosa y protege la mucosa gástrica de úlceras por succión.</li><li><strong>Sonda de Sengstaken-Blakemore (¡Clásica de examen!):</strong> Sonda de <strong>3 luces con 2 balones</strong> (un balón gástrico esférico de anclaje, un balón esofágico longitudinal cilíndrico y una 3.ª luz de aspiración/lavado gástrico), utilizada en urgencias para taponar por compresión mecánica una <strong>hemorragia digestiva alta por rotura de varices esofágicas</strong>. (Existe la variante de <em>Minnesota</em> con 4 luces, que añade aspiración esofágica por encima del balón).</li><li><strong>Sondas Nasoentéricas / Nasoyeyunales finas (alimentación prolongada o riesgo alto de reflujo):</strong> De silicona/poliuretano muy flexibles (calibre fino 8-12 Fr, a veces con fiador/guía metálica y lastre), o sondas largas intestinales de descompresión como <em>Cantor</em> (1 luz) y <em>Miller-Abbott</em> (2 luces).</li><li><strong>Gastrostomía Endoscópica Percutánea (PEG) o quirúrgica (Stamm/Witzel):</strong> Acceso directo a estómago a través de la pared abdominal cuando la nutrición enteral va a prolongarse <strong>más de 4 - 6 semanas</strong>.</li></ul><h4>2. Cuidados del TCAE en Nutrición Enteral (NE) y Nutrición Parenteral (NP)</h4><ul><li><strong>Reglas de Oro en Nutrición Enteral (SNG o PEG):</strong><ol><li><strong>Posición obligatoria:</strong> Mantener siempre el cabecero elevado en <strong>Fowler / Semi-Fowler a 30º - 45º durante toda la administración</strong> (si es continua 24 h, el cabecero permanece siempre a 30-45º) y durante <strong>30 - 60 minutos después</strong> de cada toma intermitente para prevenir reflujo y broncoaspiración.</li><li><strong>Temperatura de la fórmula:</strong> Administrar siempre a <strong>temperatura ambiente</strong> (sacarla antes de nevera; muy fría provoca diarrea y espasmos, muy caliente coagula proteínas). Un envase abierto no debe permanecer colgado a temperatura ambiente más de 24 h (y los sistemas de infusión enteral tienen conexión específica <strong>ENFit®</strong> morada incompatible con vías venosas para impedir errores mortales de vía).</li><li><strong>Permeabilidad e higiene:</strong> Lavar la sonda con <strong>20 - 50 ml de agua</strong> antes y después de cada toma o administración de medicación (triturando solo formas no retard/no entéricas por separado), rotar suavemente la PEG 360º a diario una vez consolidado el estoma (tras ~2 semanas, nunca en yeyunostomías), cambiar a diario el esparadrapo nasal rotando punto de apoyo en el ala de la nariz para evitar UPP por dispositivo, y realizar <strong>higiene bucal e hidratación nasal varias veces al día</strong> aunque no coma por boca.</li><li><em>Complicación más frecuente de la NE:</em> <strong>Diarrea</strong> (por velocidad excesiva, fórmula fría, contaminación o hiperosmolaridad). <em>Complicación más GRAVE:</em> <strong>Neumonía por broncoaspiración</strong>.</li></ol></li><li><strong>Nutrición Parenteral (NP — Vía intravenosa):</strong><ul><li><strong>NPT (Total / Central):</strong> Por su altísima osmolaridad (&gt; 800-900 mOsm/L) debe infundirse obligatoriamente por una <strong>vía venosa CENTRAL</strong> (subclavia, yugular o PICC cuya punta llega a vena cava superior) mediante bomba volumétrica, con <strong>luz exclusiva</strong>, técnica estéril estricta (Preparada en campana de flujo laminar en Farmacia), protegida de la luz (bolsa fotoprotectora por oxidación de vitaminas/lípidos), cambio de sistema cada 24 h y control horario de glucemia capilar.</li><li><strong>NPP (Periférica):</strong> Osmolaridad menor (&lt; 800-850 mOsm/L), permite vía venosa periférica por pocos días.</li></ul></li></ul>",
+      "tcaeRole": "Antes de bajar el cabecero de la cama para hacer la cama ocupada o realizar el aseo en decúbito supino/lateral a un paciente con bomba de Nutrición Enteral continua, el TCAE debe avisar o PAUSAR la bomba de nutrición enteral: tumbar en horizontal a un paciente mientras sigue entrando batido al estómago provoca regurgitación y broncoaspiración inmediata.",
+      "keyTrap": "CUATRO CLÁSICOS INFALIBLES DE SONDAS Y NUTRICIÓN: 1) Sonda de 3 luces y 2 balones para sangrado de varices esofágicas = SENGSTAKEN-BLAKEMORE. Sonda gástrica de 1 luz = LEVIN; de 2 luces (aspiración con toma de aire) = SALEM. 2) Medición SNG = Nariz -> Oreja -> Apéndice Xifoides (NOX). 3) En Nutrición Enteral: cabecero a 30-45º, fórmula a TEMPERATURA AMBIENTE, complicación más frecuente = DIARREA y más grave = BRONCOASPIRACIÓN (¡y pausar la bomba antes de tumbar la cama para el aseo!). 4) La NPT (>850-900 mOsm/L) exige siempre VÍA VENOSA CENTRAL.",
+      "mnemonics": [
+        "Sondas digestivas: Levin = 1 luz | Salem = 2 luces (aire antiventosa) | Sengstaken-Blakemore = 3 luces y 2 balones (varices esofágicas) | PEG = >4-6 semanas.",
+        "Medida SNG = 'N-O-X' (Nariz - Oreja - Xifoides). Regla NE: Fowler 30-45º + T.ª ambiente + Pausar si se tumba al paciente."
+      ],
+      "normativeRefs": [
+        "Protocolos Nutrición Enteral y Parenteral SENPE / Unidades Nutrición SAS"
+      ]
+    }
+  ],
+  "expressSummary": [
+    "Números de Atwater: Glúcidos = 4 kcal/g (energética inmediata), Lípidos = 9 kcal/g (reserva), Proteínas = 4 kcal/g (función PLÁSTICA/estructural). Agua, vitaminas y minerales = 0 kcal (reguladores).",
+    "Vitaminas Liposolubles = A, D, E y K ('KEDA'). Hidrosolubles = C y complejo B. Carenciales: A (ceguera nocturna), D (raquitismo/osteomalacia), K (hemorragias), C (escorbuto), B1 (beriberi/Wernicke), B3 (pelagra 3D), B9 (espina bífida), B12 (anemia perniciosa).",
+    "Progresión dietas: Absoluta -> Hídrica -> Líquida -> Semiblanda/Triturada -> Blanda -> Basal. Celiaquía: sin gluten (prohibido Trigo, Cebada, Centeno; permitidos arroz y maíz). UPP/Quemados: hiperproteica e hipercalórica.",
+    "Disfagia: Fowler 90º + ligera flexión cervical (mentón al pecho), espesantes, prohibidas pajitas, jeringas orales y dobles texturas (sopa con fideos). Mantener sentado 30-60 min tras comer.",
+    "Sondas digestivas: Levin (1 luz), Salem (2 luces con toma de aire para aspiración), Sengstaken-Blakemore (3 luces y 2 balones para varices esofágicas). Medición SNG: Nariz-Oreja-Xifoides (NOX). PEG indicada si NE > 4-6 semanas.",
+    "Nutrición Enteral: Cabecero 30-45º (pausar bomba antes de tumbar cama en el aseo), fórmula a temperatura ambiente, lavados con agua 20-50 ml, conexión morada ENFit. Complicación más frecuente: diarrea; más grave: broncoaspiración. NPT hiperosmolar (>850-900 mOsm/L): siempre por vía venosa CENTRAL y fotoprotegida."
+  ],
+  "examRadar": [
+    {
+      "questionPattern": "Identificación de sondas digestivas (Levin vs Salem vs Sengstaken-Blakemore)",
+      "whatTribunalAsks": "¿Qué sonda consta de tres luces y dos balones inflables y está indicada para cohibir la hemorragia por varices esofágicas?",
+      "classicTrap": "Contestar Sonda de Salem, Sonda de Foley de 3 vías o Sonda de Pezzer.",
+      "goldenAnswer": "Sonda de Sengstaken-Blakemore (balón gástrico + balón esofágico + luz de aspiración gástrica; la de Minnesota tiene 4 luces). Levin tiene 1 luz y Salem tiene 2 luces (aspiración + toma de aire).",
+      "frequencyTag": "Cae reiteradamente en exámenes TCAE SAS"
+    },
+    {
+      "questionPattern": "Cuidados preventivos de broncoaspiración en Disfagia y Nutrición Enteral",
+      "whatTribunalAsks": "Al realizar el aseo en cama en decúbito supino a un paciente con nutrición enteral continua por bomba, o al alimentar por boca a un paciente con disfagia, ¿qué debe hacer el TCAE?",
+      "classicTrap": "Mantener la bomba de nutrición enteral funcionando con la cama plana o usar una jeringa de alimentación/pajita con el cuello hiperextendido.",
+      "goldenAnswer": "En NE continua se mantiene Fowler 30-45º y DEBE PAUSARSE la infusión antes de bajar el cabecero para el aseo o cambio de sábanas. En disfagia oral: Fowler 90º, mentón hacia el pecho, espesante y cero pajitas/jeringas/dobles texturas.",
+      "frequencyTag": "Frecuencia altísima (Seguridad del Paciente)"
+    }
+  ],
+  "comparisonTables": [
+    {
+      "title": "Vitaminas Esenciales y Patologías Carenciales de Examen",
+      "headers": [
+        "Vitamina",
+        "Grupo",
+        "Enfermedad / Cuadro por Déficit Clásico"
+      ],
+      "rows": [
+        [
+          "Vitamina A (Retinol)",
+          "Liposoluble (KEDA)",
+          "Ceguera nocturna (hemeralopía) y Xeroftalmia"
+        ],
+        [
+          "Vitamina D (Calciferol)",
+          "Liposoluble (KEDA)",
+          "Raquitismo (niños) y Osteomalacia (adultos)"
+        ],
+        [
+          "Vitamina K (Filoquinona)",
+          "Liposoluble (KEDA)",
+          "Hemorragias por déficit de factores de coagulación (profilaxis RN)"
+        ],
+        [
+          "Vitamina B1 (Tiamina)",
+          "Hidrosoluble",
+          "Beriberi y Encefalopatía de Wernicke-Korsakoff"
+        ],
+        [
+          "Vitamina B3 (Niacina)",
+          "Hidrosoluble",
+          "Pelagra ('las 3 D': Dermatitis, Diarrea, Demencia)"
+        ],
+        [
+          "Vitamina B9 (Ácido fólico)",
+          "Hidrosoluble",
+          "Defectos del tubo neural fetal (Espina bífida) y anemia megaloblástica"
+        ],
+        [
+          "Vitamina B12 (Cianocobalamina)",
+          "Hidrosoluble",
+          "Anemia perniciosa (falta factor intrínseco gástrico) y neuropatía"
+        ],
+        [
+          "Vitamina C (Ácido ascórbico)",
+          "Hidrosoluble",
+          "Escorbuto (gingivorragia, petequias, mala cicatrización)"
+        ]
+      ]
+    }
+  ],
+  "mindMap": {
+    "id": "mm-t21",
+    "label": "Tema 21: Alimentación, Dietas, Disfagia y Nutrición Artificial",
+    "detail": "Atwater 4-9-4 · Vitaminas · Sondas SNG/PEG",
+    "children": [
+      {
+        "id": "mm-t21-1",
+        "label": "Nutrientes y Vitaminas",
+        "detail": "HC 4 · Lípidos 9 · Proteínas 4 (plástica) · Liposolubles KEDA · Déficits B1/B3/B12/C/D/K"
+      },
+      {
+        "id": "mm-t21-2",
+        "label": "Dietas y Disfagia",
+        "detail": "Absoluta->Hídrica->Líquida->Blanda->Basal · Celiaquía sin TACC · Disfagia: Fowler 90º, mentón pecho, sin pajita"
+      },
+      {
+        "id": "mm-t21-3",
+        "label": "Sondas y NE / NP",
+        "detail": "Levin(1) · Salem(2) · Sengstaken(3, varices) · NE: 30-45º, T.ª amb., pausar si tumba · NPT: vía central"
+      }
+    ]
+  },
+  "visualThinkingType": "nutricion_sondas"
+}

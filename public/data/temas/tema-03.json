@@ -1,0 +1,130 @@
+{
+  "id": 3,
+  "code": "T03",
+  "title": "Organización sanitaria (I): Ley 14/1986 General de Sanidad y Ley 2/1998 de Salud de Andalucía. Plan Andaluz de Salud",
+  "block": "comun",
+  "version": "1.1.0",
+  "lastReviewed": "2026-12-10",
+  "status": "validado",
+  "sources": [
+    "Ley 14/1986, de 25 de abril, General de Sanidad (BOE núm. 102, texto consolidado)",
+    "Ley 2/1998, de 15 de junio, de Salud de Andalucía (BOJA núm. 74, texto consolidado)",
+    "Planes Integrales y Estrategias vigentes del SSPA (PIDMA 2026-2030, PESMA-A 2026-2029, PAdAC 2025-2028)"
+  ],
+  "objectives": [
+    "Dominar la organización territorial de la Ley 14/1986 General de Sanidad (SNS, Áreas de Salud de 200.000-250.000 hab., sus 3 órganos del Art. 57 y Zonas Básicas de Salud).",
+    "Distinguir sin confundir los derechos (Art. 6) y deberes (Art. 8) de los ciudadanos en la Ley 2/1998 de Salud de Andalucía.",
+    "Conocer la arquitectura del SSPA y el procedimiento legal del Plan Andaluz de Salud (elabora Consejería, aprueba Consejo de Gobierno y se remite al Parlamento)."
+  ],
+  "sections": [
+    {
+      "id": "T03-EP1",
+      "title": "T03-EP1: Ley 14/1986, de 25 de abril, General de Sanidad (LGS): SNS, Áreas de Salud y ZBS",
+      "contentHtml": "<p>La <strong>Ley 14/1986, de 25 de abril, General de Sanidad (LGS)</strong> desarrolla el <strong>Artículo 43 CE</strong> (Título Preliminar + 7 Títulos, 113 artículos).</p><h4>1. Principios del Sistema Nacional de Salud (SNS)</h4><ul><li><strong>Art. 3:</strong> Medios orientados prioritariamente a la <strong>promoción de la salud y prevención de las enfermedades</strong>.</li><li><strong>Art. 44.2 (SNS):</strong> Conjunto de los <strong>Servicios de Salud de la Administración del Estado y de los Servicios de Salud de las Comunidades Autónomas</strong>. Coordinado por el <strong>Consejo Interterritorial del SNS (CISNS)</strong>.</li></ul><h4>2. Área de Salud (Art. 56-57 LGS) vs Zona Básica de Salud (Art. 62 LGS)</h4><ul><li><strong>Áreas de Salud (Art. 56):</strong> Estructuras fundamentales del sistema sanitario para la gestión unitaria en su demarcación. Regla general demográfica: población <strong>no inferior a 200.000 habitantes ni superior a 250.000</strong> (salvo Baleares, Canarias, Ceuta y Melilla; y como <strong>mínimo 1 Área por provincia</strong> y al menos 1 hospital general).</li><li><strong>Órganos del Área de Salud (Art. 57):</strong> 1) De dirección: <em>Consejo de Dirección de Área</em>; 2) De gestión: <em>Gerente de Área</em>; 3) De participación: <em>Consejo de Salud de Área</em>.</li><li><strong>Zonas Básicas de Salud (Art. 62):</strong> Subdivisión del Área y marco territorial elemental de la Atención Primaria donde actúa el Centro de Salud.</li></ul>",
+      "keyTrap": "Población del Área de Salud en la LGS (Art. 56.4) = Entre 200.000 y 250.000 habitantes y mínimo 1 por provincia. Órganos Art. 57: Dirección = Consejo de Dirección; Gestión = Gerente; Participación = Consejo de Salud.",
+      "mnemonics": [
+        "Área de Salud LGS: '200 a 250 mil' + mín. 1/provincia. Órganos: Pa-Di-Ge."
+      ],
+      "normativeRefs": [
+        "Arts. 1, 3, 44, 46, 56, 57 y 62 Ley 14/1986"
+      ]
+    },
+    {
+      "id": "T03-EP2",
+      "title": "T03-EP2: Ley 2/1998, de 15 de junio, de Salud de Andalucía (LSA): Derechos, Deberes y SSPA",
+      "contentHtml": "<p>La <strong>Ley 2/1998, de 15 de junio, de Salud de Andalucía</strong> (81 artículos, 8 Títulos) regula las actuaciones de protección de la salud y ordena el <strong>Sistema Sanitario Público de Andalucía (SSPA)</strong>.</p><h4>1. Derechos (Art. 6) y Deberes (Art. 8) de los Ciudadanos</h4><ul><li><strong>Derechos clave (Art. 6):</strong> Respeto a la dignidad e intimidad; información comprensible; libre elección de médico, pediatra, hospital y servicios; segunda opinión médica; tiempos máximos de respuesta; <strong>Historia de Salud Única</strong> por paciente en el SSPA; médico y enfermero/a responsable; Carta de Derechos y Deberes.</li><li><strong>Deberes individuales (Art. 8 LSA — ¡Muy preguntados!):</strong> 1) Cumplir prescripciones sanitarias; 2) Cuidar las instalaciones; 3) Responsabilizarse del uso adecuado de recursos, procedimientos de <strong>baja laboral o incapacidad permanente</strong> y prestaciones; 4) Cumplir normas de acceso; 5) Mantener el debido respeto a las normas y al personal; y 6) <strong>Firmar, en caso de negarse a las actuaciones sanitarias, el documento pertinente</strong> dejando constancia tras ser informado.</li></ul><h4>2. El Sistema Sanitario Público de Andalucía — SSPA (Arts. 43-50 LSA)</h4><p>Integra todos los centros públicos del <strong>SAS</strong> más organismos y entidades públicas adscritas a la Consejería. En el Art. 47 LSA las Áreas de Salud se delimitan por factores geográficos, demográficos y epidemiológicos (sin fijar la horquilla rígida de 200.000-250.000 hab.), estructurándose en dos niveles asistenciales (Art. 50): <strong>Atención Primaria</strong> y <strong>Atención Especializada</strong>.</p>",
+      "tcaeRole": "Ante un paciente que rechaza un cuidado o procedimiento terapéutico, avisar a Enfermería/Médico: negarse es un derecho, pero firmar el documento de rechazo o alta voluntaria es un deber legal (Art. 8.6 LSA).",
+      "keyTrap": "'Firmar el documento pertinente en caso de negarse a las actuaciones sanitarias' es un DEBER del ciudadano (Art. 8.6 LSA), no un derecho del Art. 6.",
+      "mnemonics": [
+        "SSPA = Todo el sistema público andaluz; SAS = Principal agencia proveedora dentro del SSPA."
+      ],
+      "normativeRefs": [
+        "Arts. 1, 2, 6, 8, 43, 45, 47 y 50 Ley 2/1998"
+      ]
+    },
+    {
+      "id": "T03-EP3",
+      "title": "T03-EP3: El Plan Andaluz de Salud (Arts. 30-35 LSA) y Planes Integrales Vigentes",
+      "contentHtml": "<h4>1. Tramitación Legal del Plan Andaluz de Salud (PAS)</h4><ul><li><strong>Marco (Art. 30):</strong> Instrumento indicativo y marco de referencia para todas las actuaciones en salud en Andalucía.</li><li><strong>Elaboración (Art. 31):</strong> Corresponde a la <strong>Consejería competente en materia de Salud</strong>.</li><li><strong>Aprobación (Art. 32.1):</strong> Aprobado por el <strong>Consejo de Gobierno de la Junta de Andalucía</strong>.</li><li><strong>Remisión parlamentaria (Art. 32.2):</strong> Una vez aprobado por el Consejo de Gobierno, se remite al <strong>Parlamento de Andalucía para su conocimiento y estudio</strong>.</li></ul><h4>2. Planes Integrales y Estrategias Marco Vigentes en el SSPA</h4><p>Destacan el Plan Integral de Oncología, Plan Integral de Cardiopatías, <strong>III Plan Integral de Diabetes de Andalucía (PIDMA 2026-2030)</strong>, <strong>Plan Estratégico de Salud Mental y Adicciones (PESMA-A 2026-2029)</strong>, <strong>Plan Andaluz de Atención a la Cronicidad (PAdAC 2025-2028)</strong>, Plan Andaluz de Cuidados Paliativos, <strong>Plan de Humanización del SSPA</strong>, <strong>Estrategia para la Seguridad del Paciente</strong>, Estrategia de Cuidados (PiCuida) y Estrategia de Salud Comunitaria (2026-2030).</p>",
+      "keyTrap": "TRAMPA RECURRENTE SAS (Art. 32 Ley 2/1998): El Plan Andaluz de Salud NO lo aprueba el Parlamento; lo ELABORA la Consejería, lo APRUEBA el CONSEJO DE GOBIERNO y se REMITE al Parlamento para conocimiento y estudio.",
+      "mnemonics": [
+        "Circuito PAS (E-A-R): Elabora Consejería -> Aprueba Consejo de Gobierno -> Remite Parlamento."
+      ],
+      "normativeRefs": [
+        "Arts. 30 a 35 Ley 2/1998"
+      ]
+    }
+  ],
+  "expressSummary": [
+    "LGS 14/1986: Área de Salud de 200.000 a 250.000 habitantes (mín. 1 por provincia). Órganos (Art. 57): Consejo de Dirección, Gerente y Consejo de Salud.",
+    "LSA 2/1998 (81 arts.): Regula derechos (Art. 6), deberes (Art. 8: incluye firmar documento si se niega a actuaciones sanitarias y uso responsable de bajas) y el SSPA (Primaria y Especializada).",
+    "Plan Andaluz de Salud (Arts. 30-32 LSA): Elabora Consejería -> Aprueba Consejo de Gobierno -> Remite al Parlamento para conocimiento y estudio.",
+    "Planes vigentes SSPA: PIDMA 2026-2030 (Diabetes), PESMA-A 2026-2029 (Salud Mental), PAdAC 2025-2028 (Cronicidad), Humanización y Seguridad del Paciente."
+  ],
+  "examRadar": [
+    {
+      "questionPattern": "Órgano que aprueba el Plan Andaluz de Salud (Art. 32 Ley 2/1998)",
+      "whatTribunalAsks": "¿A quién corresponde aprobar el Plan Andaluz de Salud?",
+      "classicTrap": "Contestar 'El Parlamento de Andalucía'.",
+      "goldenAnswer": "El Consejo de Gobierno de la Junta de Andalucía, a propuesta de la Consejería competente en Salud, remitiéndose luego al Parlamento para conocimiento y estudio.",
+      "frequencyTag": "Cae en casi todas las OEP SAS"
+    },
+    {
+      "questionPattern": "Población del Área de Salud en la Ley 14/1986 (Art. 56.4)",
+      "whatTribunalAsks": "¿A qué población extiende su acción un Área de Salud como regla general en la LGS?",
+      "classicTrap": "Poner 100.000-150.000 o 150.000-300.000 habitantes.",
+      "goldenAnswer": "No inferior a 200.000 ni superior a 250.000 habitantes (mínimo un Área por provincia).",
+      "frequencyTag": "Frecuencia muy alta"
+    }
+  ],
+  "comparisonTables": [
+    {
+      "title": "Comparativa Ley 14/1986 General de Sanidad vs Ley 2/1998 Salud de Andalucía",
+      "headers": [
+        "Aspecto",
+        "Ley 14/1986 (Estatal)",
+        "Ley 2/1998 (Andalucía)"
+      ],
+      "rows": [
+        [
+          "Estructura",
+          "Título Preliminar + 7 Títulos (113 arts.)",
+          "8 Títulos (81 arts.)"
+        ],
+        [
+          "Derechos y Deberes",
+          "Art. 10 (Derechos) y Art. 11 (Deberes)",
+          "Art. 6 (Derechos) y Art. 8 (Deberes)"
+        ],
+        [
+          "Área de Salud",
+          "Art. 56: 200.000 - 250.000 hab. (mín. 1/prov.)",
+          "Art. 47: Factores geográficos/demográficos sin cifra rígida"
+        ]
+      ]
+    }
+  ],
+  "mindMap": {
+    "id": "mm-t03",
+    "label": "Tema 3: LGS 14/1986, LSA 2/1998 y Plan Andaluz de Salud",
+    "detail": "SNS y SSPA",
+    "children": [
+      {
+        "id": "mm-t03-1",
+        "label": "LGS 14/1986",
+        "detail": "Área Salud 200-250 mil hab. · C. Dirección, Gerente, C. Salud · ZBS"
+      },
+      {
+        "id": "mm-t03-2",
+        "label": "LSA 2/1998 (81 arts.)",
+        "detail": "Art. 6 Derechos · Art. 8 Deberes (firmar rechazo) · SSPA (Primaria/Especializada)"
+      },
+      {
+        "id": "mm-t03-3",
+        "label": "Plan Andaluz de Salud",
+        "detail": "Elabora Consejería -> Aprueba Consejo Gobierno -> Conoce Parlamento"
+      }
+    ]
+  },
+  "visualThinkingType": "organizacion_sspa"
+}

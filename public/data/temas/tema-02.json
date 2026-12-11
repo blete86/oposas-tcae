@@ -1,0 +1,183 @@
+{
+  "id": 2,
+  "code": "T02",
+  "title": "Estatuto de Autonomía para Andalucía (LO 2/2007): derechos en salud y competencias sanitarias",
+  "block": "comun",
+  "version": "1.1.0",
+  "lastReviewed": "2026-12-10",
+  "status": "validado",
+  "sources": [
+    "Ley Orgánica 2/2007, de 19 de marzo, de reforma del Estatuto de Autonomía para Andalucía (BOE núm. 68, de 20/03/2007; BOJA núm. 56, de 20/03/2007)",
+    "Constitución Española de 1978 (Arts. 2, 143, 148, 149 y 151)"
+  ],
+  "objectives": [
+    "Dominar la estructura formal exacta de la LO 2/2007 (250 artículos y 10 Títulos numerados + Preliminar), sus fechas de aprobación y los valores superiores propios de Andalucía (Art. 1.1).",
+    "Memorizar íntegramente el Artículo 22 (derecho a la protección de la salud, sus garantías expresas del apartado 2, atención preferente a salud mental del apartado 3 y deberes del apartado 4) junto a los Arts. 20, 24 y 37.",
+    "Distinguir con precisión quirúrgica qué competencias sanitarias del Artículo 55 son EXCLUSIVAS (Art. 55.1), COMPARTIDAS (Art. 55.2) y de EJECUCIÓN (Art. 55.3).",
+    "Identificar las instituciones que integran la Junta de Andalucía (Art. 99: Parlamento, Presidencia y Consejo de Gobierno) y la sede del TSJA en Granada."
+  ],
+  "sections": [
+    {
+      "id": "T02-EP1",
+      "title": "T02-EP1: Estructura, Fechas Clave, Valores Superiores y Objetivos Básicos (Título Preliminar LO 2/2007)",
+      "contentHtml": "<p>El vigente <strong>Estatuto de Autonomía para Andalucía</strong> fue aprobado mediante la <strong>Ley Orgánica 2/2007, de 19 de marzo</strong>, sustituyendo al primer Estatuto de Carmona (LO 6/1981, de 30 de diciembre, tramitado por la vía especial del <strong>Art. 151 CE</strong> tras el referéndum del 28 de febrero de 1980).</p><h4>1. Fechas Clave de la LO 2/2007 en Test del SAS</h4><ul><li><strong>18 de febrero de 2007:</strong> Ratificación por el pueblo andaluz en <strong>referéndum</strong>.</li><li><strong>19 de marzo de 2007:</strong> Sanción y promulgación por el Rey como Ley Orgánica 2/2007.</li><li><strong>20 de marzo de 2007:</strong> Publicación simultánea en el <strong>BOE n.º 68</strong> y en el <strong>BOJA n.º 56</strong>, y <strong>entrada en vigor el mismo día de su publicación</strong> (Disposición Final Tercera).</li></ul><h4>2. Estructura Formal Exacta (250 artículos)</h4><ul><li><strong>Preámbulo</strong> + <strong>Título Preliminar (Arts. 1 a 11)</strong> + <strong>10 Títulos numerados (I al X)</strong> = <strong>250 artículos</strong>.</li><li><strong>Disposiciones:</strong> 5 Adicionales, 2 Transitorias, 1 Derogatoria (deroga la LO 6/1981) y 3 Finales (regla mnemotécnica: <em>5-2-1-3</em>).</li><li><strong>Títulos clave:</strong> Título I (Derechos sociales, deberes y políticas públicas: Arts. 12-41), Título II (Competencias: Arts. 42-88, incluye <strong>Art. 55 Salud</strong>), Título III (Organización territorial), Título IV (Organización institucional de la Comunidad Autónoma: Arts. 99-139), Título X (Reforma del Estatuto: Arts. 248-250).</li></ul><h4>3. Identidad y Valores Superiores (Arts. 1 a 11)</h4><ul><li><strong>Art. 1.1:</strong> Andalucía, como <strong>nacionalidad histórica</strong> y en el ejercicio del derecho de autogobierno que reconoce la Constitución, se constituye en Comunidad Autónoma en el marco de la unidad de la nación española y conforme al Art. 2 CE. Propugna como valores superiores la <strong>libertad</strong>, la <strong>justicia</strong>, la <strong>igualdad</strong> y el <strong>pluralismo político</strong> para todos los andaluces, en un marco de <strong>igualdad y solidaridad</strong> con las demás Comunidades Autónomas.</li><li><strong>Art. 1.3:</strong> Los poderes de la Comunidad Autónoma emanan de la <strong>Constitución y del pueblo andaluz</strong>.</li><li><strong>Art. 3 (Símbolos):</strong> Bandera (verde, blanca y verde en tres franjas horizontales de igual anchura), escudo (Hércules entre dos columnas y dos leones con la leyenda <em>«Andalucía por sí, para España y la Humanidad»</em>), himno y <strong>Día de Andalucía: 28 de febrero</strong>.</li><li><strong>Art. 4 (Capital y sedes):</strong> La capital de Andalucía es <strong>Sevilla</strong> (sede del Parlamento, de la Presidencia de la Junta y del Consejo de Gobierno), y el <strong>Tribunal Superior de Justicia de Andalucía (TSJA) tiene su sede en Granada</strong>.</li><li><strong>Art. 10 (Objetivos básicos):</strong> Entre los 24 objetivos básicos destacan el pleno empleo, la igualdad efectiva de hombres y mujeres, la atención a la dependencia y la <strong>modernización, planificación y desarrollo integral de la salud</strong> y del sistema sanitario público.</li></ul>",
+      "keyTrap": "TRAMPA CLÁSICA SAS: En la CE 1978 hay 169 artículos y disposiciones '4-9-1-1'; en el Estatuto de Andalucía LO 2/2007 hay 250 artículos y disposiciones '5-2-1-3'. Capital política = SEVILLA; Sede del TSJA = GRANADA.",
+      "mnemonics": [
+        "LO 2/2007: Referéndum 18-Feb -> Sanción 19-Mar -> BOE/BOJA y vigor inmediato 20-Mar-2007.",
+        "250 artículos + Disposiciones '5-2-1-3' (5 Adicionales, 2 Transitorias, 1 Derogatoria, 3 Finales)."
+      ],
+      "normativeRefs": [
+        "Arts. 1, 3, 4, 5 y 10 LO 2/2007"
+      ]
+    },
+    {
+      "id": "T02-EP2",
+      "title": "T02-EP2: Derechos y Deberes en Materia de Salud (Arts. 20, 22, 24 y 37 LO 2/2007)",
+      "contentHtml": "<h4>1. Artículo 22: Salud (¡Literalidad de Examen!)</h4><ul><li><strong>Art. 22.1:</strong> Se garantiza el derecho constitucional previsto en el artículo 43 CE a la <strong>protección de la salud</strong> mediante un <strong>sistema sanitario público de carácter universal</strong>.</li><li><strong>Art. 22.2 (Garantías expresas de pacientes y usuarios del sistema andaluz de salud):</strong> Tendrán derecho a:<ol><li>Acceder a todas las prestaciones del sistema.</li><li>La <strong>libre elección de médico y de centro sanitario</strong>.</li><li>La información sobre los servicios y prestaciones del sistema, así como a conocer los derechos que les asisten.</li><li>Ser adecuadamente informados sobre sus procesos de enfermedad y, antes de emitir el <strong>consentimiento</strong> para ser sometidos a tratamiento médico, sobre los riesgos.</li><li>El respeto a su personalidad, dignidad humana e intimidad.</li><li>El <strong>consejo genético y la medicina predictiva</strong>.</li><li>La <strong>garantía de un tiempo máximo para el acceso</strong> a los servicios y tratamientos.</li><li>Disponer de una <strong>segunda opinión facultativa</strong> sobre sus procesos.</li><li>El acceso a <strong>cuidados paliativos</strong>.</li><li>La <strong>confidencialidad de los datos</strong> relativos a su salud y sus características genéticas, así como el acceso a su historial clínico.</li><li>Recibir asistencia geriátrica especializada.</li></ol></li><li><strong>Art. 22.3 (Salud mental y colectivos vulnerables):</strong> Las personas con <strong>enfermedad mental</strong>, las que padezcan enfermedades crónicas e invalidantes y las que pertenezcan a grupos específicos reconocidos sanitariamente como de riesgo, tendrán derecho a actuaciones y programas sanitarios especiales y preferentes.</li><li><strong>Art. 22.4 (Condiciones y deberes):</strong> La ley establecerá los términos, condiciones y requisitos del ejercicio de estos derechos, así como los deberes inherentes.</li></ul><h4>2. Otros Artículos Sanitarios Clave del Título I</h4><ul><li><strong>Art. 20 (Testamento vital y dignidad en el proceso de la muerte):</strong> Reconoce el derecho a declarar la <strong>voluntad vital anticipada</strong> que deberá ser respetada, y el derecho a recibir un adecuado <strong>tratamiento del dolor y cuidados paliativos integrales</strong> y a la plena dignidad en el proceso de su muerte.</li><li><strong>Art. 24 (Personas con discapacidad o dependencia):</strong> Derecho a acceder a las ayudas, prestaciones y servicios de calidad con garantía pública necesarios para su desarrollo personal y social.</li><li><strong>Art. 37.1 (Principios rectores de las políticas públicas):</strong> Servicios públicos de calidad, fomento de la investigación científica (biomédica y células madre en términos legales) y salud pública.</li><li><strong>Art. 38 (Garantías):</strong> Vinculan a todos los poderes públicos andaluces; su protección jurisdiccional corresponde a los jueces y tribunales ordinarios (TSJA).</li></ul>",
+      "tcaeRole": "El TCAE protege directamente las garantías del Art. 22.2 (intimidad durante el aseo y técnicas, confidencialidad absoluta de la historia clínica Diraya y trato digno) y del Art. 20 (cuidados paliativos, confort y respeto a la Voluntad Vital Anticipada).",
+      "keyTrap": "OJO EXAMEN SAS: Consejo genético/medicina predictiva, tiempos máximos de respuesta y segunda opinión facultativa están en el ARTÍCULO 22.2, mientras que la Voluntad Vital Anticipada y la dignidad en el proceso de muerte tienen artículo propio: el ARTÍCULO 20.",
+      "mnemonics": [
+        "Art. 20 = Dignidad en la muerte + Dolor + Voluntad Vital Anticipada.",
+        "Art. 22 = Protección Salud Universal + Libre elección + 2.ª opinión + Tiempos máximos + Consejo genético + Salud mental (22.3)."
+      ],
+      "normativeRefs": [
+        "Arts. 20, 22, 24, 37 y 38 LO 2/2007"
+      ]
+    },
+    {
+      "id": "T02-EP3",
+      "title": "T02-EP3: Competencias Sanitarias de Andalucía (Art. 55: Exclusivas vs Compartidas) e Instituciones",
+      "contentHtml": "<h4>1. Tipología de Competencias en el Estatuto (Art. 42.2)</h4><ul><li><strong>Competencias Exclusivas:</strong> Potestad legislativa, reglamentaria y función ejecutiva íntegramente.</li><li><strong>Competencias Compartidas:</strong> Potestad legislativa, reglamentaria y función ejecutiva <strong>en el marco de las bases que fije el Estado</strong> en normas con rango de ley.</li><li><strong>Competencias Ejecutivas:</strong> Función ejecutiva y potestad reglamentaria de <strong>organización interna</strong> de los servicios.</li></ul><h4>2. Desglose Exacto del Artículo 55 EAA (Salud, Sanidad y Farmacia)</h4><ul><li><strong>Art. 55.1 — Competencias EXCLUSIVAS de Andalucía:</strong><ol><li><strong>Organización, funcionamiento interno, evaluación, inspección y control</strong> de centros, servicios y establecimientos sanitarios.</li><li>En el marco del Art. 149.1.16.ª CE: la <strong>ordenación farmacéutica</strong> (oficinas de farmacia y botiquines).</li><li>La <strong>investigación con fines terapéuticos</strong>, sin perjuicio de la coordinación general del Estado.</li></ol></li><li><strong>Art. 55.2 — Competencias COMPARTIDAS de Andalucía (bajo bases estatales):</strong><ol><li>La <strong>sanidad interior</strong> y la ordenación, planificación y ejecución de los servicios y prestaciones sanitarias, sociosanitarias y de salud mental de carácter público.</li><li>Las medidas y acciones de <strong>salud pública</strong>, vigilancia epidemiológica, salud laboral, sanidad alimentaria y ambiental.</li><li>La planificación, coordinación y <strong>formación del personal sanitario</strong> y el <strong>régimen estatutario</strong> del personal que presta servicios en el sistema sanitario público.</li></ol></li><li><strong>Art. 55.3 — Competencia de EJECUCIÓN:</strong> Corresponde a Andalucía la <strong>ejecución de la legislación estatal en materia de productos farmacéuticos</strong>.</li></ul><h4>3. Organización Institucional: La Junta de Andalucía (Título IV, Art. 99)</h4><p>La <strong>Junta de Andalucía</strong> está integrada por <strong>TRES instituciones</strong>: 1) <strong>El Parlamento de Andalucía</strong> (mínimo de <strong>109 Diputados/as</strong>, Art. 101, elegidos por 4 años), 2) <strong>La Presidencia de la Junta</strong> (elegida por el Parlamento entre sus miembros y nombrada por el Rey), y 3) <strong>El Consejo de Gobierno</strong> (dirección política, función ejecutiva y potestad reglamentaria). Otros órganos estatutarios: Defensor del Pueblo Andaluz (Art. 128), Consejo Consultivo (Art. 129), Cámara de Cuentas (Art. 130), Consejo Audiovisual (Art. 131) y Consejo Económico y Social (Art. 132).</p>",
+      "keyTrap": "TRES DARDOS DE EXAMEN EN EL ART. 55: 1) 'Sanidad interior' y 'Salud pública' (Art. 55.2) son COMPARTIDAS, mientras que 'Organización interna de centros sanitarios' y 'Ordenación farmacéutica' son EXCLUSIVAS (Art. 55.1). 2) Sobre 'Productos farmacéuticos', Andalucía solo tiene EJECUCIÓN (Art. 55.3). 3) 'Sanidad Exterior' es exclusiva del Estado.",
+      "mnemonics": [
+        "Art. 55.1 EXCLUSIVA = O-O-I -> Organización interna centros + Ordenación farmacéutica + Investigación terapéutica.",
+        "Art. 55.2 COMPARTIDA = Sanidad interior + Salud pública + Prestaciones + Régimen estatutario. Art. 55.3 EJECUCIÓN = Productos farmacéuticos."
+      ],
+      "normativeRefs": [
+        "Arts. 42, 55, 99, 101, 117 y 119 LO 2/2007"
+      ]
+    }
+  ],
+  "expressSummary": [
+    "LO 2/2007, de 19 de marzo: Referéndum 18/02/2007; BOE/BOJA y entrada en vigor 20/03/2007. 250 artículos y disposiciones 5-2-1-3. Capital: Sevilla; sede TSJA: Granada.",
+    "Art. 20 EAA: Voluntad Vital Anticipada, tratamiento del dolor, cuidados paliativos integrales y dignidad en el proceso de muerte.",
+    "Art. 22 EAA: Protección de la salud universal; libre elección de médico y centro, segunda opinión facultativa, tiempos máximos, consejo genético/medicina predictiva y programas preferentes en salud mental (22.3).",
+    "Art. 55.1 (EXCLUSIVAS): Organización/inspección de centros sanitarios, ordenación farmacéutica e investigación con fines terapéuticos.",
+    "Art. 55.2 (COMPARTIDAS): Sanidad interior, prestaciones, salud pública, vigilancia epidemiológica y régimen estatutario. Art. 55.3 (EJECUCIÓN): Productos farmacéuticos.",
+    "Junta de Andalucía (Art. 99.1): Parlamento de Andalucía (mínimo 109 diputados), Presidencia de la Junta y Consejo de Gobierno."
+  ],
+  "examRadar": [
+    {
+      "questionPattern": "Competencias Exclusivas (55.1), Compartidas (55.2) y Ejecutivas (55.3)",
+      "whatTribunalAsks": "¿Qué tipo de competencia ostenta Andalucía sobre la sanidad interior o sobre los productos farmacéuticos?",
+      "classicTrap": "Marcar 'Exclusiva' en Sanidad Interior o en Productos Farmacéuticos.",
+      "goldenAnswer": "Sanidad interior y salud pública = COMPARTIDA (55.2); Organización de centros y ordenación farmacéutica = EXCLUSIVA (55.1); Productos farmacéuticos = EJECUCIÓN (55.3).",
+      "frequencyTag": "Pregunta estrella del Tema 2"
+    },
+    {
+      "questionPattern": "Ubicación de la Voluntad Vital Anticipada (Art. 20) vs Segunda Opinión (Art. 22)",
+      "whatTribunalAsks": "¿En qué artículo del Estatuto de Autonomía se reconoce expresamente el testamento vital / voluntad vital anticipada?",
+      "classicTrap": "Marcar el artículo 22 en lugar del artículo 20.",
+      "goldenAnswer": "Artículo 20 (Testamento vital y dignidad en el proceso de muerte). Segunda opinión, consejo genético y tiempos máximos están en el Artículo 22.2.",
+      "frequencyTag": "Frecuencia muy alta"
+    }
+  ],
+  "comparisonTables": [
+    {
+      "title": "Mapa Competencial Sanitario: Estado (CE) vs Andalucía (Art. 55 LO 2/2007)",
+      "headers": [
+        "Materia Sanitaria",
+        "Titular y Tipo de Competencia",
+        "Precepto Legal Exacto"
+      ],
+      "rows": [
+        [
+          "Sanidad Exterior (fronteras, tráfico internacional)",
+          "ESTADO — Exclusiva",
+          "Art. 149.1.16.ª CE"
+        ],
+        [
+          "Bases y coordinación general de la sanidad",
+          "ESTADO — Exclusiva",
+          "Art. 149.1.16.ª CE"
+        ],
+        [
+          "Legislación sobre productos farmacéuticos",
+          "ESTADO — Exclusiva (legislación)",
+          "Art. 149.1.16.ª CE"
+        ],
+        [
+          "Ejecución sobre productos farmacéuticos",
+          "ANDALUCÍA — Competencia Ejecutiva",
+          "Art. 55.3 LO 2/2007"
+        ],
+        [
+          "Ordenación farmacéutica (oficinas de farmacia)",
+          "ANDALUCÍA — Competencia Exclusiva",
+          "Art. 55.1 LO 2/2007"
+        ],
+        [
+          "Organización, inspección y control de centros sanitarios",
+          "ANDALUCÍA — Competencia Exclusiva",
+          "Art. 55.1 LO 2/2007"
+        ],
+        [
+          "Sanidad interior, salud pública, prestaciones y régimen estatutario",
+          "ANDALUCÍA — Competencia Compartida",
+          "Art. 55.2 LO 2/2007"
+        ]
+      ]
+    }
+  ],
+  "mindMap": {
+    "id": "mm-t02",
+    "label": "Estatuto de Autonomía Andalucía (LO 2/2007)",
+    "detail": "250 arts. · En vigor 20/03/2007 · Disposiciones 5-2-1-3",
+    "children": [
+      {
+        "id": "mm-t02-1",
+        "label": "Título Preliminar y Junta (Art. 99)",
+        "children": [
+          {
+            "id": "mm-t02-1a",
+            "label": "Capital: Sevilla · TSJA: Granada",
+            "detail": "Parlamento (mín. 109) + Presidencia + Consejo Gobierno"
+          }
+        ]
+      },
+      {
+        "id": "mm-t02-2",
+        "label": "Derechos Salud (Arts. 20 y 22)",
+        "children": [
+          {
+            "id": "mm-t02-2a",
+            "label": "Art. 20 Voluntad Vital y Dolor",
+            "detail": "Dignidad en la muerte y paliativos integrales"
+          },
+          {
+            "id": "mm-t02-2b",
+            "label": "Art. 22 Salud Universal",
+            "detail": "Libre elección, 2.ª opinión, tiempos máx., consejo genético, salud mental (22.3)"
+          }
+        ]
+      },
+      {
+        "id": "mm-t02-3",
+        "label": "Competencias Art. 55",
+        "children": [
+          {
+            "id": "mm-t02-3a",
+            "label": "55.1 Exclusivas",
+            "detail": "Organización centros + Ordenación farmacéutica + Inv. terapéutica"
+          },
+          {
+            "id": "mm-t02-3b",
+            "label": "55.2 Compartidas / 55.3 Ejecución",
+            "detail": "55.2 Sanidad interior y Salud pública · 55.3 Ejecución prod. farmacéuticos"
+          }
+        ]
+      }
+    ]
+  },
+  "visualThinkingType": "estatuto_competencias"
+}

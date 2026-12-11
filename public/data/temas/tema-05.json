@@ -1,0 +1,148 @@
+{
+  "id": 5,
+  "code": "T05",
+  "title": "Protección de Datos Personales (RGPD y LO 3/2018 LOPDGDD) y Ley 1/2014 de Transparencia Pública de Andalucía",
+  "block": "comun",
+  "version": "1.1.0",
+  "lastReviewed": "2026-12-10",
+  "status": "validado",
+  "sources": [
+    "Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo (RGPD)",
+    "Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales (LOPDGDD)",
+    "Ley 1/2014, de 24 de junio, de Transparencia Pública de Andalucía (BOJA núm. 124, texto consolidado)"
+  ],
+  "objectives": [
+    "Dominar los principios del RGPD/LOPDGDD, la edad del consentimiento digital en España (14 años, Art. 7 LOPDGDD), la protección especial de los datos de salud (Art. 9 RGPD) y los derechos ARSULIPO.",
+    "Conocer el deber perpetuo de confidencialidad (Art. 5 LOPDGDD), las funciones del Delegado de Protección de Datos (DPD) y el plazo de notificación de brechas de seguridad (72 horas).",
+    "Memorizar los pilares de la Ley 1/2014 de Transparencia Pública de Andalucía: publicidad activa, derecho de acceso (plazo de resolución de 20 días hábiles y silencio desestimatorio) y el Consejo de Transparencia y Protección de Datos de Andalucía."
+  ],
+  "sections": [
+    {
+      "id": "T05-EP1",
+      "title": "T05-EP1: Principios RGPD/LOPDGDD, Categorías Especiales (Datos de Salud) y Derechos ARSULIPO",
+      "contentHtml": "<p>El marco normativo vigente combina el <strong>Reglamento (UE) 2016/679 (RGPD</strong>, aplicable desde el 25 de mayo de 2018) y la <strong>Ley Orgánica 3/2018, de 5 de diciembre (LOPDGDD</strong>, 97 artículos en 10 Títulos), que desarrolla el derecho fundamental a la protección de datos derivado del <strong>Artículo 18.4 de la Constitución Española</strong> (<em>nota: solo protege datos de personas físicas vivas; las personas fallecidas tienen régimen específico de acceso familiar/herederos en el Art. 3 LOPDGDD, salvo prohibición expresa en vida</em>).</p><h4>1. Principios del Tratamiento (Art. 5 RGPD) y Edad de Consentimiento (Art. 7 LOPDGDD)</h4><ul><li><strong>Principios del Art. 5 RGPD:</strong> Licitud, lealtad y transparencia; limitación de la finalidad; <strong>minimización de datos</strong> (solo los estrictamente adecuados y necesarios); exactitud; limitación del plazo de conservación; <strong>integridad y confidencialidad</strong>; y <strong>responsabilidad proactiva</strong> (<em>accountability</em>) del Responsable del tratamiento.</li><li><strong>Edad mínima del menor para consentir el tratamiento de sus datos personales en España (Art. 7 LOPDGDD — ¡Pregunta fija!):</strong> El tratamiento de datos de un menor únicamente podrá fundarse en su consentimiento cuando sea <strong>mayor de 14 años</strong> (salvo que la ley exija asistencia de titulares de patria potestad; nota diferencial: en el ámbito clínico sanitario para consentimiento informado de actos médicos rige la mayoría de edad sanitaria de <strong>16 años</strong> de la Ley 41/2002).</li></ul><h4>2. Categorías Especiales de Datos: Los Datos Relativos a la Salud (Art. 9 RGPD y Art. 9 LOPDGDD)</h4><p>Los <strong>datos relativos a la salud, datos genéticos y datos biométricos</strong> dirigidos a identificar de manera unívoca a una persona son <strong>categorías especiales de datos</strong>. Por regla general su tratamiento está prohibido, salvo que concurra una excepción legal del Art. 9.2 RGPD, destacando en el SAS:</p><ul><li>Fines de <strong>medicina preventiva o laboral, diagnóstico médico, prestación de asistencia o tratamiento de tipo sanitario o social, o gestión de los sistemas y servicios de asistencia sanitaria</strong> (Art. 9.2.h RGPD), realizado por un profesional sujeto a la obligación de <strong>secreto profesional</strong> o bajo su responsabilidad.</li><li>Interés público esencial en el ámbito de la <strong>salud pública</strong> (Art. 9.2.i: epidemias, calidad y seguridad de medicamentos o productos sanitarios) o interés vital cuando el paciente esté física o jurídicamente incapacitado para dar su consentimiento.</li></ul><h4>3. Derechos de las Personas («ARSULIPO» — Arts. 12 a 22 RGPD y 12 a 18 LOPDGDD)</h4><p>Superando los antiguos derechos ARCO, hoy se reconocen:</p><ol><li><strong>Acceso (Art. 15 RGPD):</strong> Conocer si se tratan sus datos, finalidad, destinatarios y obtener copia gratuita (plazo general de respuesta a todos estos derechos: <strong>1 mes</strong>, prorrogable otros 2 meses en casos complejos).</li><li><strong>Rectificación (Art. 16):</strong> Corregir datos inexactos o completar incompletos.</li><li><strong>Supresión / «Derecho al olvido» (Art. 17):</strong> Con límites estrictos en sanidad cuando la conservación de la historia clínica es obligatoria por ley o salud pública.</li><li><strong>Limitación del tratamiento (Art. 18):</strong> Marcar datos conservados para limitar su tratamiento futuro mientras se impugna su exactitud o ilicitud.</li><li><strong>Portabilidad (Art. 20):</strong> Recibir los datos automatizados en formato estructurado de uso común y lectura mecánica y transmitirlos a otro responsable (cuando se base en consentimiento o contrato).</li><li><strong>Oposición (Art. 21) y No ser objeto de decisiones individuales automatizadas / elaboración de perfiles (Art. 22).</strong></li></ol>",
+      "keyTrap": "NO CONFUNDAS LAS EDADES EN EL EXAMEN DEL SAS: Consentimiento de menores para protección de datos personales/redes (Art. 7 LOPDGDD) = 14 AÑOS. Mayoría de edad sanitaria para consentimiento informado clínico (Art. 9 Ley 41/2002) = 16 AÑOS.",
+      "mnemonics": [
+        "Derechos RGPD -> 'AR-SU-LI-PO': Acceso, Rectificación, Supresión (olvido), Limitación, Portabilidad, Oposición (plazo respuesta: 1 mes).",
+        "Edad datos personales LOPDGDD = 14 años (vs 16 años mayoría sanitaria Ley 41/2002)."
+      ],
+      "normativeRefs": [
+        "Art. 18.4 CE",
+        "Arts. 5, 9 y 12-22 RGPD",
+        "Arts. 3, 7, 9 y 12-18 LO 3/2018 LOPDGDD"
+      ]
+    },
+    {
+      "id": "T05-EP2",
+      "title": "T05-EP2: Deber de Confidencialidad, Delegado de Protección de Datos (DPD) y Brechas de Seguridad",
+      "contentHtml": "<h4>1. Deber de Confidencialidad en el Ámbito Sanitario (Art. 5 LOPDGDD)</h4><p>Los responsables y encargados del tratamiento de datos, así como <strong>todas las personas que intervengan en cualquier fase de este</strong> (incluyendo expresamente al personal TCAE, administrativo o en prácticas), están sujetas al <strong>deber de confidencialidad</strong>. <strong>¡Dato clave de examen!:</strong> Esta obligación se mantendrá <strong>aun cuando hubiese finalizado la relación del obligado con el responsable o encargado del tratamiento</strong> (es perpetua: continúa tras jubilación, cese de contrato o traslado).</p><h4>2. Figuras Clave y Notificación de Violaciones de Seguridad</h4><ul><li><strong>Responsable del tratamiento:</strong> Quien decide sobre los fines y medios del tratamiento (en nuestro ámbito asistencial ordinario, el Servicio Andaluz de Salud / Consejería competente).</li><li><strong>Encargado del tratamiento:</strong> Persona física o jurídica que trata datos por cuenta del responsable mediante contrato vinculante.</li><li><strong>Delegado de Protección de Datos — DPD / DPO (Arts. 37-39 RGPD y Art. 34 LOPDGDD):</strong> Su designación es <strong>OBLIGATORIA</strong> en todas las autoridades y organismos públicos y en los <strong>centros sanitarios legalmente obligados al mantenimiento de las historias clínicas de los pacientes</strong> (excepto profesionales que ejerzan su actividad a título individual). El DPD actúa con independencia para informar, asesorar, supervisar el cumplimiento y actuar como punto de contacto con la autoridad de control.</li><li><strong>Notificación de brechas / violaciones de seguridad de los datos (Art. 33 RGPD — ¡Plazo fijo!):</strong> El responsable debe notificarla a la Autoridad de Control competente sin dilación indebida y, de ser posible, a más tardar en el plazo de <strong>72 horas</strong> después de que haya tenido constancia de ella (salvo que sea improbable que constituya un riesgo para los derechos y libertades de las personas).</li><li><strong>Registro de Actividades de Tratamiento (RAT, Art. 30 RGPD):</strong> Sustituyó a la antigua obligación de inscribir ficheros; es obligatorio llevarlo y publicarlo por medios electrónicos en entidades públicas (Art. 31 LOPDGDD).</li><li><strong>Derechos Digitales Laborales (Título X LOPDGDD, Arts. 87-91):</strong> Derecho a la intimidad en el uso de dispositivos digitales puestos a disposición por el empleador, derecho a la <strong>desconexión digital</strong> fuera del tiempo de trabajo y límites a la videovigilancia y geolocalización laboral.</li></ul>",
+      "tcaeRole": "En planta o consulta, el TCAE aplica medidas de privacidad desde el diseño: bloquear la sesión de Diraya al levantarse del ordenador ('escritorio limpio'), no dejar hojas de evolución ni listados con nombres visibles en carros de pasillo, no comentar diagnósticos en ascensores o cafetería y no facilitar información telefónica clínica a terceros no autorizados.",
+      "keyTrap": "TRES PREGUNTAS DE PLAZA EN PROTECCIÓN DE DATOS: 1) ¿Quién está exento de tener DPD obligatorio entre los sanitarios según el Art. 34.1.l LOPDGDD? -> Los profesionales de la salud que ejerzan su actividad A TÍTULO INDIVIDUAL (en todos los hospitales y centros del SAS es 100 % obligatorio). 2) Plazo para notificar brecha de seguridad a la autoridad de control = máx. 72 HORAS. 3) El deber de confidencialidad NO termina al acabar el contrato: dura toda la vida.",
+      "mnemonics": [
+        "Brecha de seguridad RGPD = notificar en máx. 72 HORAS.",
+        "DPD en sanidad: Obligatorio en todo centro con historias clínicas (única excepción: consulta individual)."
+      ],
+      "normativeRefs": [
+        "Arts. 30, 33 y 37-39 RGPD",
+        "Arts. 5, 31, 34 y 87-91 LO 3/2018"
+      ]
+    },
+    {
+      "id": "T05-EP3",
+      "title": "T05-EP3: Ley 1/2014, de 24 de junio, de Transparencia Pública de Andalucía",
+      "contentHtml": "<p>La <strong>Ley 1/2014, de 24 de junio, de Transparencia Pública de Andalucía</strong> (desarrollo autonómico de la Ley básica estatal 19/2013 y del Art. 133 del Estatuto de Autonomía) aplica íntegramente a la Administración de la Junta y a sus agencias administrativas como el <strong>Servicio Andaluz de Salud (SAS)</strong>.</p><h4>1. Los Dos Pilares de la Transparencia Pública Andaluza</h4><ul><li><strong>1. Publicidad Activa (Título II, Arts. 9-23):</strong> Obligación de difundir de oficio, de forma permanente, veraz, objetiva, gratuita, accesible y reutilizable en el <strong>Portal de la Junta de Andalucía</strong> la información institucional, organizativa, de planificación, altos cargos, relaciones de puestos de trabajo, contratos, convenios, subvenciones y presupuestos.</li><li><strong>2. Derecho de Acceso a la Información Pública (Título III, Arts. 24-33):</strong><ul><li><em>Titularidad y motivación:</em> Lo pueden ejercer <strong>todas las personas</strong> sin necesidad de motivar la solicitud ni acreditar interés legítimo.</li><li><em>Límite infranqueable con datos de salud (Art. 15 Ley 19/2013 / Art. 25 Ley 1/2014):</em> Si la información solicitada contiene <strong>categorías especiales de datos (como datos de salud)</strong>, el acceso solo se podrá autorizar con el <strong>consentimiento expreso y por escrito del afectado</strong> (o previa <strong>disociación/anonimización total</strong> de modo que se impida identificar a las personas afectadas).</li><li><strong>¡PLAZO DE RESOLUCIÓN EN ANDALUCÍA (Art. 32 Ley 1/2014 — Trampa frente a la ley estatal!):</strong> Mientras que la Ley estatal 19/2013 fija 1 mes, la <strong>Ley 1/2014 de Andalucía reduce el plazo máximo para resolver y notificar a 20 DÍAS HÁBILES</strong> desde la recepción de la solicitud en el órgano competente para resolver (ampliables por otros <strong>20 días hábiles</strong> si el volumen o complejidad lo hacen necesario, previa notificación al solicitante).</li><li><strong>Sentido del silencio administrativo (Art. 32.2):</strong> Transcurrido el plazo máximo sin haberse notificado resolución expresa, la solicitud se entenderá <strong>DESESTIMADA (silencio negativo)</strong>.</li></ul></li></ul><h4>2. Autoridad Independiente en Andalucía: El Consejo de Transparencia y Protección de Datos de Andalucía</h4><p>Creado por el Título VI de la Ley 1/2014 (Arts. 43-49), el <strong>Consejo de Transparencia y Protección de Datos de Andalucía</strong> es una entidad pública con personalidad jurídica propia y plena independencia funcional. En Andalucía asume una <strong>doble función</strong>: resolver las reclamaciones potestativas en materia de transparencia y ejercer como <strong>Autoridad Autonómica de Control de Protección de Datos</strong> respecto de la Junta de Andalucía, el SAS, entidades locales y universidades públicas andaluzas (papel que a nivel estatal privado ejerce la AEPD). Consta de dos órganos: la <strong>Dirección</strong> (nombrada por el Consejo de Gobierno previa comparecencia e informe favorable del Parlamento por 5 años) y la <strong>Comisión Consultiva</strong>.</p>",
+      "keyTrap": "TRAMPA ESPECÍFICA ANDALUZA EN TRANSPARENCIA (Art. 32 Ley 1/2014): En la ley estatal 19/2013 el plazo para resolver una solicitud de acceso es de 1 mes, pero en la LEY 1/2014 DE ANDALUCÍA el plazo máximo es de 20 DÍAS HÁBILES (prorrogables otros 20 días hábiles) y el silencio administrativo es DESESTIMATORIO (negativo). Además, en el SAS la autoridad de control de protección de datos es el Consejo de Transparencia y Protección de Datos de Andalucía.",
+      "mnemonics": [
+        "Acceso Transparencia Andalucía (Ley 1/2014 Art. 32): Plazo 20 DÍAS HÁBILES (+20 prórroga) + Silencio DESESTIMATORIO + Sin necesidad de motivar.",
+        "Datos de salud en transparencia: Solo con consentimiento expreso y POR ESCRITO, o anonimizados (disociados)."
+      ],
+      "normativeRefs": [
+        "Arts. 9-23, 24-33 y 43-49 Ley 1/2014 de Transparencia Pública de Andalucía"
+      ]
+    }
+  ],
+  "expressSummary": [
+    "Marco Protección de Datos: Art. 18.4 CE + RGPD (UE) 2016/679 + LO 3/2018 (LOPDGDD). Edad mínima de consentimiento de datos personales en España: 14 años (Art. 7 LOPDGDD; distinta de los 16 años de mayoría sanitaria clínica).",
+    "Datos de salud (Art. 9 RGPD): Categoría especial de datos; su tratamiento en el SAS se legitima sin consentimiento específico por asistencia/diagnóstico/gestión sanitaria bajo secreto profesional (Art. 9.2.h) o salud pública (9.2.i).",
+    "Derechos ARSULIPO: Acceso, Rectificación, Supresión (olvido), Limitación, Portabilidad y Oposición. Plazo general de respuesta: 1 mes (prorrogable 2 meses).",
+    "Deber de confidencialidad (Art. 5 LOPDGDD): Obliga a todo profesional (incluido TCAE) de forma PERPETUA, manteniéndose tras finalizar la relación laboral. Brechas de seguridad: notificar a la autoridad en máximo 72 horas.",
+    "DPD (Delegado de Protección de Datos): Obligatorio en el SAS y en todo centro sanitario obligado a llevar historias clínicas (única excepción: ejercicio a título individual).",
+    "Ley 1/2014 Transparencia Andalucía: Publicidad activa + Derecho de acceso (sin motivar). Plazo para resolver en Andalucía: 20 DÍAS HÁBILES (ampliables otros 20 hábiles) con silencio DESESTIMATORIO. Autoridad independiente: Consejo de Transparencia y Protección de Datos de Andalucía."
+  ],
+  "examRadar": [
+    {
+      "questionPattern": "Plazo de resolución y sentido del silencio en la Ley 1/2014 de Transparencia de Andalucía",
+      "whatTribunalAsks": "Según el artículo 32 de la Ley 1/2014 de Transparencia Pública de Andalucía, ¿cuál es el plazo máximo para resolver y notificar una solicitud de información pública y qué efecto tiene el silencio?",
+      "classicTrap": "Contestar '1 mes y silencio estimatorio positivo'.",
+      "goldenAnswer": "20 días hábiles (ampliables por otros 20 días hábiles por volumen o complejidad) y el silencio administrativo es DESESTIMATORIO (negativo).",
+      "frequencyTag": "Cae constantemente en Parte Común SAS"
+    },
+    {
+      "questionPattern": "Edad del menor en LOPDGDD (14 años) vs Ley 41/2002 (16 años) y vigencia del secreto",
+      "whatTribunalAsks": "¿A partir de qué edad puede un menor prestar por sí mismo consentimiento para el tratamiento de sus datos personales según el Art. 7 de la LO 3/2018 y cuánto dura el deber de confidencialidad del Art. 5?",
+      "classicTrap": "Poner 16 o 18 años en el Art. 7 LOPDGDD, o decir que el deber de confidencialidad cesa a los 5 años de jubilarse.",
+      "goldenAnswer": "Mayores de 14 años en protección de datos (LO 3/2018 Art. 7). El deber de confidencialidad se mantiene indefinidamente aun cuando finalice la relación laboral.",
+      "frequencyTag": "Frecuencia muy alta"
+    }
+  ],
+  "comparisonTables": [
+    {
+      "title": "Plazos Críticos del Tema 5 para Examen SAS",
+      "headers": [
+        "Trámite / Obligación Legal",
+        "Norma Aplicable",
+        "Plazo Exacto / Regla"
+      ],
+      "rows": [
+        [
+          "Edad consentimiento tratamiento datos menor",
+          "Art. 7 LO 3/2018 (LOPDGDD)",
+          "Mayor de 14 años (en actos clínicos Ley 41/2002: 16 años)"
+        ],
+        [
+          "Responder ejercicio derechos ARSULIPO",
+          "Art. 12.3 RGPD",
+          "1 mes (prorrogable otros 2 meses en casos complejos)"
+        ],
+        [
+          "Notificar brecha/violación de seguridad a Autoridad",
+          "Art. 33 RGPD",
+          "Sin dilación y máx. 72 horas desde que se tenga constancia"
+        ],
+        [
+          "Resolver solicitud acceso Transparencia en Andalucía",
+          "Art. 32 Ley 1/2014 Andalucía",
+          "20 días hábiles (+20 hábiles prórroga) · Silencio DESESTIMATORIO"
+        ],
+        [
+          "Duración del deber de confidencialidad del personal",
+          "Art. 5 LO 3/2018 (LOPDGDD)",
+          "Permanente / Perpetuo (continúa tras cese o jubilación)"
+        ]
+      ]
+    }
+  ],
+  "mindMap": {
+    "id": "mm-t05",
+    "label": "Tema 5: Protección de Datos (RGPD/LOPDGDD) y Transparencia",
+    "detail": "Art. 18.4 CE · LO 3/2018 · Ley 1/2014 Andalucía",
+    "children": [
+      {
+        "id": "mm-t05-1",
+        "label": "RGPD y LO 3/2018",
+        "detail": "Edad menor: 14 años · Datos salud = Cat. especial (Art. 9) · Derechos ARSULIPO (1 mes)"
+      },
+      {
+        "id": "mm-t05-2",
+        "label": "Seguridad y DPD",
+        "detail": "Confidencialidad perpetua · DPD obligatorio centros HC (salvo individual) · Brecha 72h"
+      },
+      {
+        "id": "mm-t05-3",
+        "label": "Ley 1/2014 Andalucía",
+        "detail": "Acceso sin motivar · Plazo 20 días hábiles (+20) · Silencio negativo · Consejo Andaluz"
+      }
+    ]
+  },
+  "visualThinkingType": "proteccion_datos_transparencia"
+}

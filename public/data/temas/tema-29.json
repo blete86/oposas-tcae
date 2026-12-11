@@ -1,0 +1,142 @@
+{
+  "id": 29,
+  "code": "T29",
+  "title": "Atención al paciente terminal y Cuidados Paliativos en Andalucía, etapas del duelo y cuidados post-mortem",
+  "block": "especifico",
+  "version": "1.1.0",
+  "lastReviewed": "2026-12-10",
+  "status": "validado",
+  "sources": [
+    "Plan Andaluz de Cuidados Paliativos y Proceso Asistencial Integrado Cuidados Paliativos del SSPA",
+    "Criterios de Enfermedad Terminal de la SECPAL (Sociedad Española de Cuidados Paliativos) y Ley 2/2010 de Dignidad en el Proceso de la Muerte en Andalucía",
+    "Manual de Procedimientos de Cuidados Post-Mortem y Fenómenos Cadavéricos del SAS"
+  ],
+  "objectives": [
+    "Memorizar los 5 criterios definitorios de Enfermedad en Fase Terminal de la SECPAL, la vía farmacológica de elección en cuidados paliativos domiciliarios/hospitalarios (vía SUBCUTÁNEA), la Escalera Analgésica de la OMS (3 escalones) y el manejo no farmacológico de la xerostomía (boca seca, síntoma muy frecuente en agonía).",
+    "Dominar en orden exacto las 5 Etapas de Elisabeth Kübler-Ross ante la muerte/duelo (Negación -> Ira -> Negociación/Pacto -> Depresión -> Aceptación: regla 'N-I-N-D-A') y diferenciar sedación paliativa de eutanasia.",
+    "Identificar los signos precoces y tardíos de muerte cierta (fenómenos cadavéricos: algor mortis, livor mortis, rigor mortis y espasmo/putrefacción) y ejecutar paso a paso los cuidados post-mortem (amortajamiento) del TCAE tras certificación médica."
+  ],
+  "sections": [
+    {
+      "id": "T29-EP1",
+      "title": "T29-EP1: Enfermedad Terminal (SECPAL), Plan Andaluz de Cuidados Paliativos y Control de Síntomas",
+      "contentHtml": "<h4>1. Los 5 Criterios de Enfermedad en Situación Terminal (SECPAL — ¡Literalidad de Examen!)</h4><ol><li>Presencia de una enfermedad <strong>avanzada, progresiva e incurable</strong>.</li><li>Falta de posibilidades razonables de respuesta al tratamiento específico curativo.</li><li>Presencia de numerosos problemas o <strong>síntomas intensos, múltiples, multifactoriales y cambiantes</strong>.</li><li>Gran <strong>impacto emocional en paciente, familia y equipo terapéutico</strong>, muy relacionado con la presencia explícita o no de la muerte.</li><li>Pronóstico de vida limitado (orientativamente <strong>inferior a 6 meses</strong>, aunque en patologías crónicas no oncológicas avanzadas prima la complejidad de necesidades paliativas sobre el pronóstico exacto).</li></ol><p><em>Objetivo de los Cuidados Paliativos (OMS / Plan Andaluz):</em> <strong>Ni aceleran ni posponen artificialmente la muerte</strong>; afirman la vida considerando la muerte como un proceso natural, proporcionando alivio integral (físico, psicológico, social y espiritual) a la unidad <strong>paciente-familia</strong> (incluyendo la atención al duelo posterior y garantizando <strong>habitación individual</strong> hospitalaria conforme a la Ley 2/2010 de Andalucía).</p><h4>2. Control de Síntomas Físicos, Vía de Elección y Escalera Analgésica OMS</h4><ul><li><strong>Vía de administración de elección en Cuidados Paliativos cuando se pierde la vía oral (¡Pregunta estrella SAS!):</strong> La <strong>VÍA SUBCUTÁNEA</strong> (palomilla en región infraclavicular/pectoral, deltoidea o abdominal), por ser poco dolorosa, segura, fácil de manejar en hospital y domicilio y permitir infusión continua (infusores elastoméricos) de morfina, midazolam, haloperidol, buscapina, metoclopramida o dexametasona.</li><li><strong>Escalera Analgésica de la OMS (3 Escalones + Coanalgésicos/coadyuvantes en cualquiera de ellos):</strong><ul><li><strong>1.er Escalón (Dolor leve):</strong> Analgésicos <strong>NO opioides</strong> (Paracetamol, Metamizol, AINEs como ibuprofeno/dexketoprofeno).</li><li><strong>2.º Escalón (Dolor moderado):</strong> <strong>Opioides DÉBILES</strong> (<strong>Tramadol, Codeína</strong>, Dihidrocodeína), que pueden asociarse a los del 1.er escalón.</li><li><strong>3.er Escalón (Dolor intenso):</strong> <strong>Opioides POTENTES</strong> (<strong>Morfina —fármaco de referencia sin techo analgésico—</strong>, Fentanilo, Oxicodona, Buprenorfina, Metadona), que pueden asociarse al 1.er escalón. <em>¡Regla farmacológica fija de examen!:</em> <strong>JAMÁS combinar un opioide débil (2.º escalón) con un opioide potente (3.er escalón) a la vez</strong>, porque compiten por los mismos receptores $\\mu$ reduciendo eficacia o aumentando toxicidad. (Efecto secundario más constante de los opioides que NO desarrolla tolerancia y debe prevenirse siempre con laxantes: el <strong>estreñimiento</strong>).</li></ul></li><li><strong>Cuidados del TCAE en Agonía (Situación de Últimos Días — SUD):</strong><ul><li><strong>Xerostomía (sequedad bucal intensa, síntoma muy molesto y constante en el moribundo que respira con boca abierta):</strong> <strong>NO forzar ingesta de vasos de agua</strong> si está obnubilado; humedecer frecuentemente la boca con <strong>gasas/bastoncillos empapados en agua fría, manzanilla con limón, trocitos de hielo picado o piña natural</strong>, retirar placas saburrales suavemente e hidratar labios (la hidratación IV forzada en agonía no alivia la sed de boca seca y empeora edemas y estertores).</li><li><strong>Estertores premortem («estertor de la muerte» por secreciones faríngeas que el paciente ya no traga):</strong> Posición en <strong>decúbito lateral / semiprona</strong>, explicar a la familia que al paciente inconsciente no le producen sensación de ahogo, evitar aspiraciones traqueales profundas traumáticas repetidas y administrar anticolinérgicos subcutáneos pautados (butilescopolamina/escopolamina).</li><li><strong>Sedación Paliativa (Ley 2/2010):</strong> Disminución deliberada de la consciencia mediante fármacos ajustados (generalmente midazolam) ante un <strong>síntoma refractario</strong> intolerable en la agonía con consentimiento (explícito, implícito o delegado), cuya intención es <em>aliviar el sufrimiento</em> y no provocar la muerte (diferencia ética y legal esencial con la eutanasia).</li></ul></li></ul>",
+      "tcaeRole": "En la fase de agonía (últimos días/horas), el TCAE suspende tomas rutinarias molestas de constantes o cambios posturales rígidos que causen dolor, priorizando exclusivamente medidas de confort: posición cómoda lateralizada, cuidados exquisitos y frecuentes de la boca seca (xerostomía), ropa seca sin arrugas y silencio/acompañamiento familiar en habitación individual.",
+      "keyTrap": "CUATRO CLÁSICOS DE PALIATIVOS EN EL SAS: 1) Cuando el paciente terminal ya no traga por vía oral, la alternativa de elección en paliativos NO es canalizar vías centrales ni sondas nasogástricas, sino la VÍA SUBCUTÁNEA. 2) En la Escalera de la OMS está PROHIBIDO mezclar 2.º escalón (Tramadol/Codeína) con 3.er escalón (Morfina/Fentanilo), y la morfina NO tiene techo terapéutico (su efecto adverso constante es el estreñimiento). 3) En la agonía la sed/boca seca (xerostomía) se alivia con cuidados bucales locales húmedos ( NO poniendo litros de suero intravenoso que aumentan los estertores pulmonares). 4) En Andalucía el paciente en agonía hospitalaria tiene derecho legal a HABITACIÓN INDIVIDUAL (Ley 2/2010).",
+      "mnemonics": [
+        "Vía reina en Paliativos (tras vía oral) = VÍA SUBCUTÁNEA.",
+        "Escalera OMS: 1.º No opioide (Paracetamol/AINE) -> 2.º Opioide débil (Codeína/Tramadol) -> 3.º Opioide potente (Morfina/Fentanilo). ¡NUNCA mezclar 2.º con 3.º!"
+      ],
+      "normativeRefs": [
+        "Plan Andaluz de Cuidados Paliativos",
+        "Ley 2/2010 Andalucía",
+        "Guía SECPAL"
+      ]
+    },
+    {
+      "id": "T29-EP2",
+      "title": "T29-EP2: Las 5 Etapas de Elisabeth Kübler-Ross y Atención al Duelo Familiar",
+      "contentHtml": "<h4>1. Las 5 Fases Psicológicas de Adaptación ante la Muerte (Elisabeth Kübler-Ross, 1969 — ¡Orden Fijo!)</h4><p>Aunque en la clínica real pueden solaparse, oscilar o no darse todas en todos los pacientes, el tribunal pregunta sistemáticamente la secuencia teórica de las <strong>5 etapas de Kübler-Ross (Regla «N-I-N-D-A»)</strong>:</p><ol><li><strong>1.ª Negación y aislamiento</strong> (<em>«No puede ser verdad, se habrán confundido de analítica»</em>): Mecanismo de defensa inicial amortiguador ante el impacto de la mala noticia.</li><li><strong>2.ª Ira, rabia o cólera</strong> (<em>«¿Por qué a mí? Todo funciona mal en este hospital»</em>): Hostilidad proyectada hacia médicos, enfermeras/TCAE, familia o destino; el profesional debe comprenderla con empatía sin tomársela como un ataque personal.</li><li><strong>3.ª Negociación o Pacto</strong> (<em>«Si llego a la boda de mi hija, prometo...»</em>): Intentos de pactar plazos o metas breves con Dios, la vida o el equipo médico.</li><li><strong>4.ª Depresión</strong> (<em>Reactiva</em> por pérdidas pasadas/imagen/rol y <em>Preparatoria</em> silenciosa ante la despedida inminente de sus seres queridos; requiere presencia silenciosa y escucha sin frases frívolas de falso optimismo).</li><li><strong>5.ª Aceptación:</strong> Serenidad final, paz interior y desprendimiento gradual sin desesperación (necesita compañía afectiva tranquila, contacto físico de la mano y control impecable del dolor).</li></ol><h4>2. Tipos de Duelo en la Familia</h4><ul><li><strong>Duelo anticipado:</strong> Comienza antes del fallecimiento real cuando se asume el pronóstico irreversible.</li><li><strong>Duelo normal o adaptativo:</strong> Proceso natural de elaboración de la pérdida (tristeza, llanto, recuerdo) que permite reorganizar la vida progresivamente.</li><li><strong><em>Conspiración o Pacto de Silencio:</em></strong> Cuando la familia pide al equipo sanitario ocultar al paciente capaz su diagnóstico/pronóstico para «protegerlo», generando aislamiento emocional; se aborda empatizando con el miedo familiar y facilitando comunicación honesta gradual adaptada a lo que el paciente desea saber.</li><li><strong>Duelo patológico / complicado (crónico, retardado, inhibido o desautorizado):</strong> Intensidad incapacitante o estancamiento prolongado con riesgo depresivo grave que requiere intervención especializada en Salud Mental / USMC.</li></ul>",
+      "keyTrap": "MEMORIZA EL ORDEN EXACTO DE LAS 5 ETAPAS DE KÜBLER-ROSS ('N-I-N-D-A'): 1.º Negación -> 2.º Ira -> 3.º Negociación (Pacto) -> 4.º Depresión -> 5.º Aceptación. El tribunal suele cambiar de sitio 'Ira' y 'Negociación' en las opciones del test.",
+      "mnemonics": [
+        "5 Etapas Kübler-Ross = 'N-I-N-D-A': 1. Negación -> 2. Ira -> 3. Negociación (Pacto) -> 4. Depresión -> 5. Aceptación."
+      ],
+      "normativeRefs": [
+        "PAI Cuidados Paliativos SSPA"
+      ]
+    },
+    {
+      "id": "T29-EP3",
+      "title": "T29-EP3: Signos de Muerte Cierta (Algor, Livor y Rigor Mortis) y Procedimiento de Cuidados Post-Mortem",
+      "contentHtml": "<h4>1. Signos de Muerte Cierta y Fenómenos Cadavéricos Tardíos (¡Terminología Exacta!)</h4><ul><li><strong>Signos negativos de vida (precoces, verificados exclusivamente por el MÉDICO para certificar el <em>éxitus</em>):</strong> Cese irreversible cardiorrespiratorio (ausencia de pulso, ruidos cardíacos y respiración, ECG isoeléctrico plano) o criterios legales de <strong>muerte encefálica</strong> (coma arreactivo estructural, ausencia total de reflejos troncoencefálicos —midriasis paralítica arreactiva bilateral—, test de apnea positivo y EEG plano).</li><li><strong>Fenómenos Cadavéricos Abióticos / Tardíos (¡Trío clásico de examen!):</strong><ol><li><strong><em>Algor mortis</em> (Enfriamiento cadavérico):</strong> Descenso progresivo de la temperatura corporal tras cesar el metabolismo hasta igualarse con la temperatura ambiente (~1 °C por hora en las primeras 12 h; comienza por pies, manos y cara).</li><li><strong><em>Livor mortis</em> (Livideces cadavéricas):</strong> Manchas cutáneas rojizo-violáceas en las <strong>zonas declives de apoyo por acción de la gravedad</strong> al acumularse la sangre estancada en los capilares (respetando las zonas comprimidas como escápulas o glúteos apoyados; se inician a los ~20-45 min, confluyen a las 3-6 h y quedan fijas hacia las 12 h). <em>(Diferenciar de la mancha verde abdominal en fosa ilíaca derecha, que ya es inicio de <strong>putrefacción</strong> a las 24-36 h).</em></li><li><strong><em>Rigor mortis</em> (Rigidez cadavérica):</strong> Endurecimiento y retracción muscular por degradación del ATP y acidificación; comienza a las <strong>2 - 4 horas</strong> en músculos pequeños (mandíbula/maseteros, orbicular de párpados, nuca) descendiendo caudalmente, es <strong>máxima entre las 12 y 24 horas</strong> y desaparece hacia las 36 - 48 horas al iniciarse la putrefacción.</li><li><em>Deshidratación cadavérica:</em> Pérdida de peso, apergaminamiento cutáneo y signos oculares clásicos (<strong>Signo de Stenon-Louis</strong>: hundimiento y opacidad corneal en &lt;1 h con ojos abiertos; y <strong>Signo de Sommer-Larcher</strong>: mancha negra esclerótica).</li></ol></li></ul><h4>2. Procedimiento Paso a Paso de Cuidados Post-Mortem (Amortajamiento por el TCAE)</h4><ul><li><strong>¡REGLA LEGAL N.º 1!:</strong> El TCAE <strong>JAMÁS inicia los cuidados post-mortem hasta que el facultativo haya explorado al paciente y certificado oficialmente el fallecimiento (<em>éxitus</em>)</strong>, y tras permitir un tiempo prudencial e íntimo de despedida a la familia respetando sus creencias culturales/religiosas.</li><li><strong>Pasos técnicos (antes de que se instaure el <em>rigor mortis</em> a las 2-4 horas):</strong><ol><li>Higiene de manos, colocarse EPIs (guantes, bata; si el fallecido tenía una enfermedad infecciosa de alto riesgo se mantienen las precauciones de transmisión específicas del protocolo mortuorio).</li><li>Colocar la cama en <strong>decúbito supino horizontal</strong> con una almohada pequeña bajo la cabeza-hombros (para evitar congestión amoratada de la cara por livideces faciales).</li><li>Retirar sondas, vías, catéteres y drenajes <strong>salvo que sea un caso JUDICIAL / FORENSE o autopsia</strong> (¡trampa de examen!: en muerte judicial/violenta/sospechosa <strong>NO se retiran tubos, vías ni catéteres</strong>; se cortan/pinzan y se dejan <em>in situ</em> como prueba pericial).</li><li>Realizar higiene corporal completa, taponar con algodón/gasas los orificios naturales solo si hay salida activa de fluidos/sangre (con pinzas de Kocher/Pean sin deformar rasgos), <strong>colocar la prótesis dental</strong> (si la usaba, antes de la rigidez mandibular) y sujetar suavemente la mandíbula cerrada y cerrar los párpados.</li><li><strong>Doble identificación obligatoria:</strong> Colocar una etiqueta identificativa en el <strong>cuerpo del fallecido (muñeca o tobillo/pulsera)</strong> y otra segunda etiqueta idéntica en el <strong>exterior del sudario o bolsa mortuoria</strong> hermética (nombre completo, NUHSA, planta/cama, fecha y hora del éxitus), entregando pertenencias inventariadas a la familia bajo firma y trasladando discretamente al mortuorio con pasillos despejados.</li></ol></li></ul>",
+      "tcaeRole": "Realizar el amortajamiento con absoluto respeto a la dignidad de la persona fallecida antes de las 2-4 horas (antes del rigor mortis para poder cerrar ojos/boca y colocar la dentadura), comprobar siempre la doble identificación (interior en muñeca/tobillo + exterior en el sudario) y no retirar catéteres ni tubos si el médico indica que pasa a disposición judicial/autopsia.",
+      "keyTrap": "CUATRO CLÁSICOS DE POST-MORTEM EN EL SAS: 1) Algor mortis = Enfriamiento | Livor mortis = Livideces violáceas en zonas declives por gravedad | Rigor mortis = Rigidez muscular (inicia 2-4 h en mandíbula/cara, máxima 12-24 h, desaparece 36-48 h). 2) Mancha verde en fosa ilíaca derecha = inicio de PUTREFACCIÓN (no confundir con livor mortis). 3) NUNCA empezar a amortajar sin confirmación médica previa del éxitus. 4) En fallecimiento JUDICIAL / FORENSE no se retiran vías, tubos endotraqueales ni sondas.",
+      "mnemonics": [
+        "Fenómenos cadavéricos: ALGOR = Frío | LIVOR = Livideces declives (gravedad) | RIGOR = Rigidez (empieza 2-4 h en mandíbula, pico 12-24 h).",
+        "Amortajamiento TCAE: 1.º Certificado médico éxitus -> Antes del rigor mortis (poner dentadura) -> Doble etiqueta (cuerpo + exterior sudario) -> Si es JUDICIAL: NO retirar vías ni tubos."
+      ],
+      "normativeRefs": [
+        "Protocolo de Cuidados Post-Mortem SAS",
+        "Reglamento de Policía Sanitaria Mortuoria de Andalucía"
+      ]
+    }
+  ],
+  "expressSummary": [
+    "Enfermedad terminal (SECPAL): Avanzada/progresiva/incurable + sin respuesta a tratamiento curativo + síntomas múltiples/intensos/cambiantes + gran impacto emocional + pronóstico limitado (<6 meses). En Andalucía: derecho a habitación individual (Ley 2/2010).",
+    "Control de síntomas: Vía de elección en paliativos cuando falla la vía oral = VÍA SUBCUTÁNEA. Escalera OMS: 1.º No opioides (paracetamol/AINE), 2.º Opioides débiles (codeína/tramadol), 3.º Opioides potentes (morfina/fentanilo, sin techo analgésico; estreñimiento constante). PROHIBIDO combinar 2.º con 3.er escalón.",
+    "Agonía: Xerostomía (boca seca) se trata con cuidados locales húmedos frecuentes (no con sueroterapia IV intensiva que empeora estertores). Sedación paliativa: alivia síntoma refractario con consentimiento, sin intención de acelerar la muerte.",
+    "5 Etapas de Kübler-Ross ('N-I-N-D-A'): 1.ª Negación -> 2.ª Ira -> 3.ª Negociación/Pacto -> 4.ª Depresión -> 5.ª Aceptación.",
+    "Fenómenos cadavéricos: Algor mortis (enfriamiento), Livor mortis (livideces violáceas en zonas declives), Rigor mortis (rigidez muscular: inicia 2-4 h en mandíbula/párpados, máxima 12-24 h, cede 36-48 h). Signo ocular de Stenon-Louis (hundimiento/opacidad corneal).",
+    "Cuidados post-mortem TCAE: Solo tras certificación médica del éxitus y despedida familiar; realizar antes del rigor mortis (colocar prótesis dental, cerrar ojos/boca, almohada bajo cabeza); en caso JUDICIAL/FORENSE no retirar vías ni tubos; doble identificación (en el cuerpo y por fuera del sudario)."
+  ],
+  "examRadar": [
+    {
+      "questionPattern": "Orden de las 5 Etapas de Kübler-Ross, Vía Subcutánea y Escalera Analgésica de la OMS",
+      "whatTribunalAsks": "¿Cuál es el orden secuencial de las cinco fases de Kübler-Ross, cuál es la vía alternativa de elección en cuidados paliativos y qué combinación está contraindicada en la Escalera de la OMS?",
+      "classicTrap": "Poner Depresión antes que Ira o Negociación, elegir vía intramuscular/SNG en paliativos, o combinar Tramadol (2.º escalón) con Morfina (3.er escalón).",
+      "goldenAnswer": "Kübler-Ross: 1. Negación, 2. Ira, 3. Negociación/Pacto, 4. Depresión y 5. Aceptación (NINDA). La vía de elección cuando falla la oral es la SUBCUTÁNEA, y nunca se asocia un opioide débil (2.º) con uno potente (3.º).",
+      "frequencyTag": "Cae reiteradamente en todas las convocatorias SAS"
+    },
+    {
+      "questionPattern": "Fenómenos cadavéricos (Algor, Livor, Rigor mortis) y actuación en muerte judicial",
+      "whatTribunalAsks": "Relacione correctamente Algor, Livor y Rigor mortis e indique qué precaución debe observarse en el amortajamiento de un fallecido sujeto a investigación judicial/autopsia forense.",
+      "classicTrap": "Confundir livor mortis con rigidez o retirar todas las vías venosas, sondas y tubo endotraqueal antes de enviar el cadáver al médico forense.",
+      "goldenAnswer": "Algor = enfriamiento; Livor = livideces por gravedad en zonas declives; Rigor = rigidez muscular (inicia 2-4 h). Tras certificación médica del éxitus, si el caso es judicial/forense NO deben retirarse catéteres, tubos ni sondas, y siempre se coloca doble identificación (cuerpo + exterior del sudario).",
+      "frequencyTag": "Frecuencia muy alta"
+    }
+  ],
+  "comparisonTables": [
+    {
+      "title": "Fenómenos Cadavéricos y Escalera Analgésica OMS para Examen TCAE",
+      "headers": [
+        "Concepto",
+        "Definición / Cronología Clave"
+      ],
+      "rows": [
+        [
+          "Algor mortis",
+          "Enfriamiento cadavérico progresivo (~1 ºC/hora primeras 12 h hasta igualar ambiente)"
+        ],
+        [
+          "Livor mortis",
+          "Livideces rojizo-violáceas en zonas declives por gravedad (respetan puntos de apoyo comprimidos)"
+        ],
+        [
+          "Rigor mortis",
+          "Rigidez muscular cráneo-caudal: inicia a las 2-4 h (mandíbula/ojos), pico 12-24 h, cede 36-48 h"
+        ],
+        [
+          "Signo de Stenon-Louis",
+          "Deshidratación ocular precoz: hundimiento del globo ocular y pérdida de transparencia corneal"
+        ],
+        [
+          "Escalera OMS (3 escalones)",
+          "1.º No opioide (Paracetamol/AINE) | 2.º Opioide débil (Codeína/Tramadol) | 3.º Potente (Morfina/Fentanilo) · NO mezclar 2.º+3.º"
+        ]
+      ]
+    }
+  ],
+  "mindMap": {
+    "id": "mm-t29",
+    "label": "Tema 29: Paciente Terminal, Paliativos, Duelo y Post-Mortem",
+    "detail": "SECPAL · Kübler-Ross NINDA · Algor/Livor/Rigor",
+    "children": [
+      {
+        "id": "mm-t29-1",
+        "label": "Paliativos y Síntomas",
+        "detail": "Vía elección = SUBCUTÁNEA · Escalera OMS (NO mezclar 2.º+3.º) · Xerostomía: cuidados locales · Hab. individual"
+      },
+      {
+        "id": "mm-t29-2",
+        "label": "Kübler-Ross y Duelo",
+        "detail": "N-I-N-D-A: 1.Negación -> 2.Ira -> 3.Negociación -> 4.Depresión -> 5.Aceptación"
+      },
+      {
+        "id": "mm-t29-3",
+        "label": "Signos Muerte y Post-Mortem",
+        "detail": "Algor(frío) · Livor(declives) · Rigor(2-4h) · Certificado médico previo · Judicial: NO quitar tubos · Doble etiqueta"
+      }
+    ]
+  },
+  "visualThinkingType": "materno_apgar_paliativos"
+}

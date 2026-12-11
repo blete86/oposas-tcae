@@ -1,0 +1,36 @@
+{
+  "lastChecked": "2026-12-10T22:45:00.000Z",
+  "convocatoriaReferencia": "Programa Oficial TCAE BOJA n.º 153 (07/08/2024), Bases Generales BOJA n.º 17 (27/01/2025) y Decreto 189/2026 (BOJA Extr. n.º 15, de 31/07/2026)",
+  "items": [
+    {
+      "id": "upd-2026-d189",
+      "date": "2026-07-31",
+      "source": "BOJA Extraordinario n.º 15",
+      "title": "Decreto 189/2026, de 30 de julio: Estructura orgánica de la Consejería de Presidencia, Sanidad y Emergencias y del SAS",
+      "summary": "Incorporado al Tema 4: bajo la Dirección Gerencia del SAS (Agencia Administrativa) operan 4 Direcciones Generales: Asistencia Sanitaria y Resultados en Salud; Recursos Económicos y Financieros, y Contratación; Personal; y Transformación e Infraestructuras Sanitarias.",
+      "affectedTopics": [3, 4],
+      "url": "https://www.juntadeandalucia.es/boja/2026/515/1",
+      "status": "validado"
+    },
+    {
+      "id": "upd-2026-planes",
+      "date": "2026-03-15",
+      "source": "Junta de Andalucía · Planificación Sanitaria",
+      "title": "Planes Integrales y Estrategias 2026-2030 activos en el SSPA",
+      "summary": "Incorporados III Plan Integral de Diabetes de Andalucía (PIDMA 2026-2030), Plan Estratégico de Salud Mental y Adicciones (PESMA-A 2026-2029) y Plan Andaluz de Atención a la Cronicidad (PAdAC 2025-2028).",
+      "affectedTopics": [3, 12, 26],
+      "url": "https://www.juntadeandalucia.es/organismos/presidenciasanidadyemergencias/areas/sanidad/planificacion/planes-integrales.html",
+      "status": "validado"
+    },
+    {
+      "id": "upd-01",
+      "date": "2025-01-27",
+      "source": "BOJA n.º 17",
+      "title": "Bases Generales OEP SAS: Formato 75 preguntas + 3 de reserva (120 min)",
+      "summary": "Cuestionario único teórico-práctico de 75 preguntas ordinarias más 3 de reserva, penalización de 1/4 (-0,25) por error y puntuación sobre 100 puntos.",
+      "affectedTopics": [1, 2, 3, 4, 8, 15, 16, 17, 18, 27],
+      "url": "https://www.juntadeandalucia.es/eboja.html",
+      "status": "validado"
+    }
+  ]
+}

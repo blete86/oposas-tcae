@@ -1,0 +1,130 @@
+{
+  "id": 27,
+  "code": "T27",
+  "title": "Envejecimiento y ancianidad, valoración geriátrica, apoyo al cuidador y Úlceras por Presión (UPP/LPP)",
+  "block": "especifico",
+  "version": "1.1.0",
+  "lastReviewed": "2026-12-10",
+  "status": "validado",
+  "sources": [
+    "Guía de Práctica Clínica para la Prevención y el Tratamiento de las Úlceras por Presión del SAS (SSPA / PiCuida)",
+    "Documentos Técnicos GNEAUPP y Plan de Atención a Personas Cuidadoras en Andalucía (Tarjeta +Cuidado)"
+  ],
+  "objectives": [
+    "Dominar el concepto de Anciano Frágil y las escalas geriátricas (Barthel, Katz, Lawton-Brody, Pfeiffer, Yesavage y Zarit para la persona cuidadora).",
+    "Identificar fuerzas etiológicas (presión >32 mmHg, cizalla, fricción, humedad), zonas por decúbito y Categorías I a IV GNEAUPP.",
+    "Dominar Braden (6-23 pts, elección SAS) vs Norton (5-20 pts), medidas preventivas (regla 30º, AGHO, SEMP, talones flotantes) y prácticas prohibidas."
+  ],
+  "sections": [
+    {
+      "id": "T27-EP1",
+      "title": "T27-EP1: Anciano Frágil, Escalas de Valoración Geriátrica Integral y Tarjeta +Cuidado",
+      "contentHtml": "<ul><li><strong>Anciano Frágil:</strong> Persona mayor con reserva fisiológica disminuida e independencia precaria con alto riesgo de dependencia (&gt;80 años, vivir solo, polimedicación &ge;5 fármacos, caídas, ingreso reciente). <strong>Paciente geriátrico:</strong> edad avanzada + pluripatología + dependencia funcional + deterioro cognitivo/problema social.</li><li><strong>Escalas VGI clave en Diraya / SAS:</strong><ul><li><strong>Barthel:</strong> 10 Actividades Básicas (ABVD), de <strong>0 (dependencia total) a 100 puntos (independencia; 90 en silla de ruedas)</strong>.</li><li><strong>Katz:</strong> 6 ABVD clasificadas de la <strong>A (independiente) a la G (dependiente total)</strong>.</li><li><strong>Lawton y Brody:</strong> Actividades <strong>Instrumentales (AIVD)</strong>, de 0 a 8 puntos (se altera antes que Barthel).</li><li><strong>Pfeiffer:</strong> Cribado cognitivo de 10 preguntas (cuenta <strong>errores</strong>: &ge;3 errores sugiere deterioro). <strong>Yesavage:</strong> Depresión geriátrica.</li><li><strong>Escala de Zarit:</strong> Mide la <strong>sobrecarga del cuidador</strong> (&gt;55 sobrecarga intensa). En el SSPA se apoya a cuidadoras de gran dependencia/demencia mediante la <strong>Tarjeta +Cuidado</strong>.</li></ul></li></ul>",
+      "keyTrap": "Barthel/Katz = ABVD (directa: 100 es independiente); Lawton = Instrumentales (0-8); Pfeiffer = Cognitiva (cuenta errores); Zarit = Sobrecarga del cuidador.",
+      "mnemonics": [
+        "Barthel 100 = Independiente | Zarit = Cuidador | Pfeiffer = Errores cognitivos."
+      ],
+      "normativeRefs": [
+        "PAI Atención Personas Mayores / Plan Cuidadoras SSPA"
+      ]
+    },
+    {
+      "id": "T27-EP2",
+      "title": "T27-EP2: Lesiones por Presión (GNEAUPP): Fuerzas, Localizaciones y Categorías I a IV",
+      "contentHtml": "<ul><li><strong>Etiopatogenia:</strong> Presión perpendicular superior a la presión capilar (~<strong>32 mmHg</strong>) + <strong>Cizalla</strong> (deslizamiento del esqueleto en Fowler &gt;30º mientras la piel sacra queda frenada) + Fricción + Humedad. El <strong>95 % son evitables</strong>.</li><li><strong>Zonas críticas según posición:</strong> <em>Supino:</em> <strong>Sacro y Talones</strong> (occipucio en niños), escápulas, codos. <em>Lateral:</em> <strong>Trocánter mayor</strong>, maléolos, oreja, cóndilos. <em>Prono:</em> Rodillas, dedos pies, mamas/genitales, mejilla. <em>Sedestación:</em> <strong>Tuberosidades isquiáticas</strong>.</li><li><strong>Clasificación GNEAUPP:</strong><ul><li><strong>Categoría I:</strong> Piel íntegra con <strong>eritema NO blanqueable</strong> a la vitropresión.</li><li><strong>Categoría II:</strong> Pérdida parcial (epidermis/dermis) o <strong>flictena (ampolla) intacta o rota</strong>, sin esfacelos.</li><li><strong>Categoría III:</strong> Pérdida total del grosor de la piel hasta grasa subcutánea, <strong>sin exponer músculo, tendón ni hueso</strong>.</li><li><strong>Categoría IV:</strong> Exposición directa o palpable de <strong>músculo, tendón o hueso</strong>.</li><li><em>No estadiable:</em> Fondo oculto por escara negra o esfacelos (en talón con escara seca isquémica estable sin infección NO se desbrida).</li></ul></li></ul>",
+      "keyTrap": "Una FLICTENA (ampolla) por presión es siempre CATEGORÍA II (nunca Categoría I).",
+      "mnemonics": [
+        "I = Eritema no blanqueable | II = Dermis / Flictena | III = Grasa | IV = Músculo/Hueso."
+      ],
+      "normativeRefs": [
+        "Guía UPP del SAS",
+        "GNEAUPP"
+      ]
+    },
+    {
+      "id": "T27-EP3",
+      "title": "T27-EP3: Escalas Braden vs Norton, Prevención Basada en Evidencia y Prohibiciones SAS",
+      "contentHtml": "<ul><li><strong>Braden vs Norton (Ambas INVERSAS: menos puntos = MÁS riesgo):</strong><ul><li><strong>Escala de BRADEN (elección en la Guía del SAS):</strong> <strong>6 ítems</strong> -> Percepción sensorial, Humedad, Actividad, Movilidad, Nutrición y <strong>Roce/fricción (1 a 3 pts)</strong>. Rango <strong>6 a 23 puntos</strong> (<strong>&le; 12 Alto riesgo</strong>; 13-14 Moderado; 15-16 Bajo).</li><li><strong>Escala de NORTON:</strong> <strong>5 ítems</strong> -> Estado físico, Estado mental, Actividad, Movilidad e Incontinencia (todos 1 a 4). Rango <strong>5 a 20 puntos</strong> (<strong>&le; 14 Riesgo evidente</strong>; <strong>&le; 12 Alto riesgo</strong>). <em>(Nota: EMINA 0-15 es directa: más puntos = más riesgo).</em></li></ul></li><li><strong>Prevención SAS:</strong> Cambios posturales cada <strong>2-3 h</strong> en cama (inclinación lateral a <strong>30º</strong>, cabecero <strong>&le; 30º</strong> anticizalla, <strong>talones flotantes</strong> con almohada bajo pantorrillas), pulsiones cada 15-30 min en silla, SEMP y <strong>Ácidos Grasos Hiperoxigenados (AGHO)</strong> suaves en piel de riesgo.</li><li><strong>PRÁCTICAS PROHIBIDAS EN EL SAS:</strong> 1) <strong>Masajear</strong> prominencias óseas enrojecidas; 2) Usar <strong>rodetes o flotadores tipo donut</strong>; 3) Aplicar <strong>colonias o alcohol de romero</strong>; 4) Arrastrar al paciente sin sábana deslizante.</li></ul>",
+      "tcaeRole": "Aplicar vitropresión ante cualquier eritema, ejecutar cambios posturales a 30º con descarga de talones, aplicar AGHO sin masajear y retirar cualquier flotador/rodete.",
+      "keyTrap": "Braden llega hasta 23 puntos (no 24, porque Roce puntúa de 1 a 3) e incluye Nutrición y Humedad; Norton llega hasta 20 e incluye Estado mental e Incontinencia.",
+      "mnemonics": [
+        "Braden (6-23): Pe-Hu-Ac-Mo-Nu-Ro (<=12 alto). Norton (5-20): Fi-Me-Ac-Mo-In (<=14 riesgo). Regla del 30º (lateral y cabecero)."
+      ],
+      "normativeRefs": [
+        "Guía Prevención y Tratamiento UPP del SAS"
+      ]
+    }
+  ],
+  "expressSummary": [
+    "Escalas VGI: Barthel (ABVD 0-100: 100 indep.), Katz (A-G), Lawton (AIVD 0-8), Pfeiffer (errores cognitivos), Yesavage (depresión), Zarit (sobrecarga cuidador; Tarjeta +Cuidado SSPA).",
+    "Categorías UPP GNEAUPP: I (eritema no blanqueable), II (dermis o flictena/ampolla), III (grasa subcutánea sin ver músculo/hueso), IV (músculo, tendón o hueso expuesto).",
+    "Escalas UPP inversas: Braden (elección SAS, 6 ítems, 6-23 pts, <=12 alto riesgo) vs Norton (5 ítems, 5-20 pts, <=14 riesgo / <=12 alto). EMINA es directa (0-15).",
+    "Prevención SAS: Cambios cada 2-3 h, decúbito lateral a 30º, cabecero <=30º, talones flotantes, SEMP y AGHO. PROHIBIDO: masajes en rojeces, flotadores/rodetes y alcoholes/colonias."
+  ],
+  "examRadar": [
+    {
+      "questionPattern": "Parámetros y rango de Braden frente a Norton",
+      "whatTribunalAsks": "Diferenciar qué ítems evalúa Braden frente a Norton y su puntuación máxima.",
+      "classicTrap": "Poner rango 6-24 en Braden o meter 'Estado mental' en Braden.",
+      "goldenAnswer": "Braden evalúa 6 ítems (Percepción, Humedad, Actividad, Movilidad, Nutrición y Roce 1-3 -> rango 6-23, <=12 alto riesgo). Norton evalúa 5 ítems (Físico, Mental, Actividad, Movilidad, Incontinencia -> rango 5-20).",
+      "frequencyTag": "Cae en casi todas las convocatorias SAS"
+    },
+    {
+      "questionPattern": "Flictena (Categoría II) y prohibición de masajes y rodetes",
+      "whatTribunalAsks": "Estadio de una ampolla por presión y medidas contraindicadas.",
+      "classicTrap": "Marcar Categoría I en flictena intacta o aceptar rodetes/masajes.",
+      "goldenAnswer": "Toda flictena es Categoría II. Están prohibidos los masajes sobre prominencias enrojecidas, los rodetes/flotadores y los alcoholes.",
+      "frequencyTag": "Frecuencia muy alta"
+    }
+  ],
+  "comparisonTables": [
+    {
+      "title": "Comparativa Escala de Braden vs Escala de Norton",
+      "headers": [
+        "Criterio",
+        "Braden (Elección SAS)",
+        "Norton"
+      ],
+      "rows": [
+        [
+          "Sentido y Rango",
+          "Inversa · 6 a 23 puntos (6 ítems)",
+          "Inversa · 5 a 20 puntos (5 ítems)"
+        ],
+        [
+          "Ítems exclusivos",
+          "Percepción sensorial, Humedad, Nutrición, Roce (1-3)",
+          "Estado físico general, Estado mental, Incontinencia"
+        ],
+        [
+          "Corte Alto Riesgo",
+          "<= 12 puntos",
+          "<= 12 puntos (<= 14 riesgo evidente)"
+        ]
+      ]
+    }
+  ],
+  "mindMap": {
+    "id": "mm-t27",
+    "label": "Tema 27: Geriatría y Úlceras por Presión",
+    "detail": "VGI · GNEAUPP I-IV · Braden vs Norton",
+    "children": [
+      {
+        "id": "mm-t27-1",
+        "label": "Escalas Geriátricas",
+        "detail": "Barthel (0-100 ABVD) · Lawton (0-8 AIVD) · Pfeiffer (cognitivo) · Zarit (cuidador)"
+      },
+      {
+        "id": "mm-t27-2",
+        "label": "Categorías UPP I-IV",
+        "detail": "I Eritema no blanqueable · II Dermis/Flictena · III Grasa · IV Músculo/Hueso"
+      },
+      {
+        "id": "mm-t27-3",
+        "label": "Braden y Prevención",
+        "detail": "Braden 6-23 (<=12) · Lateral 30º · Cabecero <=30º · AGHO · Prohibido rodetes/masajes"
+      }
+    ]
+  },
+  "visualThinkingType": "upp_geriatria"
+}

@@ -1,0 +1,136 @@
+{
+  "id": 4,
+  "code": "T04",
+  "title": "Organización sanitaria (II): Estructura de la Consejería competente en Sanidad y del SAS. Atención Primaria y Especializada",
+  "block": "comun",
+  "version": "1.1.0",
+  "lastReviewed": "2026-12-10",
+  "status": "validado",
+  "sources": [
+    "Decreto 189/2026, de 30 de julio, estructura orgánica de la Consejería de Presidencia, Sanidad y Emergencias (BOJA Extraordinario núm. 15, de 31/07/2026)",
+    "Ley 9/2007, de 22 de octubre, de la Administración de la Junta de Andalucía (LAJA, Art. 65)",
+    "Decreto 197/2007, de 3 de julio (Atención Primaria SAS) y Decreto 105/1986, de 11 de junio (Atención Especializada / Hospitales SAS)"
+  ],
+  "objectives": [
+    "Dominar la estructura vigente en 2026 de la Consejería de Presidencia, Sanidad y Emergencias y del SAS (Decreto 189/2026), su naturaleza de Agencia Administrativa y sus 4 Direcciones Generales.",
+    "Memorizar la ordenación de Atención Primaria (Decreto 197/2007): Distrito AP, ZBS, Centro de Salud vs Consultorio Local vs Consultorio Auxiliar, 4 Direcciones y UGC.",
+    "Dominar la ordenación hospitalaria (Decreto 105/1986), la representación del TCAE en la Junta de Enfermería y las Áreas de Gestión Sanitaria (AGS)."
+  ],
+  "sections": [
+    {
+      "id": "T04-EP1",
+      "title": "T04-EP1: Estructura Orgánica de la Consejería y del SAS (Decreto 189/2026, de 30 de julio)",
+      "contentHtml": "<p><strong>¡ACTUALIZACIÓN VIGENTE BOJA 2026!</strong> Regulada por el <strong>Decreto 189/2026, de 30 de julio</strong> (BOJA Extr. n.º 15, de 31/07/2026), que establece la estructura orgánica de la <strong>Consejería de Presidencia, Sanidad y Emergencias</strong>.</p><h4>1. Rama Sanitaria de la Consejería</h4><p>Bajo la <strong>Viceconsejería de Sanidad y Consumo</strong> se estructuran: <strong>Secretaría General de Salud Pública y Promoción de la Salud</strong> (con la D.G. de Salud Digital y Ordenación Farmacéutica), <strong>Secretaría General de Humanización, Planificación y Calidad</strong> (con la D.G. de Investigación, Innovación y Formación y la D.G. de Cuidados, Atención Sociosanitaria, Salud Mental y Adicciones), Secretaría General Técnica de Sanidad y Consumo y D.G. de Consumo, además de las 8 Delegaciones Territoriales provinciales.</p><h4>2. El Servicio Andaluz de Salud (SAS): Agencia Administrativa y 4 Direcciones Generales</h4><ul><li><strong>Naturaleza jurídica:</strong> <strong>Agencia Administrativa</strong> (Art. 65 Ley 9/2007 LAJA) adscrita a la Consejería competente en sanidad, con personalidad jurídica pública diferenciada y patrimonio/tesorería propios.</li><li><strong>Órganos Directivos Centrales del SAS (Arts. 24-28 Decreto 189/2026):</strong> Bajo la <strong>Dirección Gerencia del SAS</strong> (rango de Viceconsejería, Art. 24) existen <strong>4 Direcciones Generales</strong>:<ol><li><strong>D.G. de Asistencia Sanitaria y Resultados en Salud</strong> (Art. 25).</li><li><strong>D.G. de Recursos Económicos y Financieros, y Contratación</strong> (Art. 26).</li><li><strong>D.G. de Personal</strong> (Art. 27).</li><li><strong>D.G. de Transformación e Infraestructuras Sanitarias</strong> (Art. 28, nueva creación en 2026).</li></ol></li></ul>",
+      "keyTrap": "El SAS es una AGENCIA ADMINISTRATIVA (no Agencia Pública Empresarial). Con el Decreto 189/2026 cuenta con 4 Direcciones Generales bajo la Dirección Gerencia, incorporando la nueva D.G. de Transformación e Infraestructuras Sanitarias.",
+      "mnemonics": [
+        "4 DD.GG. SAS (D. 189/2026) -> 'A-R-P-T': Asistencia | Recursos Económicos y Contratación | Personal | Transformación e Infraestructuras."
+      ],
+      "normativeRefs": [
+        "Decreto 189/2026 (Arts. 10-13, 19-22, 24-28)",
+        "Art. 65 Ley 9/2007 LAJA"
+      ]
+    },
+    {
+      "id": "T04-EP2",
+      "title": "T04-EP2: Ordenación de la Atención Primaria en Andalucía (Decreto 197/2007)",
+      "contentHtml": "<ul><li><strong>Distrito de Atención Primaria:</strong> Estructura organizativa para la planificación, dirección, gestión y administración de Atención Primaria. Cuenta con <strong>4 órganos unipersonales de dirección</strong>: <em>Dirección Gerencia</em>, <em>Dirección de Salud</em>, <em>Dirección de Cuidados de Enfermería</em> y <em>Dirección de Gestión Económica y de Desarrollo Profesional</em>.</li><li><strong>Zona Básica de Salud (ZBS):</strong> Marco territorial elemental de prestación directa de Atención Primaria.</li><li><strong>Centros de Atención Primaria (Art. 8 D. 197/2007):</strong><ul><li><strong>Centro de Salud:</strong> Cabecera principal de la ZBS con equipo completo.</li><li><strong>Consultorio Local:</strong> Ubicado en otros <strong>municipios</strong> de la ZBS que no disponen de Centro de Salud.</li><li><strong>Consultorio Auxiliar:</strong> Ubicado en <strong>barrios, pedanías o núcleos menores</strong> de un municipio que ya cuenta con Centro de Salud o Consultorio Local.</li></ul></li><li><strong>Unidades de Gestión Clínica (UGC):</strong> Estructura funcional básica asistencial dirigida por la Dirección de la UGC junto a la Coordinación de Cuidados de Enfermería (referente funcional de los TCAE).</li></ul>",
+      "keyTrap": "Consultorio LOCAL = municipio sin Centro de Salud. Consultorio AUXILIAR = barrio o pedanía dentro de un municipio que ya tiene Centro de Salud o Consultorio Local.",
+      "mnemonics": [
+        "Centros AP: Cabecera = Centro Salud | Municipio sin CS = Local | Barrio/pedanía = Auxiliar."
+      ],
+      "normativeRefs": [
+        "Decreto 197/2007, de 3 de julio (Arts. 3, 5, 8, 13 y 23)"
+      ]
+    },
+    {
+      "id": "T04-EP3",
+      "title": "T04-EP3: Atención Especializada / Hospitalaria (Decreto 105/1986) y Áreas de Gestión Sanitaria (AGS)",
+      "contentHtml": "<ul><li><strong>Clasificación Hospitales SSPA:</strong> Comarcales/Básicos, Generales de Especialidades y Regionales (alta complejidad), apoyados por Centros Periféricos de Especialidades (CPE) y Hospitales de Día.</li><li><strong>Órganos Unipersonales Hospitalarios (Decreto 105/1986):</strong> <em>Dirección Gerencia</em>, <em>Dirección Médica</em>, <em>Dirección de Enfermería</em> (de la que dependen Supervisiones, Enfermeros/as y <strong>TCAE</strong>) y <em>Dirección Económico-Administrativa / Servicios Generales</em>.</li><li><strong>Órganos Colegiados Profesionales:</strong> <em>Junta Facultativa</em> y <strong>Junta de Enfermería</strong> (donde el personal TCAE cuenta con vocales electos propios).</li><li><strong>Áreas de Gestión Sanitaria (AGS, Art. 54 Ley 2/1998):</strong> Integran bajo una <strong>única estructura gerencial unitaria la Atención Primaria (Distrito) y la Atención Especializada (Hospital)</strong> de un territorio para garantizar continuidad asistencial integral.</li></ul>",
+      "tcaeRole": "En hospital el TCAE depende jerárquicamente de la Dirección de Enfermería a través de la Supervisión de Unidad y tiene representación electa en la Junta de Enfermería.",
+      "keyTrap": "En Distrito AP se llaman 'Dirección de Salud' y 'Dirección de Cuidados de Enfermería'; en Hospital se llaman 'Dirección Médica' y 'Dirección de Enfermería'.",
+      "mnemonics": [
+        "AGS = Primaria + Hospital bajo 1 sola Gerencia unitaria."
+      ],
+      "normativeRefs": [
+        "Decreto 105/1986, de 11 de junio",
+        "Art. 54 Ley 2/1998"
+      ]
+    }
+  ],
+  "expressSummary": [
+    "Decreto 189/2026 (30/07/2026): Consejería de Presidencia, Sanidad y Emergencias. El SAS es una Agencia Administrativa con Dirección Gerencia + 4 DD.GG. (Asistencia Sanitaria y Resultados; Recursos Económicos y Contratación; Personal; Transformación e Infraestructuras Sanitarias).",
+    "Atención Primaria (D. 197/2007): Distrito AP -> ZBS -> UGC. Centros: Centro de Salud (cabecera), Consultorio Local (municipio sin CS) y Consultorio Auxiliar (barrio/pedanía). 4 Direcciones: Gerencia, Salud, Cuidados Enfermería, Gestión Económica/Desarrollo Profesional.",
+    "Hospitales (D. 105/1986): Direcciones Gerencia, Médica, Enfermería y Económico-Administrativa. Participación profesional en Junta Facultativa y Junta de Enfermería (con vocales TCAE). AGS = Primaria + Hospital integrados en 1 sola Gerencia."
+  ],
+  "examRadar": [
+    {
+      "questionPattern": "Naturaleza jurídica del SAS y Direcciones Generales vigentes (Decreto 189/2026)",
+      "whatTribunalAsks": "¿Qué naturaleza jurídica tiene el SAS y cuáles son sus órganos directivos centrales?",
+      "classicTrap": "Marcar 'Agencia Pública Empresarial' o nombres antiguos de Direcciones Generales.",
+      "goldenAnswer": "Agencia Administrativa adscrita a la Consejería, con Dirección Gerencia y 4 DD.GG.: Asistencia Sanitaria y Resultados en Salud; Recursos Económicos y Financieros, y Contratación; Personal; y Transformación e Infraestructuras Sanitarias.",
+      "frequencyTag": "Novedad normativa crítica 2026"
+    },
+    {
+      "questionPattern": "Consultorio Local vs Consultorio Auxiliar (Decreto 197/2007)",
+      "whatTribunalAsks": "¿Cómo se denomina el centro ubicado en un municipio de la ZBS que carece de Centro de Salud?",
+      "classicTrap": "Marcar 'Consultorio Auxiliar'.",
+      "goldenAnswer": "Consultorio Local (el Auxiliar está en barrios o núcleos menores de un municipio que ya tiene CS o Consultorio Local).",
+      "frequencyTag": "Frecuencia muy alta"
+    }
+  ],
+  "comparisonTables": [
+    {
+      "title": "Órganos de Dirección: Distrito Atención Primaria vs Hospital SAS",
+      "headers": [
+        "Función",
+        "Distrito AP (Decreto 197/2007)",
+        "Hospital SAS (Decreto 105/1986)"
+      ],
+      "rows": [
+        [
+          "Dirección superior",
+          "Dirección Gerencia del Distrito",
+          "Dirección Gerencia del Hospital"
+        ],
+        [
+          "Área médica",
+          "Dirección de Salud",
+          "Dirección Médica"
+        ],
+        [
+          "Área enfermera y TCAE",
+          "Dirección de Cuidados de Enfermería",
+          "Dirección de Enfermería (Junta de Enfermería con TCAE)"
+        ],
+        [
+          "Soporte económico/RRHH",
+          "Dirección de Gestión Económica y Desarrollo Profesional",
+          "Dirección Económico-Administrativa y Servicios Generales"
+        ]
+      ]
+    }
+  ],
+  "mindMap": {
+    "id": "mm-t04",
+    "label": "Tema 4: Consejería, SAS (D. 189/2026), Primaria y Hospitalaria",
+    "detail": "Agencia Administrativa SAS · AGS",
+    "children": [
+      {
+        "id": "mm-t04-1",
+        "label": "SAS (Decreto 189/2026)",
+        "detail": "Agencia Administrativa · Dir. Gerencia + 4 DD.GG. (Asistencia, Recursos Econ., Personal, Transformación)"
+      },
+      {
+        "id": "mm-t04-2",
+        "label": "Primaria (D. 197/2007)",
+        "detail": "Distrito AP -> ZBS -> Centro Salud / Consultorio Local / Auxiliar · UGC"
+      },
+      {
+        "id": "mm-t04-3",
+        "label": "Hospital (D. 105/1986) y AGS",
+        "detail": "Gerencia, Médica, Enfermería, Econ.-Adm. · Junta Enfermería (TCAE) · AGS unitaria"
+      }
+    ]
+  },
+  "visualThinkingType": "organizacion_sspa"
+}

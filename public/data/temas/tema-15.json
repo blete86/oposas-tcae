@@ -1,0 +1,256 @@
+{
+  "id": 15,
+  "code": "T15",
+  "title": "Infecciones Nosocomiales (IRAS): cadena epidemiológica, higiene de manos, barreras higiénicas, tipos de aislamiento y EPIs",
+  "block": "especifico",
+  "version": "1.0.0",
+  "lastReviewed": "2026-12-10",
+  "status": "validado",
+  "sources": [
+    "Directrices de la OMS sobre Higiene de las Manos en la Atención Sanitaria (Los 5 Momentos)",
+    "Estrategia para la Seguridad del Paciente del Sistema Sanitario Público de Andalucía (SSPA)",
+    "Protocolos de Precauciones Estándar y Aislamientos basados en la transmisión (CDC / Ministerio de Sanidad / SAS)",
+    "Estudio EPINE (Prevalencia de las Infecciones Nosocomiales en España)"
+  ],
+  "objectives": [
+    "Definir con rigor clínico las Infecciones Relacionadas con la Asistencia Sanitaria (IRAS), sus plazos diagnósticos (48 h) y su orden real de prevalencia según EPINE.",
+    "Identificar cada eslabón de la cadena epidemiológica y cómo el TCAE rompe el mecanismo de transmisión.",
+    "Aplicar sin fallo los 5 Momentos de Higiene de Manos de la OMS, tiempos exactos de solución hidroalcohólica (20-30 s) frente a agua y jabón (40-60 s) y normas de uso de guantes.",
+    "Dominar las Precauciones Estándar, los 4 tipos de aislamiento (Aéreo, Gotas, Contacto, Protector/Inverso) con sus patologías diana y la secuencia exacta de colocación (Donning) y retirada (Doffing) de los EPIs."
+  ],
+  "sections": [
+    {
+      "id": "T15-EP1",
+      "title": "T15-EP1: Infección Nosocomial (IRAS), Estudio EPINE y Cadena Epidemiológica",
+      "contentHtml": "<p>Actualmente se denomina <strong>Infección Relacionada con la Asistencia Sanitaria (IRAS)</strong> (clásicamente <em>infección nosocomial</em>) a toda infección contraída durante la asistencia en un hospital u otro centro sanitario que <strong>no estaba presente ni en periodo de incubación en el momento del ingreso</strong>.</p><h4>1. Criterios temporales clave de examen</h4><ul><li>Como regla general operativa, se considera nosocomial la infección que aparece <strong>a partir de las 48 horas del ingreso</strong> hospitalario (o tras el alta si guarda relación directa con procedimientos hospitalarios).</li><li><strong>Infección de Localización Quirúrgica (ILQ):</strong> Se considera IRAS hasta los <strong>30 días</strong> posteriores a la cirugía (o hasta <strong>90 días / 1 año</strong> según protocolo si se colocó implante o prótesis permanente).</li></ul><h4>2. Prevalencia en España (Estudio EPINE)</h4><p>El estudio <strong>EPINE</strong> (Estudio de Prevalencia de las Infecciones Nosocomiales en España) muestra una prevalencia de pacientes con alguna IRAS en torno al <strong>7 %-8 %</strong>. Históricamente las urinarias eran las primeras, pero en las últimas series consolidadas EPINE las localizaciones más frecuentes compiten entre:</p><ol><li><strong>Infecciones de Localización Quirúrgica (ILQ)</strong> e <strong>Infecciones Respiratorias</strong> (neumonía asociada a ventilación mecánica).</li><li><strong>Infecciones del Tracto Urinario (ITU)</strong> (estrechamente asociadas en más del 80 % al sondaje vesical).</li><li><strong>Bacteriemias e infecciones asociadas a catéter vascular</strong>.</li></ol><h4>3. Los 6 Eslabones de la Cadena Epidemiológica</h4><ol><li><strong>Agente causal (etiológico):</strong> Bacteria (<em>S. aureus</em> SARM, <em>Pseudomonas aeruginosa</em>, <em>Acinetobacter</em>, <em>Clostridioides difficile</em>, <em>E. coli</em>), virus (Gripe, VRS, SARS-CoV-2, VHB, VHC), hongo (<em>Candida</em>, <em>Aspergillus</em>) o parásito.</li><li><strong>Reservorio y Fuente de infección:</strong> Lugar donde el microorganismo vive y se multiplica (humano enfermo o portador sano/asintomático, fómites, agua/sistemas de climatización como <em>Legionella</em>).<ul><li><em>Infección endógena:</em> provocada por la propia flora del paciente al alterarse sus defensas o cambiar de localización.</li><li><em>Infección exógena (cruzada):</em> procede del exterior (manos del personal sanitario, instrumental u otros pacientes).</li></ul></li><li><strong>Puerta de salida:</strong> Vía respiratoria, digestiva, urinaria, cutáneo-mucosa, hemática/placentaria.</li><li><strong>Mecanismo de transmisión (¡EL ESLABÓN MÁS FÁCIL Y EFICAZ DE ROMPER!):</strong><ul><li><em>Directa:</em> contacto físico directo (manos del personal sanitario: <strong>principal vehículo de infección cruzada hospitalaria</strong>) o gotas grandes a corta distancia.</li><li><em>Indirecta:</em> a través de vehículos inanimados (<strong>fómites</strong>: cuñas, termómetros, fonendoscopios), aire (núcleos goticulares de Wells), agua/alimentos o vectores artrópodos.</li></ul></li><li><strong>Puerta de entrada:</strong> Heridas quirúrgicas, catéteres vasculares, sonda vesical, vía respiratoria, mucosas.</li><li><strong>Huésped susceptible:</strong> Persona con defensas comprometidas (edad extrema, inmunodepresión, malnutrición, diabetes, tratamientos invasivos).</li></ol>",
+      "tcaeRole": "El TCAE actúa directamente cortando el 4.º eslabón (mecanismo de transmisión) mediante higiene de manos, limpieza/desinfección de material, manejo cerrado de sondajes y cumplimiento estricto de aislamientos.",
+      "keyTrap": "Cuidado en los test: las MANOS del personal sanitario son el mecanismo de transmisión exógena más frecuente de las IRAS, y la higiene de manos es la medida individual MÁS eficaz, sencilla y económica para prevenirlas.",
+      "mnemonics": [
+        "Cadena epidemiológica (6 eslabones en orden): A-R-S-M-E-H -> Agente, Reservorio, Salida, Mecanismo, Entrada, Huésped.",
+        "Plazo general IRAS: >= 48 horas tras el ingreso."
+      ],
+      "normativeRefs": [
+        "Estudio EPINE - SEMPSPH",
+        "Estrategia Seguridad del Paciente SSPA"
+      ]
+    },
+    {
+      "id": "T15-EP2",
+      "title": "T15-EP2: Higiene de Manos (5 Momentos OMS) y Uso Correcto de Guantes",
+      "contentHtml": "<p>La OMS y el Servicio Andaluz de Salud establecen la <strong>fricción con preparado de base alcohólica (solución hidroalcohólica)</strong> como el método de elección rutinario cuando las manos <strong>no están visiblemente sucias</strong>, por ser más rápida, más eficaz a nivel microbicida y mejor tolerada por la piel.</p><h4>1. ¿Cuándo es OBLIGATORIO lavar con Agua y Jabón (y NO basta el gel hidroalcohólico)?</h4><ul><li>Cuando las manos estén <strong>visiblemente sucias</strong> o contaminadas con sangre u otros fluidos corporales.</li><li>Tras ir al aseo.</li><li>Ante exposición sospechada o confirmada a microorganismos formadores de <strong>esporas</strong>, especialmente <strong><em>Clostridioides difficile</em> (antes <em>Clostridium difficile</em>)</strong> o <em>Bacillus anthracis</em>, y ante <strong>Norovirus</strong> o <strong><em>Sarcoptes scabiei</em> (sarna)</strong>, ya que el alcohol NO destruye las esporas bacterianas mientras que el arrastre mecánico con agua y jabón sí las elimina.</li></ul><h4>2. Tipos de Higiene de Manos y Tiempos Oficiales OMS</h4><ul><li><strong>Fricción higiénica con solución hidroalcohólica:</strong> Duración total de <strong>20 a 30 segundos</strong> (hasta que las manos estén completamente secas).</li><li><strong>Lavado higiénico (rutinario) con agua y jabón neutro:</strong> Duración total de <strong>40 a 60 segundos</strong>, secado con toalla de papel desechable (usando el propio papel para cerrar el grifo si es manual).</li><li><strong>Lavado antiséptico (asistencial especial):</strong> Con jabón antiséptico (clorhexidina jabonosa al 2-4 % o povidona jabonosa), <strong>40 a 60 segundos</strong>, indicado antes de técnicas invasivas, curas o en áreas críticas/aislamientos específicos.</li><li><strong>Lavado/Antisepsia quirúrgica:</strong> Manos y antebrazos hasta los codos (manos siempre más altas que los codos para que el agua escurra de limpio a sucio), de <strong>2 a 5 minutos</strong> (sin cepillado agresivo de la piel; solo limpiaúñas bajo el grifo).</li></ul><h4>3. Los 5 Momentos para la Higiene de las Manos de la OMS (2 ANTES y 3 DESPUÉS)</h4><ol><li><strong>Momento 1:</strong> <strong>ANTES</strong> del contacto con el paciente.</li><li><strong>Momento 2:</strong> <strong>ANTES</strong> de realizar una tarea limpia o aséptica.</li><li><strong>Momento 3:</strong> <strong>DESPUÉS</strong> del riesgo de exposición a líquidos/fluidos corporales (¡inmediatamente tras quitarse los guantes!).</li><li><strong>Momento 4:</strong> <strong>DESPUÉS</strong> del contacto con el paciente.</li><li><strong>Momento 5:</strong> <strong>DESPUÉS</strong> del contacto con el entorno del paciente (barandilla, mesilla, bomba de perfusión, ropa de cama, aunque no se haya tocado al paciente).</li></ol><h4>4. Reglas Inquebrantables sobre los Guantes</h4><ul><li><strong>El uso de guantes NUNCA sustituye la higiene de manos:</strong> Hay que higienizar las manos <strong>ANTES</strong> de ponerse los guantes (con las manos totalmente secas) y <strong>DESPUÉS</strong> de quitárselos (porque pueden tener microporos invisibles o contaminarse al retirarlos).</li><li>Se cambian entre pacientes y <strong>también en el mismo paciente</strong> si se pasa de una zona corporal contaminada (ej. periné) a una zona limpia (ej. cara o acceso venoso).</li><li>Prohibido aplicar solución hidroalcohólica encima de los guantes puestos.</li><li>Requisitos previos en manos del TCAE: uñas cortas (&lt;0,5 cm), <strong>sin esmalte ni uñas artificiales</strong> y sin anillos, pulseras ni relojes de muñeca.</li></ul>",
+      "keyTrap": "TRAMPA FRECUENTE SAS: Preguntar qué producto usar tras atender a un paciente con diarrea por Clostridioides difficile. Si marcas 'solución hidroalcohólica por ser más eficaz', fallas: frente a esporas de C. difficile es OBLIGATORIO el lavado con AGUA Y JABÓN por arrastre mecánico.",
+      "mnemonics": [
+        "5 Momentos OMS = '2 ANTES + 3 DESPUÉS': Antes Paciente (1), Antes Aséptica (2) | Después Fluidos (3), Después Paciente (4), Después Entorno (5).",
+        "Tiempos OMS: Alcohol = 20-30 seg | Agua y Jabón = 40-60 seg (el doble)."
+      ],
+      "normativeRefs": [
+        "Guía OMS Higiene de Manos",
+        "Programa Higiene de Manos SNS / Observatorio Seguridad del Paciente SSPA"
+      ]
+    },
+    {
+      "id": "T15-EP3",
+      "title": "T15-EP3: Precauciones Estándar, Tipos de Aislamiento y Secuencia Exacta de EPIs",
+      "contentHtml": "<h4>1. Precauciones Estándar (antes llamadas Universales)</h4><p>Se aplican a <strong>TODOS los pacientes</strong> desde el primer minuto, con independencia de su diagnóstico o estado infeccioso conocido. Comprenden: higiene de manos, uso de EPIs según riesgo previsto de salpicadura (guantes, bata, mascarilla/protección ocular), higiene respiratoria/etiqueta de la tos, manejo seguro de cortopunzantes (<strong>prohibido reencapuchar agujas</strong>; desechar inmediatamente en contenedor rígido amarillo al no superar el 75-80 % de su capacidad), limpieza ambiental y gestión de lencería/residuos.</p><h4>2. Precauciones Basadas en la Transmisión (Tipos de Aislamiento)</h4><ul><li><strong>Aislamiento por Vía Aérea (núcleos goticulares de Wells &le; 5 micras):</strong> Quedan suspendidas en el aire largas distancias.<ul><li><em>Medidas:</em> Habitación individual con <strong>presión negativa</strong>, puerta siempre cerrada, renovación de aire/filtros HEPA. Personal con respirador de alta eficacia <strong>FFP2 (o FFP3</strong> en procedimientos generadores de aerosoles). Si el paciente sale de la habitación (solo imprescindible): él lleva <strong>mascarilla quirúrgica</strong> (nunca FFP con válvula exhalatoria).</li><li><em>Patologías diana (Regla 'TVS'):</em> <strong>T</strong>uberculosis pulmonar/laríngea activa, <strong>V</strong>aricela (y herpes zóster diseminado, que suma contacto), <strong>S</strong>arampión.</li></ul></li><li><strong>Aislamiento por Gotas (gotas de Flügge &gt; 5 micras):</strong> Se depositan a corta distancia (aprox. 1 a 2 metros al toser, hablar o estornudar) y no permanecen suspendidas.<ul><li><em>Medidas:</em> Habitación individual (o cohorte con separación &ge; 1-1,5 m y cortina), puerta puede permanecer abierta si protocolo lo permite, <strong>mascarilla quirúrgica</strong> al trabajar a menos de 1-2 metros del paciente.</li><li><em>Patologías diana:</em> Meningitis meningocócica (<em>Neisseria meningitidis</em>), Gripe (<em>Influenza</em>), Tosferina (<em>Bordetella pertussis</em>), Parotiditis, Rubéola, Difteria faríngea, VRS (suele combinarse con contacto).</li></ul></li><li><strong>Aislamiento de Contacto (directo o indirecto por fómites):</strong><ul><li><em>Medidas:</em> Habitación individual o cohorte; colocarse <strong>guantes y bata impermeable/desechable al entrar</strong> en la habitación y retirarlos <strong>antes de salir</strong>; material clínico de uso exclusivo (fonendoscopio, esfigmomanómetro, termómetro).</li><li><em>Patologías diana:</em> Bacterias multirresistentes (<strong>SARM</strong>, enterobacterias BLEE/carbapenemasas, <em>Acinetobacter</em>), diarreas infecciosas (<strong><em>C. difficile</em></strong>, Rotavirus), escabiosis (sarna), pediculosis, impétigo, heridas con exudado abundante no contenido.</li></ul></li><li><strong>Aislamiento Protector o Inverso (Pacientes inmunodeprimidos graves):</strong><ul><li><em>Objetivo:</em> Proteger al paciente (neutropenia severa, trasplante de progenitores hematopoyéticos, grandes quemados) frente a gérmenes del exterior.</li><li><em>Medidas:</em> Habitación individual con <strong>presión positiva</strong> y filtros HEPA, puerta cerrada, prohibición de plantas/flores naturales y alimentos crudos no autorizados, estricta asepsia del personal (higiene de manos, mascarilla, bata limpia/estéril según protocolo de unidad).</li></ul></li></ul><h4>3. Secuencia Exacta de Colocación (DONNING) y Retirada (DOFFING) del EPI</h4><p>Esta secuencia cae literalmente en preguntas de ordenar pasos en oposiciones TCAE del SAS:</p><ul><li><strong>ORDEN DE COLOCACIÓN (antes de entrar, tras higiene de manos):</strong><ol><li><strong>1.º Bata</strong> (cubriendo torso desde cuello hasta rodillas y muñecas, atada detrás).</li><li><strong>2.º Mascarilla quirúrgica o respirador FFP2/FFP3</strong> (ajuste nasal y comprobación de sellado).</li><li><strong>3.º Gafas protectoras o pantalla facial.</strong></li><li><strong>4.º Guantes</strong> (en último lugar, extendiendo el puño para cubrir el elástico de las mangas de la bata).</li></ol></li><li><strong>ORDEN DE RETIRADA (de más contaminado a más limpio, evitando tocar la cara externa):</strong><ol><li><strong>1.º Guantes</strong> (son lo más contaminado; técnica pellizco guante-con-guante y dedo limpio por interior del segundo). <em>Higiene de manos.</em></li><li><strong>2.º Gafas o pantalla facial</strong> (sujetando siempre por las patillas o cinta trasera, nunca por el frontal).</li><li><strong>3.º Bata</strong> (desatando cintas y enrollándola de dentro hacia fuera sin sacudir). <em>*(Nota CDC alternativa aceptada: extracción conjunta de bata desechable y guantes en un solo paso enrollando hacia dentro, seguida de higiene de manos).*</em></li><li><strong>4.º Mascarilla o respirador FFP2/FFP3</strong> (en <strong>ÚLTIMO lugar y ya fuera de la habitación</strong> en aislamiento aéreo, sujetando solo por las gomas/cintas traseras sin tocar la parte frontal).</li><li><strong>5.º Higiene final obligatoria de manos.</strong></li></ol></li></ul>",
+      "tcaeRole": "Verificar que la cartelería de aislamiento esté visible en la puerta (respetando la confidencialidad del diagnóstico), reponer el carro de EPIs en la antesala, garantizar material de constantes exclusivo dentro del box y vigilar la secuencia limpia de retirada.",
+      "keyTrap": "TRES TRAMPAS MORTALES: 1) Gotas de Flügge (>5 micras = aislamiento de GOTAS, mascarilla quirúrgica) vs Núcleos de Wells (<=5 micras = aislamiento AÉREO, FFP2 + presión negativa). 2) Presión NEGATIVA en aislamiento aéreo (tuberculosis) vs Presión POSITIVA en aislamiento inverso/protector (neutropénico). 3) En traslado urgente de un paciente tuberculoso por el pasillo, el PACIENTE lleva mascarilla QUIRÚRGICA (nunca FFP2/FFP3 con válvula de exhalación, porque expulsaría bacilos sin filtrar al pasillo).",
+      "mnemonics": [
+        "Poner EPI (B-M-G-Gu): Bata -> Mascarilla -> Gafas -> Guantes (los guantes al final sobre el puño).",
+        "Quitar EPI (Gu-G-B-M): Guantes -> Gafas -> Bata -> Mascarilla (la mascarilla SIEMPRE la última y por las gomas) + Manos.",
+        "Aislamiento Aéreo 'TVS' (<=5 micras, Wells, Presión Negativa, FFP2): Tuberculosis, Varicela, Sarampión."
+      ],
+      "normativeRefs": [
+        "Guía CDC Isolation Precautions",
+        "Protocolos IRAS / Vigilancia Epidemiológica SAS"
+      ]
+    }
+  ],
+  "expressSummary": [
+    "IRAS (Infección nosocomial): No presente ni incubándose al ingreso; aparece generalmente >= 48 h tras el ingreso (o 30 días post-cirugía / 90 días-1 año con implante).",
+    "Eslabón clave a romper: Mecanismo de transmisión. Principal vehículo hospitalario: manos del personal. Medida más eficaz y barata: higiene de manos.",
+    "Higiene de manos OMS: Solución hidroalcohólica (20-30 s) de elección con manos limpias; Agua y jabón (40-60 s) obligatorio si manos sucias o esporas de Clostridioides difficile / sarna / norovirus.",
+    "5 Momentos OMS: 1) Antes paciente, 2) Antes tarea aséptica, 3) Después riesgo fluidos, 4) Después paciente, 5) Después entorno del paciente.",
+    "Aéreo (Wells <=5 micras): Tuberculosis, Varicela, Sarampión -> Presión NEGATIVA, puerta cerrada, personal FFP2/FFP3; paciente en traslado con mascarilla quirúrgica.",
+    "Gotas (Flügge >5 micras): Meningitis meningocócica, Gripe, Tosferina, Parotiditis, Rubéola -> Mascarilla quirúrgica a <1-2 metros.",
+    "Protector/Inverso (inmunodeprimido/neutropénico): Presión POSITIVA + filtros HEPA.",
+    "EPIs -> Poner: 1. Bata, 2. Mascarilla, 3. Gafas, 4. Guantes. Quitar: 1. Guantes, 2. Gafas, 3. Bata, 4. Mascarilla (fuera y por las cintas) + Higiene de manos."
+  ],
+  "examRadar": [
+    {
+      "questionPattern": "Orden exacto de colocación y retirada del EPI",
+      "whatTribunalAsks": "¿Qué elemento del EPI se pone el último o cuál se retira en primer y último lugar?",
+      "classicTrap": "Poner que la mascarilla se quita antes de la bata o que los guantes se ponen antes de la bata.",
+      "goldenAnswer": "Al poner: los guantes son los ÚLTIMOS (cubriendo puños de bata). Al quitar: los guantes son los PRIMEROS (lo más contaminado) y la mascarilla/FFP2 es la ÚLTIMA (fuera de la habitación) seguida de higiene de manos.",
+      "frequencyTag": "Cae en todas las convocatorias SAS"
+    },
+    {
+      "questionPattern": "Diferencia entre Aislamiento Aéreo y por Gotas (tamaño de partícula y patologías)",
+      "whatTribunalAsks": "Qué aislamiento requiere un paciente con Tuberculosis pulmonar activa vs Meningitis meningocócica.",
+      "classicTrap": "Confundir gotas de Flügge (>5 micras, Gotas) con núcleos goticulares de Wells (<=5 micras, Aéreo), o asignar aislamiento aéreo a la meningitis meningocócica.",
+      "goldenAnswer": "Tuberculosis/Sarampión/Varicela = Aéreo (Wells <=5 micras, presión negativa, FFP2). Meningitis meningocócica/Gripe/Tosferina = Gotas (Flügge >5 micras, mascarilla quirúrgica).",
+      "frequencyTag": "Frecuencia muy alta"
+    },
+    {
+      "questionPattern": "Presión de la habitación: Negativa vs Positiva",
+      "whatTribunalAsks": "Qué presión ambiental necesita un paciente gran quemado o trasplantado medular frente a uno con tuberculosis.",
+      "classicTrap": "Invertir los signos pensando que 'protector' lleva presión negativa.",
+      "goldenAnswer": "Aislamiento Aéreo infeccioso = Presión NEGATIVA (para que el aire contaminado no salga al pasillo). Aislamiento Protector/Inverso = Presión POSITIVA (para que el aire del pasillo no entre al paciente inmunodeprimido).",
+      "frequencyTag": "Frecuencia muy alta"
+    },
+    {
+      "questionPattern": "Limitación del gel hidroalcohólico frente a esporas",
+      "whatTribunalAsks": "Cómo realizar la higiene de manos tras retirar la cuña a un paciente con colitis por Clostridioides difficile.",
+      "classicTrap": "Elegir fricción con solución hidroalcohólica 20-30 segundos.",
+      "goldenAnswer": "Lavado obligatorio con agua y jabón (40-60 s) tras retirar guantes, porque el alcohol no elimina las esporas de C. difficile.",
+      "frequencyTag": "Pregunta discriminadora de nota alta"
+    }
+  ],
+  "comparisonTables": [
+    {
+      "title": "Tabla Maestra de Aislamientos Hospitalarios para Examen SAS",
+      "headers": [
+        "Tipo de Aislamiento",
+        "Partícula / Vía",
+        "Presión Habitación",
+        "Barreras Clave del Personal",
+        "Patologías Típicas de Examen"
+      ],
+      "rows": [
+        [
+          "Aéreo (Respiratorio)",
+          "Núcleos de Wells (<= 5 micras), suspendidos larga distancia",
+          "NEGATIVA + Puerta cerrada + HEPA",
+          "Respirador FFP2 (FFP3 en aerosoles). Paciente en traslado: quirúrgica",
+          "Tuberculosis pulmonar, Sarampión, Varicela (TVS)"
+        ],
+        [
+          "Por Gotas",
+          "Gotas de Flügge (> 5 micras), radio 1-2 metros",
+          "Normal (individual o separación >=1-1,5 m)",
+          "Mascarilla quirúrgica a menos de 1-2 m (+ gafas si salpicadura)",
+          "Meningitis meningocócica, Gripe, Tosferina, Rubéola, Parotiditis"
+        ],
+        [
+          "De Contacto",
+          "Contacto directo piel-piel o indirecto por fómites",
+          "Normal (individual o cohorte; material exclusivo)",
+          "Guantes + Bata al entrar en habitación (quitar antes de salir)",
+          "SARM, multirresistentes BLEE, Clostridioides difficile, Sarna, VRS"
+        ],
+        [
+          "Protector o Inverso",
+          "Proteger al huésped inmunodeprimido del exterior",
+          "POSITIVA + Puerta cerrada + HEPA",
+          "Higiene estricta de manos, mascarilla, bata limpia/estéril según unidad",
+          "Neutropenia severa, Trasplante médula ósea, Grandes quemados"
+        ]
+      ]
+    },
+    {
+      "title": "Comparativa de Modalidades de Higiene de Manos (OMS)",
+      "headers": [
+        "Modalidad",
+        "Producto",
+        "Duración Oficial",
+        "Indicación Principal"
+      ],
+      "rows": [
+        [
+          "Fricción hidroalcohólica",
+          "Solución/gel base alcohólica (60-80 %)",
+          "20 - 30 segundos",
+          "Método de elección rutinario cuando las manos NO están visiblemente sucias"
+        ],
+        [
+          "Lavado higiénico",
+          "Agua + Jabón neutro líquido",
+          "40 - 60 segundos",
+          "Manos visiblemente sucias, fluidos, tras ir al baño y esporas (C. difficile) / sarna"
+        ],
+        [
+          "Lavado antiséptico",
+          "Agua + Jabón antiséptico (Clorhexidina / Povidona)",
+          "40 - 60 segundos",
+          "Antes de procedimientos invasivos, curas complejas o áreas de alto riesgo"
+        ],
+        [
+          "Antisepsia quirúrgica",
+          "Jabón antiséptico o solución hidroalcohólica quirúrgica hasta codos",
+          "2 - 5 minutos",
+          "Antes de cualquier intervención quirúrgica (manos siempre por encima de codos)"
+        ]
+      ]
+    }
+  ],
+  "mindMap": {
+    "id": "mm-t15",
+    "label": "Tema 15: IRAS, Higiene de Manos y Aislamientos",
+    "detail": "Seguridad del Paciente SSPA",
+    "children": [
+      {
+        "id": "mm-t15-1",
+        "label": "IRAS y Cadena Epidemiológica",
+        "children": [
+          {
+            "id": "mm-t15-1a",
+            "label": "Definición temporal",
+            "detail": ">= 48 h del ingreso (30d cirugía / 90d-1a implante)"
+          },
+          {
+            "id": "mm-t15-1b",
+            "label": "6 Eslabones",
+            "detail": "Agente -> Reservorio -> Salida -> Mecanismo -> Entrada -> Huésped"
+          },
+          {
+            "id": "mm-t15-1c",
+            "label": "Vehículo nº 1 exógeno",
+            "detail": "Manos del personal sanitario"
+          }
+        ]
+      },
+      {
+        "id": "mm-t15-2",
+        "label": "Higiene de Manos OMS",
+        "children": [
+          {
+            "id": "mm-t15-2a",
+            "label": "5 Momentos",
+            "detail": "2 ANTES (Paciente, Aséptica) + 3 DESPUÉS (Fluidos, Paciente, Entorno)"
+          },
+          {
+            "id": "mm-t15-2b",
+            "label": "Hidroalcohólica (20-30 s)",
+            "detail": "Elección si manos limpias (NO sirve para C. difficile)"
+          },
+          {
+            "id": "mm-t15-2c",
+            "label": "Agua y Jabón (40-60 s)",
+            "detail": "Manos sucias, sangre/fluidos, C. difficile, sarna"
+          }
+        ]
+      },
+      {
+        "id": "mm-t15-3",
+        "label": "Aislamientos y EPIs",
+        "children": [
+          {
+            "id": "mm-t15-3a",
+            "label": "Aéreo vs Protector",
+            "detail": "Aéreo (Wells <=5µ, P. Negativa, FFP2) vs Protector (P. Positiva)"
+          },
+          {
+            "id": "mm-t15-3b",
+            "label": "Gotas vs Contacto",
+            "detail": "Gotas (Flügge >5µ, quirúrgica) vs Contacto (Bata + Guantes, SARM)"
+          },
+          {
+            "id": "mm-t15-3c",
+            "label": "Secuencia EPI",
+            "detail": "Poner: Bata-Masc-Gafas-Guantes | Quitar: Guantes-Gafas-Bata-Masc"
+          }
+        ]
+      }
+    ]
+  },
+  "visualThinkingType": "aislamientos_epis"
+}

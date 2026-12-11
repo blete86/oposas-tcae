@@ -1,0 +1,146 @@
+{
+  "id": 19,
+  "code": "T19",
+  "title": "Acogida y observación del paciente. Higiene general y parcial del adulto y recién nacido, baño en cama y cama hospitalaria",
+  "block": "especifico",
+  "version": "1.1.0",
+  "lastReviewed": "2026-12-10",
+  "status": "validado",
+  "sources": [
+    "Manuales de Procedimientos Generales de Enfermería y Cuidados Auxiliares de los Hospitales Universitarios del SAS (Virgen del Rocío / Reina Sofía / Regional de Málaga)",
+    "Plan de Humanización del SSPA y Estrategia para la Seguridad del Paciente (Identificación inequívoca)"
+  ],
+  "objectives": [
+    "Aplicar el protocolo de acogida humanizada e identificación inequívoca al ingreso hospitalario y distinguir las lesiones elementales primarias y secundarias de la piel.",
+    "Memorizar sin un solo fallo el ORDEN SECUENCIAL EXACTO del baño completo en cama (de limpio a sucio y de arriba abajo), la temperatura del agua y de la habitación, y las técnicas específicas de higiene ocular, bucal (consciente, inconsciente, intubado y prótesis), cabello (posición de Roser) y genital.",
+    "Identificar todos los tipos de camas hospitalarias especiales (electrocircular/Stryker, libro, traumatológica/Judet, levitación/Clinitron, RotoRest), sus accesorios y las técnicas de cama cerrada, abierta, ocupada y quirúrgica."
+  ],
+  "sections": [
+    {
+      "id": "T19-EP1",
+      "title": "T19-EP1: Ingreso, Acogida Hospitalaria y Observación de la Piel, Mucosas y Lesiones Elementales",
+      "contentHtml": "<h4>1. Protocolo de Acogida del Paciente al Ingreso en Planta (Humanización y Seguridad SAS)</h4><ul><li><strong>Recepción empática e Identificación Inequívoca:</strong> Presentarse por nombre y categoría profesional («Soy..., TCAE de la unidad»), comprobar identidad activa (al menos 2 identificadores: nombre/apellidos, fecha nacimiento, NUHSA) y verificar la colocación de la <strong>pulsera identificativa corporativa</strong>.</li><li><strong>Acomodación y orientación:</strong> Comprobar que la unidad del paciente esté limpia, ventilada y equipada (cama abierta, timbre de llamada al alcance, luz, toma de oxígeno y vacío operativas), entregar enseres de acogida/pijama, explicar horarios, normas de acompañamiento y custodia de objetos de valor (nunca guardarlos el TCAE a título personal sin recibo/caja de seguridad del centro) y colaborar en la recogida de somatometría/constantes basales.</li><li><strong>Condiciones ambientales estándar de la habitación hospitalaria:</strong> Temperatura ambiente general de <strong>20 °C - 22 °C</strong> (subiendo a <strong>22 °C - 24 °C / 25 °C durante el baño o aseo</strong> para evitar enfriamiento), humedad relativa entre <strong>40 % y 60 %</strong>, iluminación natural suave y ausencia de corrientes de aire.</li></ul><h4>2. Estructura de la Piel y Lesiones Cutáneas Elementales (¡Fijas en test tipo MAD y SAS!)</h4><ul><li><strong>3 Capas de la piel (de fuera hacia dentro):</strong> 1) <strong>Epidermis</strong> (epitelio estratificado queratinizado <strong>avascular</strong>, sin vasos sanguíneos; estrato basal/germinativo hasta estrato córneo; melanocitos y células de Langerhans), 2) <strong>Dermis</strong> (tejido conjuntivo vascularizado e inervado: colágeno, elastina, folículos pilosos, glándulas sebáceas y sudoríparas ecrinas/apocrinas, corpúsculos táctiles: <em>Meissner</em> tacto fino, <em>Pacini</em> presión profunda/vibración, <em>Krause</em> frío, <em>Ruffini</em> calor), y 3) <strong>Hipodermis o tejido celular subcutáneo</strong> (adipocitos: reserva energética y aislamiento térmico).</li><li><strong>Lesiones Primarias (aparecen sobre piel previamente sana):</strong><ul><li><em>Sólidas o de cambio de color:</em> <strong>Mácula</strong> (mancha plana sin relieve &lt; 1 cm; si es &gt; 1 cm se llama mancha; de origen vascular como eritema/petequia/equimosis o pigmentario), <strong>Pápula</strong> (elevación sólida circunscrita superficial &lt; 0,5-1 cm que cura sin cicatriz, ej. verruga plana), <strong>Nódulo</strong> (lesión sólida profunda palpable en dermis/hipodermis &gt; 1 cm, más palpable que visible), <strong>Habón o Roncha</strong> (elevación edematosa pruriginosa fugaz &lt; 24 h típica de urticaria), <strong>Tumor</strong>.</li><li><em>De contenido líquido:</em> <strong>Vesícula</strong> (elevación con líquido seroso claro <strong>&lt; 0,5 cm</strong>, ej. herpes o varicela), <strong>Ampolla o Flictena</strong> (contenido líquido seroso/hemático <strong>&gt; 0,5 cm</strong>, ej. quemadura 2.º grado o UPP Estadio II) y <strong>Pústula</strong> (vesícula con contenido <strong>purulento / pus</strong> desde su inicio, ej. acné o foliculitis).</li></ul></li><li><strong>Lesiones Secundarias (evolución o rotura de una primaria):</strong> <strong>Escama</strong> (láminas córneas desprendidas), <strong>Costra</strong> (desecación de exudado, suero, sangre o pus), <strong>Excoriación</strong> (pérdida epidérmica traumática por rascado que NO deja cicatriz), <strong>Erosión / Exulceración</strong> (pérdida superficial epidérmica sin cicatriz), <strong>Fisura o Rágade</strong> (hendidura lineal dolorosa en pliegues/comisuras), <strong>Úlcera</strong> (pérdida de sustancia que llega a dermis profunda o hipodermis y <strong>SÍ deja cicatriz</strong>), <strong>Cicatriz</strong> y <strong>Escara</strong> (tejido necrótico negro desvitalizado).</li></ul>",
+      "keyTrap": "CUATRO PAREJAS GEMELAS DE DERMATOLOGÍA EN TEST TCAE: 1) Mácula (plana, sin relieve) vs Pápula (sólida elevada <1 cm). 2) Vesícula (<0,5 cm líquido seroso) vs Ampolla/Flictena (>0,5 cm líquido seroso) vs Pústula (contiene PUS). 3) Erosión/Excoriación (solo epidermis -> NO deja cicatriz) vs Úlcera (afecta dermis/hipodermis -> SÍ deja cicatriz). 4) Corpúsculos térmicos: Krause = Frío ('K-Frío') y Ruffini = Calor.",
+      "mnemonics": [
+        "Corpúsculos piel: Krause = Frío | Ruffini = Calor | Pacini = Presión profunda | Meissner = Tacto fino.",
+        "Líquidas piel: Vesícula (<0,5 cm agua) · Ampolla/Flictena (>0,5 cm agua) · Pústula (PUS)."
+      ],
+      "normativeRefs": [
+        "Plan de Humanización SSPA",
+        "Manual Procedimientos Enfermería SAS"
+      ]
+    },
+    {
+      "id": "T19-EP2",
+      "title": "T19-EP2: Orden Exacto del Baño en Cama e Higiene Parcial (Ojos, Boca, Cabello y Genitales)",
+      "contentHtml": "<p>El aseo del paciente encamado se realiza preferiblemente entre <strong>dos profesionales (2 TCAE, o Enfermera + TCAE</strong> si el paciente es inestable/UCI/politraumatizado), preservando siempre la intimidad con biombo/cortina, descubriendo <strong>únicamente la región anatómica que se está lavando en ese instante</strong>, evitando corrientes, con temperatura ambiental de <strong>22-24 °C</strong> y <strong>temperatura del agua entre 37 °C y 40 °C</strong> (en el baño del <strong>recién nacido: agua a 36 °C - 37 °C</strong> y ambiente 24-26 °C; no sumergir completo en bañera hasta 24-48 h tras caída del cordón o realizar baño rápido secando meticulosamente el muñón umbilical con agua y jabón neutro y manteniéndolo limpio y seco al aire).</p><h4>1. ORDEN SECUENCIAL EXACTO DEL BAÑO COMPLETO EN CAMA (¡Memorizar de memoria!)</h4><p>Principio rector: <strong>de arriba hacia abajo y de más limpio a más sucio</strong>, enjabonando, aclarando y secando a toques cada zona antes de pasar a la siguiente:</p><ol><li><strong>1.º Ojos y Cara</strong> (¡los ojos y la cara generalmente <strong>SOLO con agua tibia o suero fisiológico, SIN jabón</strong> salvo indicación; los ojos desde el <strong>ángulo interno/lagrimal hacia el ángulo externo</strong> usando una gasa estéril distinta para cada ojo!), seguidos de orejas y <strong>cuello</strong>.</li><li><strong>2.º Miembros superiores</strong> (hombros, brazos, axilas y <strong>manos</strong>; las manos pueden sumergirse en palangana).</li><li><strong>3.º Tórax y Mamas</strong> (secando con especial esmero el pliegue submamario en mujeres para evitar intertrigo candidiásico).</li><li><strong>4.º Abdomen</strong> (insistiendo en el ombligo y pliegues inguinales).</li><li><strong>5.º Miembros inferiores</strong> (muslos, piernas y <strong>pies</strong>, secando rigurosamente los espacios interdigitales y cortando uñas de los pies en línea <strong>RECTA</strong> —y las de las manos curvas— salvo pie diabético/isquémico que requiere valoración especializada).</li><li><strong>6.º Espalda y Nalgas / Glúteos</strong> (colocando al paciente en decúbito lateral, lavando de nuca a glúteos y aplicando hidratante o AGHO en prominencias óseas sin masajear rojeces).</li><li><strong>7.º Región Genital y Perianal (¡SIEMPRE LA ÚLTIMA ZONA!, cambiando previamente el agua de la palangana y los guantes/esponja):</strong> En decúbito supino con rodillas flexionadas sobre cuña; limpiar siempre <strong>de delante hacia atrás (del pubis/sinfisis hacia el ano)</strong> para no arrastrar flora fecal (<em>E. coli</em>) al meato uretral. En la mujer separar labios mayores y menores; en el varón retraer suavemente el prepucio para limpiar el glande y <strong>volver a cubrirlo siempre al terminar</strong> para evitar una <em>parafimosis</em> edematosa.</li></ol><h4>2. Técnicas Específicas de Higiene Parcial de Alta Frecuencia en Examen SAS</h4><ul><li><strong>Higiene Bucal según estado del paciente:</strong><ul><li><em>Consciente autónomo:</em> Cepillado de encías a corona.</li><li><em>Consciente con prótesis dental:</em> Retirar con gasa, cepillar con agua tibia/cepillo y guardar por la noche en vaso limpio identificado con agua/solución desinfectante (nunca envuelta en servilletas de papel porque se tiran por accidente a la basura).</li><li><em>Paciente INCONSCIENTE o Intubado (¡Pregunta reina!):</em> Colocar la <strong>cabeza lateralizada</strong> (o posición de Sims/Fowler lateralizada si no hay lesión cervical, nunca supino puro con cuello hiperextendido para evitar broncoaspiración), usar <strong>torunda montada en pinza de Kocher o Pean</strong> (asegurando que la gasa envuelva bien la punta metálica), humedecida y <strong>bien escurrida</strong> en antiséptico bucal (clorhexidina acuosa bucal al <strong>0,12 % - 0,2 %</strong> o solución bicarbonatada, con sistema de aspiración cerca si está intubado) e hidratar finalmente los labios con vaselina (salvo oxigenoterapia de alto flujo donde se prefieren hidratantes hidrosolubles sin petróleo).</li></ul></li><li><strong>Lavado del Cabello en paciente encamado:</strong> Retirar cabecero de la cama y colocar al paciente en <strong>posición de Roser o Proetz</strong> (decúbito supino con hombros al borde superior del colchón y <strong>cabeza colgando</strong> fuera en hiperextensión cervical, contraindicada en patología cervical o hipertensión intracraneal), taponando suavemente oídos con algodón seco y colocando hule/lavacabezas canalizado a un cubo en el suelo.</li></ul>",
+      "tcaeRole": "En el varón sondado o encamado, tras lavar el glande retrayendo el prepucio, el TCAE debe restituir SIEMPRE el prepucio a su posición anatómica original: olvidarlo retraído provoca estrangulamiento del glande (parafimosis), que es una urgencia urológica.",
+      "keyTrap": "CUATRO CLÁSICOS DEL BAÑO EN CAMA QUE CAEN SIEMPRE: 1) Los ojos se limpian del ÁNGULO INTERNO al EXTERNO con suero fisiológico y una gasa distinta por ojo (salvo infección purulenta unilateral donde se evita contaminar el conducto lagrimal según protocolo, pero la regla general estándar de examen SAS es de ángulo INTERNO a EXTERNO). 2) Región genital = SIEMPRE LA ÚLTIMA (de pubis a ano: delante hacia atrás) cambiando el agua. 3) Lavado de pelo en cama = Posición de ROSER (cabeza colgando). 4) Uñas de las manos = corte curvo; uñas de los PIES = corte RECTO.",
+      "mnemonics": [
+        "Orden Baño en Cama (7 pasos): 1. Ojos/Cara/Cuello -> 2. Brazos/Manos -> 3. Tórax/Mamas -> 4. Abdomen -> 5. Piernas/Pies -> 6. Espalda/Nalgas -> 7. Genitales/Ano (cambio agua, de pubis a ano).",
+        "Ojos = De INTERNO a EXTERNO · Pelo en cama = ROSER · Boca inconsciente = Cabeza LATERALIZADA + Torunda escurrida en pinza Kocher + Clorhexidina 0,12%."
+      ],
+      "normativeRefs": [
+        "Manual Procedimientos Enfermería / Cuidados Básicos SAS"
+      ]
+    },
+    {
+      "id": "T19-EP3",
+      "title": "T19-EP3: Tipos de Camas Hospitalarias, Accesorios y Técnicas de Hechura de Cama",
+      "contentHtml": "<h4>1. Dimensiones Estándar y Tipos Especiales de Camas Hospitalarias</h4><p>Una cama hospitalaria estándar mide aproximadamente <strong>90-105 cm de ancho x 190-200 cm de largo y ~70 cm de altura sin colchón</strong> (accesible por <strong>3 lados</strong> —nunca pegada por un lateral a la pared— y con separación mínima de <strong>110-120 cm entre camas</strong>).</p><ul><li><strong>Cama articulada (Gatch / electrónica estándar):</strong> Somier dividido en <strong>2, 3 o 4 segmentos móviles</strong> que permiten posiciones Fowler, Trendelenburg, etc.</li><li><strong>Cama Ortopédica o Traumatológica (de Judet):</strong> Dispone de un armazón metálico superior (<strong>marco de Balkan</strong>) con poleas, pesas de tracción esquelética/cutánea y <strong>triángulo de Balkan (trapecio)</strong> para que el paciente fracturado se incorpore ligeramente ayudándose con los brazos.</li><li><strong>Cama Electrocircular (o armazón de Stryker / Foster):</strong> Formada por dos armazones circulares/paralelos que permiten <strong>girar al paciente 180º</strong> (de supino a prono y viceversa) manteniéndolo inmovilizado en bloque. Indicada en <strong>lesionados medulares (fracturas de columna vertebral), politraumatizados graves y grandes quemados</strong>.</li><li><strong>Cama Libro:</strong> Articulada pero permite la <strong>angulación lateral</strong> longitudinal para modificar zonas de apoyo en inmovilizados prolongados.</li><li><strong>Cama de Levitación (Clinitron® / fluidificada):</strong> Mantiene al paciente suspendido «flotando» mediante chorros de <strong>aire caliente filtrado impulsado a través de microesferas de vidrio/silicona</strong>, reduciendo la presión de contacto por debajo de la presión capilar. Indicada en <strong>grandes quemados</strong> y UPP extensísimas.</li><li><strong>Cama RotoRest (rotación cinética continua):</strong> Gira lateralmente de forma continua y motorizada (previene complicaciones respiratorias y UPP en pacientes críticos politraumatizados en UCI).</li><li><strong>Camilla de tijera o de cuchara (palas):</strong> Se desmonta longitudinalmente en dos mitades para recoger e inmovilizar del suelo a un politraumatizado sin lateralizar su columna hasta colocarlo en el colchón de vacío o tabla espinal.</li></ul><h4>2. Lencería (Orden de Colocación) y los 4 Tipos de Cama según Ocupación</h4><ul><li><strong>Orden exacto de colocación de la ropa de cama (de abajo arriba sobre el colchón con funda impermeable):</strong> 1.º <strong>Sábana bajera</strong> (doblada a lo largo, derecho hacia arriba, remetiéndola bajo el colchón con <strong>esquinas en mitra / cartera / inglete</strong>), 2.º <strong>Hule o empapador impermeable + Entremetida</strong> (doblada a lo ancho en el tercio medio bajo la pelvis/espalda), 3.º <strong>Sábana encimera</strong> (doblada a lo ancho y <strong>revés hacia arriba</strong> para que al doblar el embozo quede visto el derecho, holgura en los pies o pliegue de cortesía para evitar pie equino), 4.º <strong>Manta</strong> (no toca el cuello, a ~20 cm del cabecero) y 5.º <strong>Colcha / cubrecama</strong> y funda de almohada.</li><li><strong>Los 4 Tipos de Cama Hospitalaria:</strong><ol><li><strong>Cama Cerrada:</strong> Vacía, sin paciente asignado a la espera de un nuevo ingreso (cubierta completamente hasta arriba).</li><li><strong>Cama Abierta:</strong> Asignada a un paciente ingresado que puede levantarse/deambular (abierta en <strong>pico, abanico o fuelle</strong> para facilitar que vuelva a acostarse).</li><li><strong>Cama Ocupada:</strong> Se hace <strong>con el paciente encamado dentro</strong> (generalmente entre 2 TCAE, rotando al paciente de un decúbito lateral al otro enrollando la ropa sucia hacia el centro sin sacudirla jamás al aire ni tirarla al suelo, sino directo a la bolsa del carro de ropa sucia).</li><li><strong>Cama Quirúrgica (o de Anestesia / Postoperatoria):</strong> Preparada para recibir a un paciente recién operado o bajo anestesia: <strong>SIN almohada</strong> (para prevenir broncoaspiración ante el vómito), abierta en <strong>triángulo lateral, abanico lateral o fuelle</strong> para pasar rápido desde la camilla, con paño/entremetida de cabecera por si vomita y soporte de suero/aspirador listos.</li></ol></li></ul>",
+      "tcaeRole": "Al cambiar la lencería de una cama ocupada, el TCAE aplica tres reglas de control de infección nosocomial: 1) NUNCA airear ni sacudir las sábanas, 2) NUNCA apoyar la ropa limpia sobre otra cama ni tirar la ropa sucia al suelo, y 3) Evitar que la ropa sucia toque el propio uniforme del TCAE.",
+      "keyTrap": "TRES PREGUNTAS ESTRELLA DE CAMAS EN EL SAS: 1) ¿Qué cama usa chorros de aire caliente/microesferas para mantener suspendidos a grandes quemados? -> Cama de LEVITACIÓN (Clinitron). ¿Y cuál gira 180º de supino a prono en lesionados medulares? -> Cama ELECTROCIRCULAR (o armazón de Stryker). 2) La cama QUIRÚRGICA se prepara siempre SIN ALMOHADA y abierta lateralmente en fuelle/abanico/triángulo. 3) Orden de doblado para guardar: Bajera = a lo largo y derecho dentro; Encimera = a lo ancho y revés dentro.",
+      "mnemonics": [
+        "Camas especiales: Judet = Traumatología (marco y triángulo Balkan) | Electrocircular/Stryker = Giro 180º medulares/quemados | Levitación (Clinitron) = Aire caliente grandes quemados | Libro = Angulación lateral.",
+        "Cama Quirúrgica = SIN almohada + Abierta en abanico/triángulo lateral."
+      ],
+      "normativeRefs": [
+        "Manual Procedimientos Enfermería y Cuidados Básicos SAS"
+      ]
+    }
+  ],
+  "expressSummary": [
+    "Ambiente habitación: 20-22 ºC general (22-24 ºC durante aseo) y humedad 40-60 %. Agua baño adulto: 37-40 ºC (recién nacido: 36-37 ºC).",
+    "Lesiones piel: Primarias líquidas -> Vesícula (<0,5 cm seroso), Ampolla/Flictena (>0,5 cm seroso), Pústula (pus). Sólidas -> Mácula (plana), Pápula (<1 cm elevada), Habón (urticaria), Nódulo (profundo). Erosión/Excoriación NO deja cicatriz; Úlcera SÍ deja cicatriz.",
+    "Orden exacto Baño en Cama (arriba-abajo, limpio-sucio): 1.º Ojos (interno a externo sin jabón), cara, orejas y cuello -> 2.º Brazos, axilas y manos -> 3.º Tórax y mamas -> 4.º Abdomen -> 5.º Piernas y pies (uñas rectas) -> 6.º Espalda y nalgas -> 7.º Región genital y perianal (SIEMPRE LA ÚLTIMA, cambiando agua, de pubis a ano; restituir prepucio en varón).",
+    "Boca en inconsciente: Cabeza lateralizada + torunda escurrida en pinza Kocher con clorhexidina bucal 0,12-0,2 %. Lavado cabello en cama: Posición de Roser (cabeza colgando).",
+    "Camas especiales: Ortopédica/Judet (marco y triángulo de Balkan), Electrocircular/Stryker (giro 180º en lesionados medulares y quemados), Levitación/Clinitron (chorros de aire caliente en grandes quemados), Libro (angulación lateral).",
+    "Cama quirúrgica: SIN almohada y abierta lateralmente en fuelle, triángulo o abanico. Ropa sucia: nunca sacudir ni tirar al suelo."
+  ],
+  "examRadar": [
+    {
+      "questionPattern": "Orden secuencial del aseo completo del paciente encamado",
+      "whatTribunalAsks": "En el baño completo en cama de un paciente encamado, ¿qué zona anatómica se lava en último lugar o cuál es la secuencia correcta tras lavar el abdomen?",
+      "classicTrap": "Poner que la espalda y nalgas van las últimas después de los genitales, o lavar los ojos del ángulo externo al interno con jabón.",
+      "goldenAnswer": "Tras abdomen (4.º) van extremidades inferiores (5.º), después espalda y nalgas (6.º) y SIEMPRE EN ÚLTIMO LUGAR (7.º, cambiando el agua) la región genital y anal de delante hacia atrás. Los ojos van los primeros sin jabón del ángulo interno al externo.",
+      "frequencyTag": "Cae en casi todas las convocatorias TCAE SAS"
+    },
+    {
+      "questionPattern": "Camas especiales (Levitación vs Electrocircular vs Judet) y Cama Quirúrgica",
+      "whatTribunalAsks": "¿Qué cama especial emplea flujo de aire caliente para grandes quemados y cómo se prepara una cama quirúrgica?",
+      "classicTrap": "Confundir la cama de Levitación (aire caliente) con la Electrocircular (giro 180º) o dejar la almohada puesta en la cama quirúrgica.",
+      "goldenAnswer": "La cama de Levitación (Clinitron) mantiene suspendido al gran quemado mediante chorros de aire caliente; la Electrocircular gira 180º. La cama quirúrgica se prepara SIN almohada para evitar broncoaspiración.",
+      "frequencyTag": "Frecuencia muy alta"
+    }
+  ],
+  "comparisonTables": [
+    {
+      "title": "Catálogo de Camas Hospitalarias Especiales para Examen TCAE",
+      "headers": [
+        "Tipo de Cama",
+        "Mecanismo / Accesorio Distintivo",
+        "Indicación Clínica Principal en Test"
+      ],
+      "rows": [
+        [
+          "Ortopédica o de Judet",
+          "Marco de Balkan con poleas/tracciones y Triángulo (trapecio)",
+          "Fracturas, luxaciones y tracciones traumatológicas"
+        ],
+        [
+          "Electrocircular / Armazón Stryker",
+          "Doble soporte circular motorizado con giro de 180º (supino <-> prono)",
+          "Lesionados medulares (columna), politraumatizados e inmovilizados/quemados"
+        ],
+        [
+          "De Levitación (Clinitron®)",
+          "Suspensión por chorros de aire caliente filtrado y microesferas",
+          "Grandes quemados extensos y epidermólisis / UPP graves"
+        ],
+        [
+          "Cama Libro",
+          "Somier articulado con angulación lateral longitudinal",
+          "Inmovilizados de larga duración (cambio de puntos de presión)"
+        ],
+        [
+          "Cama Quirúrgica (Anestesia)",
+          "SIN almohada, entremetida en cabecera y apertura lateral en abanico/fuelle",
+          "Recepción de paciente recién intervenido o anestesiado"
+        ]
+      ]
+    }
+  ],
+  "mindMap": {
+    "id": "mm-t19",
+    "label": "Tema 19: Acogida, Piel, Baño en Cama y Cama Hospitalaria",
+    "detail": "Orden 7 pasos · Técnicas parciales · Camas especiales",
+    "children": [
+      {
+        "id": "mm-t19-1",
+        "label": "Acogida y Piel",
+        "detail": "Habitación 20-22 ºC (baño 22-24 ºC, agua 37-40 ºC) · Vesícula <0,5 vs Ampolla >0,5 vs Pústula"
+      },
+      {
+        "id": "mm-t19-2",
+        "label": "Orden Baño en Cama",
+        "detail": "1.Ojos(int->ext)/Cara -> 2.Brazos -> 3.Tórax -> 4.Abdomen -> 5.Piernas -> 6.Espalda -> 7.Genitales(último)"
+      },
+      {
+        "id": "mm-t19-3",
+        "label": "Higiene Parcial y Camas",
+        "detail": "Pelo: Roser · Boca inconsc.: lateral + Kocher · Quirúrgica: sin almohada · Levitación: quemados"
+      }
+    ]
+  },
+  "visualThinkingType": "bano_cama_orden"
+}

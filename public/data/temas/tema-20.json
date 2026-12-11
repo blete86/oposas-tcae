@@ -1,0 +1,195 @@
+{
+  "id": 20,
+  "code": "T20",
+  "title": "Necesidades de eliminación urinaria e intestinal: sondajes, colectores, ostomías, enemas y balance hídrico",
+  "block": "especifico",
+  "version": "1.1.0",
+  "lastReviewed": "2026-12-10",
+  "status": "validado",
+  "sources": [
+    "Manual de Procedimientos de Enfermería y Cuidados Auxiliares del Servicio Andaluz de Salud (Sondaje vesical, prevención ITU-SV Zero, ostomías y balance hídrico)",
+    "Guía de Buenas Prácticas en Cuidados a Personas con Ostomías (RNAO / PiCuida SSPA)"
+  ],
+  "objectives": [
+    "Dominar toda la terminología clínica de la diuresis (poliuria, oliguria, anuria, polaquiuria, disuria, tenesmo, nicturia, enuresis, hematuria, piuria, coluria), los tipos de sondas vesicales (Foley de 2 y 3 luces, Nelaton, Robinson, Tiemann, Pezzer, Malecot) y las reglas ITU-Zero de cuidado del paciente sondado.",
+    "Distinguir la Escala de Bristol, los cuidados diferenciales entre colostomía, ileostomía y urostomía, y los tipos/técnica de administración de enemas (posición de Sims izquierda, temperatura, altura del irrigador 35-45 cm; enema de limpieza vs retención/Murphy/oleoso/medicamentoso).",
+    "Calcular sin error cualquier supuesto práctico de Balance Hídrico en examen SAS (entradas con agua endógena ~300 ml vs salidas con pérdidas insensibles ~800-900 ml y ajustes por fiebre/sudoración/taquipnea)."
+  ],
+  "sections": [
+    {
+      "id": "T20-EP1",
+      "title": "T20-EP1: Diuresis, Alteraciones Urinarias, Tipos de Sondas Vesicales y Prevención de ITU",
+      "contentHtml": "<h4>1. Valores Normales y Terminología Exacta de la Diuresis (¡Cifras Fijas de Examen!)</h4><ul><li><strong>Diuresis normal en adulto:</strong> Entre <strong>1.000 y 1.500 / 2.000 ml en 24 horas</strong> (ritmo horario normal: ~0,5-1 ml/kg/hora).</li><li><strong>Alteraciones del VOLUMEN urinario:</strong><ul><li><strong>Poliuria:</strong> Diuresis superior a <strong>2.000 - 2.500 ml / 24 h</strong>.</li><li><strong>Oliguria:</strong> Diuresis inferior a <strong>400 - 500 ml / 24 h</strong> (o &lt; 0,5 ml/kg/h).</li><li><strong>Anuria:</strong> Ausencia total de emisión de orina o volumen inferior a <strong>100 ml / 24 h</strong> (si la vejiga está llena pero no puede salir por obstrucción prostática se denomina <em>retención urinaria aguda / globo vesical</em>, no anuria renal).</li></ul></li><li><strong>Alteraciones del RITMO y la MICCIÓN (¡No confundir Polaquiuria con Poliuria!):</strong><ul><li><strong>Polaquiuria:</strong> Aumento del <strong>número/frecuencia de micciones</strong> pero de <strong>escasa cantidad</strong> en cada una (sin aumentar necesariamente el volumen total diario; típica de cistitis).</li><li><strong>Disuria:</strong> Micción dolorosa, difícil o con escozor/ardor. <strong>Tenesmo vesical:</strong> Deseo continuo e imperioso de seguir orinando tras vaciar la vejiga con sensación de vaciado incompleto.</li><li><strong>Nicturia:</strong> Inversión del ritmo con necesidad de levantarse varias veces a orinar durante la noche. <strong>Enuresis:</strong> Micción involuntaria nocturna pasados los 4-5 años de edad sin lesión orgánica.</li></ul></li><li><strong>Alteraciones de la COMPOSICIÓN/COLOR:</strong> <strong>Coluria</strong> (color «Coca-Cola» caoba oscuro con espuma amarillenta por <strong>bilirrubina conjugada</strong> en hepatopatía/ictericia obstructiva), <strong>Hematuria</strong> (sangre: macroscópica o microscópica), <strong>Piuria</strong> (pus/leucocitos: orina turbia maloliente), <strong>Glucosuria</strong>, <strong>Proteinuria</strong> y <strong>Fecaluria / Neumaturia</strong> (fístula enterovesical).</li></ul><h4>2. Catálogo de Sondas Vesicales (Calibre en escala Charrière / French: $1\text{ Ch} = 0,33\text{ mm}$)</h4><ul><li><strong>Sondas para sondaje temporal / evacuador intermitente (SIN balón):</strong> <strong>Nelaton</strong> (semirrígida o flexible, recta, punta redondeada, <strong>1 sola luz</strong> sin balón; muy usada para vaciado puntual o toma de muestra) y <strong>Robinson</strong> (similar, recta blanda sin balón).</li><li><strong>Sonda permanente estándar (CON balón de autorretención):</strong> <strong>Sonda de Foley</strong> (flexible de látex siliconado o <strong>100 % silicona</strong> para larga duración &gt;3-4 semanas):<ul><li><em>De 2 luces (2 vías):</em> 1 vía para drenar orina a la bolsa + 1 vía con válvula para inflar el balón con <strong>8-10 ml de AGUA DESTILADA ESTÉRIL</strong> (¡jamás inflar con suero fisiológico porque el cloruro sódico cristaliza y obstruye la válvula impidiendo desinflar el balón al retirarla!).</li><li><em>De 3 luces (3 vías):</em> Añade una 3.ª vía de entrada para <strong>lavado o irrigación vesical continua</strong> (típica tras cirugía prostática RTU con hematuria y coágulos).</li></ul></li><li><strong>Sonda de Tiemann (o Couvelaire / Mercier):</strong> Semirrígida con la <strong>punta acodada/curva olivada</strong> (con o sin balón) diseñada específicamente para varones con <strong>hipertrofia prostática o estenosis uretral</strong>.</li><li><strong>Sondas quirúrgicas suprapúbicas (cistostomía):</strong> <strong>Pezzer</strong> (punta en forma de seta/hongo con orificios, 1 luz, inserción quirúrgica) y <strong>Malecot</strong> (punta con 2 o 4 aletas ensanchadas).</li></ul><h4>3. Reglas de Oro del TCAE en el Cuidado del Paciente Sondado (Proyecto ITU-Zero)</h4><ul><li>Mantener siempre el <strong>sistema de drenaje CERRADO</strong> (no desconectar nunca la unión sonda-tubo colector).</li><li>La bolsa colectora debe permanecer colgada en su soporte <strong>SIEMPRE por debajo del nivel de la vejiga</strong> (para impedir el reflujo retrógrado de orina contaminada) y <strong>SIN tocar nunca el suelo</strong>.</li><li>Si hay que trasladar o movilizar al paciente por encima del plano de la vejiga: <strong>pinzar momentáneamente el tubo colector</strong> y despinzar en cuanto vuelva a estar por debajo.</li><li>Vaciar la bolsa por su válvula/grifo inferior con guantes limpios en recipiente individual graduado para cada paciente (sin que el grifo toque el recipiente) cuando alcance <strong>2/3 de su capacidad</strong>, e higiene genital diaria con agua y jabón neutro moviendo suavemente en sentido rotatorio sin traccionar.</li></ul>",
+      "tcaeRole": "Vigilar la permeabilidad de la sonda (que no esté acodada bajo el muslo del paciente), medir diuresis por turno, mantener la bolsa bajo el nivel vesical sin rozar el suelo y recordar que el globo de la sonda Foley se hincha con agua destilada estéril, nunca con suero salino.",
+      "keyTrap": "CUATRO PREGUNTAS REINAS DE URINARIO EN EL SAS: 1) Poliuria (>2.000-2.500 ml/día) vs Polaquiuria (orinar muchas veces poquita cantidad) vs Anuria (<100 ml/día) vs Oliguria (<400-500 ml/día). 2) Coluria = Bilirrubina en orina (color caoba oscuro). 3) Balón de sonda Foley = se infla con AGUA DESTILADA ESTÉRIL (prohibido suero fisiológico porque cristaliza la sal). 4) Sonda acodada para próstata = TIEMANN; sonda recta de 1 vía sin balón para vaciado puntual = NELATON.",
+      "mnemonics": [
+        "Volúmenes diuresis: Anuria < 100 ml | Oliguria < 400-500 ml | Normal 1.000-1.500/2.000 ml | Poliuria > 2.000-2.500 ml.",
+        "Sondas: Nelaton = 1 vía sin balón | Foley = 2 o 3 vías con balón (agua destilada) | Tiemann = Punta curva próstata | Pezzer = Seta quirúrgica."
+      ],
+      "normativeRefs": [
+        "Protocolo Sondaje Vesical e ITU-Zero SAS / SNS"
+      ]
+    },
+    {
+      "id": "T20-EP2",
+      "title": "T20-EP2: Eliminación Intestinal, Escala de Bristol, Enemas (Técnica y Tipos) y Cuidados de Ostomías",
+      "contentHtml": "<h4>1. Alteraciones de las Heces y Escala de Bristol</h4><ul><li><strong>Coloración patológica de las heces (¡Fijo en test!):</strong><ul><li><strong>Melenas:</strong> Heces <strong>negras como el alquitrán, brillantes, pastosas y muy fétidas</strong> por sangre digerida procedente de <strong>hemorragia digestiva ALTA</strong> (por encima del ángulo de Treitz: esófago, estómago, duodeno; nota: el hierro oral o bismuto tiñe de negro verdoso seco sin fetidez típica, llamadas pseudomelenas).</li><li><strong>Rectorragia / Hematoquecia:</strong> Emisión de <strong>sangre roja fresca brillante</strong> por el ano, aislada o mezclada con heces, típica de hemorragia digestiva <strong>BAJA</strong> (colon distal, recto, hemorroides).</li><li><strong>Acolia:</strong> Heces <strong>blancas o color masilla/arcilla</strong> por ausencia de pigmentos biliares (estercobilina) en obstrucción biliar (suele acompañarse de <em>coluria</em> en la orina).</li><li><strong>Esteatorrea:</strong> Heces brillantes, grasientas, espumosas y flotantes por exceso de grasa no absorbida.</li></ul></li><li><strong>Escala de Bristol (7 tipos de consistencia fecal):</strong> <strong>Tipos 1 y 2</strong> = Estreñimiento (Tipo 1: trozos duros separados como nueces); <strong>Tipos 3 y 4</strong> = Heces ideales normales (salchicha lisa y blanda); <strong>Tipos 5, 6 y 7</strong> = Tendencia diarreica a diarrea líquida acuosa total (Tipo 7).</li></ul><h4>2. Administración de Enemas por el TCAE: Tipos y Técnica Paso a Paso</h4><ul><li><strong>1. Enema Evacuador o de Limpieza (estimula el peristaltismo por distensión para vaciar recto/sigma):</strong><ul><li><em>Volumen adulto:</em> <strong>500 a 1.500 ml</strong> de agua templada jabonosa/salina (o microenemas comerciales hipertónicos tipo <em>Casen®</em> de <strong>125-250 ml</strong>).</li><li><em>Temperatura de la solución:</em> <strong>37 °C - 40 °C</strong> (corporal/templada).</li><li><em>Posición obligatoria del paciente (¡Pregunta fija!):</em> <strong>Posición de SIMS IZQUIERDA</strong> (decúbito lateral izquierdo con pierna izquierda extendida y pierna derecha flexionada hacia el pecho), porque anatómicamente el colon descendente y el sigma están en el lado izquierdo y la gravedad favorece la entrada del líquido.</li><li><em>Altura del irrigador:</em> A unos <strong>35 - 45 cm (máximo 50 cm) por encima del nivel del ano</strong> para que entre suave sin espasmo; lubricar la sonda rectal e introducir unos <strong>7 - 10 cm</strong> en el adulto dirigiendo hacia el ombligo; si refiere cólico brusco, pinzar unos segundos o bajar el irrigador; pedir que retenga <strong>5 - 10 minutos</strong> antes de evacuar.</li></ul></li><li><strong>2. Enemas de Retención (el paciente debe retenerlos al menos 20-30 minutos o horas sin evacuar de inmediato, volumen pequeño 100-200 ml):</strong><ul><li><strong>Enema Oleoso / Emoliente (aceite de oliva o mineral a 37 °C, 120-180 ml):</strong> Lubrica y ablanda un fecaloma duro (impactación fecal), poniéndose con frecuencia unas horas antes de un enema de limpieza posterior.</li><li><strong>Enema Medicamentoso / Antiséptico / Antiinflamatorio</strong> (ej. mesalazina o corticoides en colitis ulcerosa; o resinas/lactulosa en encefalopatía hepática).</li><li><strong>Enema Carminativo (ej. Lavativa de Harris o mezcla 1-2-3):</strong> Para expulsar <strong>gases</strong> y aliviar distensión abdominal/meteorismo.</li><li><strong>Enema Opaco (Sulfato de Bario):</strong> Fines diagnósticos radiológicos para visualizar el colon por rayos X.</li><li><em>Goteo de Murphy (Proctoclisis):</em> Infusión rectal gota a gota continua de suero/medicación.</li></ul></li></ul><h4>3. Cuidados de las Ostomías de Eliminación</h4><ul><li><strong>Consistencia del efluente según altura anatómica (¡Relación clave!):</strong><ul><li><strong>Ileostomía (íleon terminal, fosa ilíaca derecha):</strong> Heces <strong>líquidas o semilíquidas continuas y muy irritantes/corrosivas para la piel periestomal</strong> por su riqueza en enzimas proteolíticas digestivas -> requiere <strong>bolsa ABIERTA vaciable de 1 o 2 piezas con filtro</strong> y ajuste exacto del disco al diámetro del estoma (dejando solo 1-2 mm de margen, nunca holgado).</li><li><strong>Colostomía transversa:</strong> Heces semilíquidas o pastosas.</li><li><strong>Colostomía sigmoidea / descendente (fosa ilíaca izquierda, la más frecuente):</strong> Heces <strong>formadas/sólidas</strong> similares a las normales y menos irritantes -> usa habitualmente <strong>bolsa CERRADA</strong> (que se cambia cuando está entre la mitad y 2/3 llena).</li><li><strong>Urostomía (conducto ileal de Bricker):</strong> Drena orina continua -> requiere <strong>bolsa con válvula/grifo antirreflujo</strong> inferior conectable a bolsa de cama nocturna.</li></ul></li><li><strong>Cuidado del estoma:</strong> Mucosa normal = <strong>rojo/rosado brillante húmedo</strong> (como mucosa oral; si se pone negro/violáceo indica necrosis/isquemia y hay que avisar urgente a Enfermería/Cirugía). Lavar con <strong>agua tibia y jabón neutro</strong> con esponja suave (es normal un leve sangrado capilar al roce porque no tiene epidermis pero tampoco duele al no tener terminaciones nerviosas), secar a toques sin frotar (nunca secador de aire caliente), medir diámetro (que se reduce las primeras semanas postoperatorias) y despegar el adhesivo de <strong>arriba hacia abajo</strong> sujetando la piel y pegarlo de <strong>abajo hacia arriba</strong>.</li></ul>",
+      "tcaeRole": "Durante el cambio de dispositivo de ostomía, el TCAE observa el color del estoma (rosado brillante = sano; pálido/oscuro/negro = isquemia urgente) y la piel periestomal, recortando el disco exactamente a la medida del estoma en ileostomías para que las enzimas digestivas no quemen la piel.",
+      "keyTrap": "TRES CLÁSICOS DE DIGESTIVO EN EL SAS: 1) Melenas (negras alquitranadas fétidas = hemorragia digestiva ALTA) vs Rectorragia (roja fresca = BAJA) vs Acolia (blancas = obstrucción biliar, va con coluria). 2) Posición para poner un enema = SIMS IZQUIERDA, líquido a 37-40 ºC e irrigador a 35-45 cm sobre el ano. 3) El efluente MÁS corrosivo para la piel periestomal es el de la ILEOSTOMÍA (líquido rico en enzimas -> bolsa abierta vaciable), mientras que la colostomía sigmoidea da heces formadas (bolsa cerrada).",
+      "mnemonics": [
+        "Colores heces: Melenas = Negras (HDA) | Rectorragia = Roja (HDB) | Acolia = Blancas (sin bilis, con Coluria en orina).",
+        "Enema limpieza: Posición SIMS IZQUIERDA · Agua 37-40 ºC · Irrigador 35-45 cm altura · Sonda 7-10 cm.",
+        "Estoma: Despegar de ARRIBA a ABAJO · Pegar de ABAJO a ARRIBA."
+      ],
+      "normativeRefs": [
+        "Guía Buenas Prácticas Ostomías PiCuida SSPA"
+      ]
+    },
+    {
+      "id": "T20-EP3",
+      "title": "T20-EP3: Balance Hídrico: Cálculo Exacto de Entradas, Salidas, Agua Endógena y Pérdidas Insensibles",
+      "contentHtml": "<p>El <strong>Balance Hídrico (BH)</strong> es la diferencia matemática entre el total de líquidos ingresados (<strong>Entradas</strong>) y el total de líquidos eliminados (<strong>Salidas</strong>) en un periodo determinado (por turno o en 24 horas): $\\text{BH} = \\text{Entradas} - \\text{Salidas}$.</p><ul><li><strong>Balance Neutro / Equilibrado ($\\approx 0$):</strong> Entradas = Salidas (situación fisiológica normal, ~2.300 - 2.600 ml/24 h).</li><li><strong>Balance POSITIVO ($\\text{Entradas} &gt; \\text{Salidas}$):</strong> El paciente retiene líquidos (ej. edemas, insuficiencia cardíaca/renal o rehidratación intencionada).</li><li><strong>Balance NEGATIVO ($\\text{Salidas} &gt; \\text{Entradas}$):</strong> El paciente pierde más líquido del que ingresa (ej. deshidratación, diarrea profusa, hemorragia o tratamiento diurético intensivo para eliminar edemas).</li></ul><h4>1. Partidas que Suman en ENTRADAS (Ingresos en 24 h)</h4><ol><li><strong>Ingesta oral de líquidos</strong> (agua, leche, zumos, caldos, infusiones) + <strong>Nutrición enteral (SNG/PEG)</strong>.</li><li><strong>Agua contenida en los alimentos sólidos</strong> (~700 - 1.000 ml/día en dieta normal completa).</li><li><strong>Vía parenteral</strong> (sueroterapia IV, medicación diluida, nutrición parenteral, hemoderivados/transfusiones).</li><li><strong>AGUA ENDÓGENA o Metabólica (¡Cuidado en los problemas numéricos!):</strong> Agua producida internamente por la oxidación celular de los nutrientes: valor estándar fijo de <strong>300 ml / 24 horas</strong> (aprox. 250-350 ml/día, o ~12,5 ml/hora).</li></ol><h4>2. Partidas que Suman en SALIDAS (Egresos en 24 h)</h4><ol><li><strong>Diuresis</strong> (orina medida: ~1.200 - 1.500 ml/24 h).</li><li><strong>Heces</strong> (en deposición normal formada: ~<strong>100 - 200 ml / 24 h</strong>; si hay diarrea líquida se mide/pesa todo el volumen).</li><li><strong>PÉRDIDAS INSENSIBLES (Perspiración cutánea sin sudor visible + vapor de agua por respiración pulmonar):</strong> Valor basal estándar en adulto de <strong>800 - 900 ml / 24 horas</strong> (~400-500 ml piel + ~400 ml pulmón; o fórmula rápida clínica: <strong>$0,5\\text{ ml} \\times \\text{kg de peso} \\times \\text{horas}$</strong>, es decir, en 70 kg $\\times 24\\text{ h} \\times 0,5 = 840\\text{ ml/24 h}$).</li><li><strong>Pérdidas Extraordinarias o Patológicas:</strong><ul><li><strong>Vómitos, aspiración nasogástrica, drenajes quirúrgicos</strong> (Redón, Kehr, Pleur-evac) y ostomías/hemorragias.</li><li><strong>Fiebre:</strong> Aumenta las pérdidas en aprox. <strong>100 - 150 ml/24 h por cada 1 °C que supere los 37 °C</strong> de forma mantenida (o ~6 ml/hora por cada grado &gt;37 °C).</li><li><strong>Taquipnea:</strong> Aumenta pérdidas respiratorias (~100 ml/24 h por cada 5 rpm por encima de 20 rpm).</li><li><strong>Sudoración profusa / Diaforesis:</strong> Leve-moderada (+300-500 ml/día) a intensa empapando pijama/sábanas (+1.000 ml/día).</li></ul></li></ol><p><em>Nota sobre irrigación vesical continua (sonda Foley 3 vías):</em> Si se infunden 3.000 ml de suero lavador a la vejiga y salen en la bolsa 3.800 ml totales, la <strong>diuresis real neta</strong> del paciente es solo la diferencia ($3.800 - 3.000 = 800\\text{ ml}$); o bien se suman los 3.000 en entradas y los 3.800 en salidas dando exactamente el mismo balance neto.</p>",
+      "tcaeRole": "El TCAE registra rigurosamente vasos/jarras ingeridos y mide en probetas graduadas individuales diuresis, vómitos y drenajes antes de vaciarlos al cierre de cada turno (mañana, tarde y noche) para que Enfermería cierre el balance acumulado de 24 horas.",
+      "keyTrap": "PROBLEMA NUMÉRICO CLÁSICO EN EXAMEN SAS: No confundir AGUA ENDÓGENA (va en ENTRADAS: ~300 ml/24 h) con PÉRDIDAS INSENSIBLES (van en SALIDAS: ~800-900 ml/24 h o 0,5 ml/kg/h). Si olvidas meter el agua endógena o la restas en lugar de sumarla, fallas el cálculo.",
+      "mnemonics": [
+        "Balance Hídrico = ENTRADAS (Oral + Sueros + Agua Endógena 300 ml) MENOS SALIDAS (Orina + Heces 100-200 + Drenajes/Vómitos + Pérdidas Insensibles 800-900 ml + Fiebre).",
+        "Fórmula Pérdidas Insensibles horarias = 0,5 ml x Peso (kg) x N.º horas."
+      ],
+      "normativeRefs": [
+        "Manual Procedimientos Balance Hidrosalino SAS"
+      ]
+    }
+  ],
+  "expressSummary": [
+    "Diuresis adulto: Normal 1.000-2.000 ml/24 h | Poliuria >2.000-2.500 ml | Oliguria <400-500 ml | Anuria <100 ml. Polaquiuria = muchas micciones de poca cantidad. Coluria = orina color caoba por bilirrubina.",
+    "Sondas vesicales: Nelaton/Robinson (rectas sin balón, sondaje intermitente), Foley (permanente 2 o 3 vías; balón inflado con AGUA DESTILADA ESTÉRIL, nunca suero salino; 3.ª vía para lavado continuo), Tiemann (punta acodada para próstata), Pezzer/Malecot (suprapúbicas quirúrgicas). Sistema siempre cerrado y bolsa bajo el nivel de la vejiga sin tocar el suelo.",
+    "Heces: Melenas (negras alquitranadas fétidas = HDA), Rectorragia (roja fresca = HDB), Acolia (blancas por falta de bilis). Escala Bristol: 1-2 estreñimiento, 3-4 normal, 5-7 diarrea.",
+    "Enemas: Posición SIMS IZQUIERDA, solución a 37-40 ºC, irrigador a 35-45 cm de altura, sonda rectal 7-10 cm. Limpieza (500-1.500 ml, retener 5-10 min) vs Retención (oleoso para fecaloma, medicamentoso, carminativo Harris para gases, opaco bario).",
+    "Ostomías: Ileostomía (efluente líquido rico en enzimas muy irritante para la piel -> bolsa abierta vaciable) vs Colostomía sigmoidea (heces formadas -> bolsa cerrada). Estoma sano = rojo/rosado brillante. Despegar de arriba abajo y pegar de abajo arriba.",
+    "Balance Hídrico = Entradas - Salidas. Agua endógena = ENTRADA (~300 ml/24 h). Pérdidas insensibles (piel + pulmón) = SALIDA (~800-900 ml/24 h o 0,5 ml/kg/h)."
+  ],
+  "examRadar": [
+    {
+      "questionPattern": "Líquido de inflado del balón de la sonda Foley y tipos de sondas (Tiemann / Nelaton / Pezzer)",
+      "whatTribunalAsks": "¿Con qué solución debe inflarse el balón de autorretención de una sonda vesical de Foley y qué sonda se emplea en hipertrofia prostática?",
+      "classicTrap": "Marcar 'Con 10 ml de suero fisiológico estéril al 0,9 %' o elegir Nelaton para sondaje permanente.",
+      "goldenAnswer": "El balón de la sonda Foley se infla siempre con agua destilada/bidestilada estéril (el suero fisiológico cristaliza sales de sodio y bloquea el desinflado). Para hipertrofia prostática se usa la sonda de punta acodada Tiemann.",
+      "frequencyTag": "Pregunta fija en oposiciones TCAE"
+    },
+    {
+      "questionPattern": "Cálculo numérico de Balance Hídrico con Agua Endógena y Pérdidas Insensibles",
+      "whatTribunalAsks": "Calcular el balance hídrico de 24 h de un paciente sabiendo ingesta, sueros, diuresis, drenaje, agua endógena y pérdidas insensibles.",
+      "classicTrap": "Meter los 300 ml de agua endógena en el bloque de salidas o invertir el signo de balance positivo/negativo.",
+      "goldenAnswer": "El agua endógena (~300 ml/24 h) suma en ENTRADAS, mientras que las pérdidas insensibles (~800-900 ml/24 h o 0,5 ml/kg/h) suman en SALIDAS. Si Entradas > Salidas el balance es POSITIVO (retención).",
+      "frequencyTag": "Cae con mucha frecuencia en casos prácticos SAS"
+    },
+    {
+      "questionPattern": "Posición anatómica y parámetros para administrar un enema de limpieza",
+      "whatTribunalAsks": "¿En qué posición debe colocarse al paciente para la administración de un enema evacuador y a qué altura se sitúa el irrigador?",
+      "classicTrap": "Contestar 'Sims derecha', 'Decúbito supino' o 'Irrigador a 120 cm de altura'.",
+      "goldenAnswer": "Posición de Sims izquierda (decúbito lateral izquierdo semiprono con pierna derecha flexionada), solución a 37-40 ºC e irrigador a 35-45 cm sobre el nivel del ano.",
+      "frequencyTag": "Frecuencia altísima"
+    }
+  ],
+  "comparisonTables": [
+    {
+      "title": "Catálogo Rápido de Sondas Vesicales para Examen SAS",
+      "headers": [
+        "Sonda Vesical",
+        "Luces / Balón",
+        "Punta y Material",
+        "Indicación Típica en Pregunta de Test"
+      ],
+      "rows": [
+        [
+          "Nelaton / Robinson",
+          "1 luz · SIN balón",
+          "Recta redondeada",
+          "Sondaje evacuador temporal / intermitente o recogida puntual"
+        ],
+        [
+          "Foley (2 vías)",
+          "2 luces · CON balón",
+          "Recta flexible (látex o silicona)",
+          "Sondaje vesical permanente estándar (inflar con agua destilada)"
+        ],
+        [
+          "Foley (3 vías)",
+          "3 luces · CON balón",
+          "Recta con vía extra de irrigación",
+          "Lavado o irrigación vesical continua (hematuria / post-RTU próstata)"
+        ],
+        [
+          "Tiemann",
+          "1-3 luces",
+          "Semirrígida con punta ACODADA / curva",
+          "Varones con hipertrofia benigna de próstata o uretra estrecha"
+        ],
+        [
+          "Pezzer / Malecot",
+          "1 luz · Autorretención mecánica",
+          "Punta en SETA (Pezzer) o ALETAS (Malecot)",
+          "Drenaje vesical suprapúbico quirúrgico (cistostomía)"
+        ]
+      ]
+    },
+    {
+      "title": "Esquema Contable del Balance Hídrico de 24 Horas",
+      "headers": [
+        "ENTRADAS (+ Ingresos)",
+        "Valor / Ejemplo",
+        "SALIDAS (- Egresos)",
+        "Valor / Ejemplo"
+      ],
+      "rows": [
+        [
+          "Líquidos orales + SNG/PEG",
+          "Agua, leche, zumos, batidos",
+          "Diuresis (orina)",
+          "Normal: 1.000 - 2.000 ml/24 h"
+        ],
+        [
+          "Agua de alimentos sólidos",
+          "~700 - 1.000 ml/día",
+          "Heces normales",
+          "~100 - 200 ml/24 h (si diarrea: medir total)"
+        ],
+        [
+          "Sueroterapia / Medicación IV / Sangre",
+          "Volumen exacto perfundido",
+          "Pérdidas Insensibles (piel + pulmón)",
+          "~800 - 900 ml/24 h (0,5 ml x kg x 24 h)"
+        ],
+        [
+          "AGUA ENDÓGENA (metabólica)",
+          "+300 ml / 24 h (fijo)",
+          "Extraordinarias: Vómitos, SNG, Drenajes, Fiebre",
+          "Medido + Fiebre (~150 ml/día por cada ºC >37 ºC)"
+        ]
+      ]
+    }
+  ],
+  "mindMap": {
+    "id": "mm-t20",
+    "label": "Tema 20: Eliminación Urinaria, Intestinal y Balance Hídrico",
+    "detail": "Sondas · Enemas · Ostomías · Cálculo BH",
+    "children": [
+      {
+        "id": "mm-t20-1",
+        "label": "Urinario y Sondas",
+        "detail": "Anuria <100 · Oliguria <400-500 · Foley (agua destilada, bolsa abajo) · Tiemann (próstata)"
+      },
+      {
+        "id": "mm-t20-2",
+        "label": "Intestinal, Enemas y Ostomías",
+        "detail": "Melenas (HDA) vs Rectorragia · Enema: Sims izq. 35-45 cm · Ileostomía (corrosiva, bolsa abierta)"
+      },
+      {
+        "id": "mm-t20-3",
+        "label": "Balance Hídrico",
+        "detail": "Entradas (+Agua endógena 300 ml) - Salidas (Orina + Heces + Insensibles 0,5 ml/kg/h + Drenajes)"
+      }
+    ]
+  },
+  "visualThinkingType": "balance_hidrico_sondas"
+}

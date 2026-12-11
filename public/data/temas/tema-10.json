@@ -1,0 +1,139 @@
+{
+  "id": 10,
+  "code": "T10",
+  "title": "Tecnologías de la Información y Comunicaciones en el SAS, ciberseguridad y Código de Conducta TIC",
+  "block": "comun",
+  "version": "1.1.0",
+  "lastReviewed": "2026-12-10",
+  "status": "validado",
+  "sources": [
+    "Esquema Nacional de Seguridad — ENS (Real Decreto 311/2022, de 3 de mayo)",
+    "Política de Seguridad de la Información y Código de Conducta en el uso de las TIC para profesionales del Servicio Andaluz de Salud / Junta de Andalucía (Agencia Digital de Andalucía / CGESIC SAS)",
+    "Estrategia de Salud Digital de Andalucía (Salud Responde, ClicSalud+, AviSAS, DMSAS)"
+  ],
+  "objectives": [
+    "Identificar los principales sistemas y canales TIC corporativos del SAS (Red Corporativa Junta/RCJA, Diraya, ClicSalud+, App Salud Andalucía / Salud Responde, Correo corporativo DMSAS y Gestión de incidencias CGESIC).",
+    "Dominar las 5 dimensiones de la seguridad de la información del Esquema Nacional de Seguridad —RD 311/2022— (Disponibilidad, Autenticidad, Integridad, Confidencialidad y Trazabilidad: regla 'DAICT') y las amenazas frecuentes (phishing, ransomware, ingeniería social).",
+    "Aplicar las normas obligatorias del Código de Conducta TIC para profesionales del SSPA (uso profesional de equipos, bloqueo de sesión, contraseñas robustas intransferibles, prohibición de mensajería no corporativa para datos clínicos y puesto de trabajo despejado)."
+  ],
+  "sections": [
+    {
+      "id": "T10-EP1",
+      "title": "T10-EP1: Estrategia Digital, Canales Ciudadanos y Sistemas Corporativos TIC en el SAS",
+      "contentHtml": "<p>La transformación digital del SSPA se apoya en la infraestructura de la <strong>Red Corporativa de Telecomunicaciones de la Junta de Andalucía (RCJA)</strong>, coordinada técnicamente con la Agencia Digital de Andalucía (ADA) y la Subdirección TIC / <strong>Centro de Gestión de Servicios TIC del SAS (CGESIC</strong>, punto único de soporte técnico ante incidencias informáticas de los profesionales).</p><h4>1. Sistemas Corporativos Internos y Canales Digitales Ciudadanos</h4><ul><li><strong>Sistemas clínico-asistenciales y de gestión:</strong><ul><li><strong>Diraya:</strong> Sistema integrado de información sanitaria y gestión de la Historia Digital de Salud Única (con módulos como BDU, Citación, Estación Clínica, Estación de Cuidados/Azahar, Receta XXI, MPA de Laboratorio y PDI de Imagen Médica Digital).</li><li><strong>GERHONTE:</strong> Sistema corporativo de gestión de recursos humanos del SAS (turnos, planillas, nóminas, permisos). <strong>VEC (Ventanilla Electrónica de Profesionales):</strong> Procesos selectivos OEP, Bolsa y méritos. <strong>SIGLO:</strong> Sistema Integral de Gestión Logística (pedidos de almacén, fungibles y compras en planta).</li><li><strong>DMSAS:</strong> Dominio único corporativo de directorio activo del SAS (usuario personal e intransferible para inicio de sesión, correo corporativo `@sspa.juntadeandalucia.es` y acceso a aplicaciones).</li></ul></li><li><strong>Canales Digitales para la Ciudadanía Andaluza:</strong><ul><li><strong>ClicSalud+:</strong> Portal web de acceso seguro (con certificado digital, Cl@ve, DNIe o datos personales reforzados con OTP móvil) donde el ciudadano consulta informes clínicos, analíticas, pruebas de imagen, medicación activa de Receta XXI, calendario vacunal, Voluntad Vital Anticipada y gestiona citas o libre elección de médico.</li><li><strong>App «Salud Andalucía» y Salud Responde:</strong> Aplicación móvil corporativa unificada de notificaciones (<strong>AviSAS</strong>), gestión de citas de Atención Primaria, mensajería y canal multicanal 24 h.</li></ul></li></ul>",
+      "tcaeRole": "En su rutina diaria en planta o centro de salud, el TCAE interactúa con su credencial DMSAS personal para registrar constantes/cuidados en Diraya, consultar su turno en GERHONTE, realizar o recepcionar pedidos de material sanitario fungible en SIGLO y abrir tickets técnicos al CGESIC.",
+      "keyTrap": "NO MEZCLES ACRÓNIMOS CORPORATIVOS DEL SAS EN EL TEST: Historia clínica = DIRAYA | Recursos Humanos, turnos y nóminas = GERHONTE | Logística, pedidos de almacén y compras = SIGLO | Procesos selectivos OEP/méritos = VEC | Portal ciudadano = ClicSalud+.",
+      "mnemonics": [
+        "Sistemas SAS: DIRAYA (Clínica) · GERHONTE (RRHH y Turnos) · SIGLO (Logística y Almacén) · VEC (Oposiciones/Méritos) · CGESIC (Soporte informático)."
+      ],
+      "normativeRefs": [
+        "Estrategia de Salud Digital de Andalucía / Decreto 189/2026 (D.G. Salud Digital)"
+      ]
+    },
+    {
+      "id": "T10-EP2",
+      "title": "T10-EP2: Ciberseguridad Sanitaria y Esquema Nacional de Seguridad (ENS — RD 311/2022)",
+      "contentHtml": "<p>Los sistemas sanitarios del SAS son infraestructuras críticas sujetas al <strong>Esquema Nacional de Seguridad (ENS, Real Decreto 311/2022, de 3 de mayo)</strong> y vigiladas en coordinación con el <strong>CCN-CERT</strong> y AndalucíaCERT (SOC de la Junta de Andalucía).</p><h4>1. Las 5 Dimensiones de la Seguridad de la Información en el ENS (¡Pregunta clásica!)</h4><ol><li><strong>Confidencialidad (C):</strong> Garantía de que la información no se pone a disposición ni se revela a individuos, entidades o procesos no autorizados.</li><li><strong>Integridad (I):</strong> Garantía de que los datos clínicos no han sido alterados, manipulados o destruidos de manera no autorizada.</li><li><strong>Disponibilidad (D):</strong> Garantía de que los sistemas autorizados funcionan y los datos están accesibles cuando el profesional sanitario los necesita (vital en Urgencias/UCI).</li><li><strong>Autenticidad (A):</strong> Garantía de que una entidad o usuario es realmente quien dice ser (autenticación robusta / doble factor / tarjeta profesional).</li><li><strong>Trazabilidad (T):</strong> Garantía de que en todo momento se puede determinar <strong>quién hizo qué, sobre qué historia clínica y en qué instante exacto</strong> (registro de auditoría o <em>logs</em> inalterables en Diraya).</li></ol><p>El ENS clasifica los sistemas en tres categorías de seguridad según el impacto de un incidente: <strong>BÁSICA, MEDIA y ALTA</strong> (los sistemas centrales de historia clínica del SAS requieren medidas reforzadas por manejar categorías especiales de salud).</p><h4>2. Principales Ciberamenazas en Centros Asistenciales</h4><ul><li><strong><em>Phishing</em> (correo), <em>Smishing</em> (SMS) y <em>Vishing</em> (llamada telefónica):</strong> Técnicas de <strong>ingeniería social</strong> que suplantan a soporte informático, bancos o ministerios para engañar al trabajador y robar sus credenciales DMSAS o hacerle pulsar un enlace malicioso.</li><li><strong><em>Ransomware</em> (secuestro de datos):</strong> Código malicioso (<em>malware</em>) que cifra los equipos y servidores hospitalarios pidiendo un rescate económico e interrumpiendo la asistencia. <em>Actuación inmediata ante sospecha:</em> <strong>desconectar el equipo de la red (cable Ethernet / Wi-Fi) sin apagarlo bruscamente si así lo indica seguridad para no perder evidencias en RAM, y avisar de inmediato al CGESIC / Seguridad TIC</strong>.</li></ul>",
+      "keyTrap": "PREGUNTA TÍPICA DEL ENS (RD 311/2022): La vieja tríada 'CID' (Confidencialidad, Integridad, Disponibilidad) se amplía en el Esquema Nacional de Seguridad español a 5 DIMENSIONES añadiendo AUTENTICIDAD y TRAZABILIDAD (regla 'DAICT'). Y las 3 categorías de sistemas en el ENS son BÁSICA, MEDIA y ALTA.",
+      "mnemonics": [
+        "5 Dimensiones ENS (RD 311/2022) = 'D-A-I-C-T': Disponibilidad, Autenticidad, Integridad, Confidencialidad y Trazabilidad."
+      ],
+      "normativeRefs": [
+        "Real Decreto 311/2022, de 3 de mayo (Esquema Nacional de Seguridad)"
+      ]
+    },
+    {
+      "id": "T10-EP3",
+      "title": "T10-EP3: Código de Conducta en el Uso de las TIC para Profesionales del SSPA",
+      "contentHtml": "<p>El <strong>Código de Conducta TIC del SAS / Junta de Andalucía</strong> establece obligaciones de obligado cumplimiento para todo el personal (su vulneración acarrea responsabilidad disciplinaria conforme al Estatuto Marco):</p><ul><li><strong>Uso exclusivamente profesional:</strong> Los ordenadores, tablets, correo electrónico corporativo e internet del centro están destinados al desempeño asistencial, docente o investigador; no existe expectativa de privacidad absoluta frente a auditorías legítimas de seguridad corporativa.</li><li><strong>Credenciales personales e intransferibles:</strong> Queda <strong>terminantemente prohibido compartir usuario y contraseña</strong> con compañeros (o trabajar en Diraya con la sesión abierta de otro profesional: todo acceso queda grabado en la trazabilidad a nombre del titular de la sesión) ni apuntar contraseñas en <em>post-its</em> pegados al monitor.</li><li><strong>Política de «Escritorio Limpio y Pantalla Bloqueada»:</strong> Bloquear siempre la estación de trabajo (ej. `Windows + L` o retirar tarjeta criptográfica) cada vez que el profesional se ausente del puesto, aunque sea un minuto, y destruir documentación clínica en papel mediante <strong>destructora de papel o contenedores confidenciales cerrados</strong> (nunca tirarla entera a la papelera común Grupo I).</li><li><strong>Soportes externos y mensajería instantánea (¡Muy preguntado!):</strong><ul><li>Prohibido conectar memorias USB personales (<em>pendrives</em>) no autorizadas/cifradas o instalar software sin autorización del CGESIC.</li><li><strong>Prohibido enviar fotos de lesiones, etiquetas identificativas de pacientes o informes clínicos por aplicaciones de mensajería no corporativas (ej. grupos de WhatsApp o Telegram personales)</strong> o subirlos a nubes públicas personales no homologadas, ya que vulnera el RGPD y el ENS.</li></ul></li><li><strong>Uso del correo corporativo:</strong> No abrir adjuntos sospechosos (`.exe`, `.zip` con macros), usar copia oculta (`CCO`) cuando se envíe un correo a múltiples destinatarios externos cuyos correos personales no deban verse entre sí y no reenviar automáticamente el correo del SAS a cuentas privadas (Gmail, Outlook personal).</li></ul>",
+      "tcaeRole": "Nunca tomar fotografías con el móvil personal a heridas, úlceras o pantallas de Diraya para mandarlas por WhatsApp a compañeros, cerrar o bloquear siempre la sesión al salir del control de enfermería y depositar las hojas de turno con datos de pacientes en el contenedor de destrucción confidencial.",
+      "keyTrap": "TRAMPA DE CASO PRÁCTICO TIC EN EL SAS: 'Un compañero te pide tu sesión abierta de Diraya un segundo para mirar una analítica urgente' o 'mandas foto de una UPP con la pegatina del paciente por el grupo de WhatsApp de la planta' -> AMBAS son infracciones graves/muy graves del Código de Conducta TIC, del RGPD y del Estatuto Marco.",
+      "mnemonics": [
+        "Reglas Código TIC SAS: Credencial intransferible + Bloqueo al levantarse (`Win+L`) + Cero WhatsApp/USB personal con datos clínicos + Papel clínico a destructora confidencial."
+      ],
+      "normativeRefs": [
+        "Código de Conducta TIC del SAS / Política de Seguridad TIC Junta de Andalucía"
+      ]
+    }
+  ],
+  "expressSummary": [
+    "Sistemas corporativos SAS: Diraya (historia clínica digital), GERHONTE (recursos humanos, turnos y nóminas), SIGLO (logística, almacén y compras), VEC (oposiciones y méritos), DMSAS (credencial única corporativa), CGESIC (soporte informático). Ciudadanía: ClicSalud+ y App Salud Andalucía.",
+    "Esquema Nacional de Seguridad (ENS — RD 311/2022): 5 dimensiones de seguridad -> Disponibilidad, Autenticidad, Integridad, Confidencialidad y Trazabilidad ('DAICT'). 3 categorías de sistemas: Básica, Media y Alta.",
+    "Amenazas frecuentes: Phishing/Smishing/Vishing (ingeniería social para robar contraseñas) y Ransomware (cifrado/secuestro de datos -> desconectar red de inmediato y avisar a CGESIC).",
+    "Código de Conducta TIC SSPA: Contraseñas personales e intransferibles (toda acción queda registrada por trazabilidad), bloqueo de pantalla al ausentarse, prohibición de USB personales o instalación de software no autorizado, prohibición absoluta de compartir fotos/datos de pacientes por WhatsApp o nubes personales, y destrucción confidencial del papel clínico."
+  ],
+  "examRadar": [
+    {
+      "questionPattern": "Las 5 dimensiones del Esquema Nacional de Seguridad (RD 311/2022) y sistemas SAS",
+      "whatTribunalAsks": "¿Cuáles son las cinco dimensiones de la seguridad de la información recogidas en el Esquema Nacional de Seguridad y qué sistema gestiona la logística/almacén frente a RRHH en el SAS?",
+      "classicTrap": "Citar solo 3 dimensiones olvidando Autenticidad y Trazabilidad, o confundir SIGLO con GERHONTE.",
+      "goldenAnswer": "Las 5 dimensiones del ENS son Confidencialidad, Integridad, Disponibilidad, Autenticidad y Trazabilidad (DAICT). En el SAS: GERHONTE gestiona RRHH/turnos y SIGLO gestiona logística/compras/almacenes.",
+      "frequencyTag": "Tema nuevo BOJA 2024 de alta probabilidad"
+    },
+    {
+      "questionPattern": "Buenas prácticas del Código de Conducta TIC en puestos asistenciales",
+      "whatTribunalAsks": "Identificar qué conducta vulnera el Código de Conducta TIC del SAS.",
+      "classicTrap": "Dar por válido el uso de grupos privados de WhatsApp entre sanitarios para enviar fotos de evolución con datos del paciente o dejar la sesión abierta para agilizar el cambio de turno.",
+      "goldenAnswer": "Las credenciales son estrictamente personales e intransferibles, debe bloquearse el equipo al ausentarse y está prohibido transmitir datos identificativos de salud por mensajería o nubes no corporativas.",
+      "frequencyTag": "Frecuencia alta"
+    }
+  ],
+  "comparisonTables": [
+    {
+      "title": "Mapa de Aplicaciones Corporativas del Servicio Andaluz de Salud",
+      "headers": [
+        "Acrónimo / Plataforma",
+        "Ámbito y Función Exacta en el SAS"
+      ],
+      "rows": [
+        [
+          "DIRAYA",
+          "Sistema integrado de Historia Digital de Salud Única (BDU, Citación, Cuidados Azahar, Receta XXI)"
+        ],
+        [
+          "GERHONTE",
+          "Gestión de Recursos Humanos (turnos, planillas, permisos, ausencias y nóminas)"
+        ],
+        [
+          "SIGLO",
+          "Sistema Integral de Gestión Logística (catálogo de productos, pedidos de planta, almacenes y facturación)"
+        ],
+        [
+          "VEC",
+          "Ventanilla Electrónica de Profesionales (inscripción OEP, subida y autobaremo de méritos)"
+        ],
+        [
+          "ClicSalud+ / App Salud Andalucía",
+          "Portal web y app ciudadana de acceso a informes, analíticas, vacunas, citas y AviSAS"
+        ],
+        [
+          "CGESIC",
+          "Centro de Gestión de Servicios TIC del SAS (atención y resolución de incidencias informáticas)"
+        ]
+      ]
+    }
+  ],
+  "mindMap": {
+    "id": "mm-t10",
+    "label": "Tema 10: TIC en el SAS, Ciberseguridad y Código de Conducta",
+    "detail": "ENS RD 311/2022 · Aplicaciones SAS · Higiene Digital",
+    "children": [
+      {
+        "id": "mm-t10-1",
+        "label": "Sistemas SAS",
+        "detail": "Diraya (Clínica) · GERHONTE (RRHH) · SIGLO (Logística) · VEC (OEP) · ClicSalud+"
+      },
+      {
+        "id": "mm-t10-2",
+        "label": "ENS (RD 311/2022) y Amenazas",
+        "detail": "5 dimensiones DAICT · Básica/Media/Alta · Phishing y Ransomware (desconectar red)"
+      },
+      {
+        "id": "mm-t10-3",
+        "label": "Código Conducta TIC",
+        "detail": "Clave intransferible · Bloqueo pantalla · Cero WhatsApp/USB personal · CCO y destructora"
+      }
+    ]
+  },
+  "visualThinkingType": "tic_ciberseguridad_sas"
+}

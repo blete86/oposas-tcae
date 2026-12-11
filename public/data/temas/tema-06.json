@@ -1,0 +1,161 @@
+{
+  "id": 6,
+  "code": "T06",
+  "title": "Ley 31/1995 de Prevención de Riesgos Laborales y organización de la prevención en centros del SAS",
+  "block": "comun",
+  "version": "1.1.0",
+  "lastReviewed": "2026-12-10",
+  "status": "validado",
+  "sources": [
+    "Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales (BOE núm. 269, texto consolidado)",
+    "Real Decreto 39/1997, de 17 de enero, Reglamento de los Servicios de Prevención",
+    "Orden de 11 de marzo de 2004, conjunta de las Consejerías de Empleo y Salud, por la que se crean las Unidades de Prevención en los Centros Asistenciales del Servicio Andaluz de Salud (y Plan de Prevención y Atención frente a Agresiones del SSPA)"
+  ],
+  "objectives": [
+    "Dominar las definiciones legales exactas del Art. 4 de la Ley 31/1995, los 9 principios de la acción preventiva del Art. 15 y los derechos/obligaciones de trabajadores y Administración (Arts. 14 a 29, incluida vigilancia de la salud Art. 22 y maternidad Art. 26).",
+    "Memorizar sin fallo la escala numérica de Delegados de Prevención (Art. 35 LPRL) y los requisitos y composición paritaria del Comité de Seguridad y Salud (Art. 38: centros de 50 o más trabajadores, reunión trimestral).",
+    "Conocer al detalle la organización preventiva específica del SAS regulada por la Orden de 11 de marzo de 2004: Niveles 1, 2 y 3 de las Unidades de Prevención (UPRL) y las 4 especialidades preventivas."
+  ],
+  "sections": [
+    {
+      "id": "T06-EP1",
+      "title": "T06-EP1: Conceptos Legales (Art. 4), Principios Preventivos (Art. 15), Vigilancia de la Salud y Obligaciones",
+      "contentHtml": "<p>La <strong>Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales (LPRL</strong>, 7 Capítulos, 54 artículos) desarrolla el mandato del <strong>Artículo 40.2 CE</strong> (velar por la seguridad e higiene en el trabajo) y transpone la Directiva Marco 89/391/CEE, siendo plenamente aplicable a las Administraciones Públicas y al personal estatutario del SAS.</p><h4>1. Definiciones Exactas del Artículo 4 LPRL (¡Literalidad de Test!)</h4><ul><li><strong>Prevención (4.1):</strong> Conjunto de actividades o medidas adoptadas o previstas en todas las fases de actividad de la empresa con el fin de evitar o disminuir los riesgos derivados del trabajo.</li><li><strong>Riesgo laboral (4.2):</strong> Posibilidad de que un trabajador sufra un determinado daño derivado del trabajo. Para calificar un riesgo desde el punto de vista de su gravedad, se valorarán conjuntamente dos variables: la <strong>probabilidad</strong> de que se produzca el daño y la <strong>severidad</strong> del mismo.</li><li><strong>Daños derivados del trabajo (4.3):</strong> Las enfermedades, patologías o lesiones sufridas con motivo u ocasión del trabajo.</li><li><strong>Riesgo laboral grave e inminente (4.4):</strong> Aquel que resulte probable racionalmente que se materialice en un futuro inmediato y pueda suponer un daño grave para la salud de los trabajadores (otorga derecho al trabajador a interrumpir su actividad y, si es necesario, abandonar de inmediato el lugar de trabajo, Art. 21).</li><li><strong>Equipo de Protección Individual — EPI (4.8):</strong> Cualquier equipo destinado a ser llevado o sujetado por el trabajador para que le proteja de uno o varios riesgos, <em>excluyendo expresamente la ropa de trabajo corriente y los uniformes que no estén específicamente destinados a proteger la salud o integridad física</em>.</li></ul><h4>2. Los Principios de la Acción Preventiva (Art. 15 LPRL — ¡Orden Jerárquico!)</h4><p>El empresario/SAS aplicará las medidas con arreglo a estos principios: 1.º <strong>Evitar los riesgos</strong>; 2.º <strong>Evaluar los riesgos que no se puedan evitar</strong>; 3.º <strong>Combatir los riesgos en su origen</strong>; 4.º Adaptar el trabajo a la persona; 5.º Tener en cuenta la evolución de la técnica; 6.º Sustituir lo peligroso por lo que entrañe poco o ningún peligro; 7.º Planificar la prevención; 8.º <strong>Adoptar medidas que antepongan la protección COLECTIVA a la individual (los EPIs son siempre complementarios o última barrera)</strong>; y 9.º Dar las debidas instrucciones a los trabajadores (pudiendo prever incluso distracciones o imprudencias no temerarias del trabajador, Art. 15.4).</p><h4>3. Vigilancia de la Salud (Art. 22), Maternidad (Art. 26) y Obligaciones del Trabajador (Art. 29)</h4><ul><li><strong>Vigilancia de la Salud (Art. 22 LPRL):</strong> Por regla general es <strong>VOLUNTARIA</strong> para el trabajador (requiere su consentimiento), salvo <strong>3 excepciones</strong> (previo informe de representantes de trabajadores): 1) Imprescindible para evaluar efectos de las condiciones de trabajo, 2) Verificar si el estado de salud del trabajador puede constituir un peligro para él mismo, para los demás trabajadores o para otras personas (pacientes), o 3) Cuando así esté establecido en una disposición legal frente a riesgos específicos y actividades de especial peligrosidad. Es siempre confidencial: el empresario/SAS <strong>solo recibe las conclusiones en términos de «APTO / NO APTO / APTO CON ADAPTACIÓN»</strong>, jamás los diagnósticos médicos salvo consentimiento expreso.</li><li><strong>Formación (Art. 19):</strong> Teórica y práctica, suficiente y adecuada, impartida dentro de la jornada de trabajo (o descontando el tiempo invertido) y <strong>su coste nunca recaerá sobre los trabajadores</strong> (Art. 14.5).</li><li><strong>Protección de la maternidad y lactancia (Art. 26):</strong> Orden escalonado obligatorio: 1.º Adaptación de condiciones o tiempo de trabajo (incluida no realización de trabajo nocturno o a turnos cuando resulte necesario) -> 2.º Si no es posible, cambio temporal a puesto o función compatible -> 3.º Si no existe puesto compatible, suspensión por riesgo durante el embarazo o lactancia natural.</li><li><strong>Obligaciones de los trabajadores (Art. 29 LPRL):</strong> Usar adecuadamente máquinas, sustancias y EPIs; <strong>no poner fuera de funcionamiento</strong> los dispositivos de seguridad; informar de inmediato a su superior jerárquico directo y al servicio de prevención de cualquier situación de riesgo; y cooperar con el empresario. Su incumplimiento en el SAS tiene consideración de <strong>falta disciplinaria conforme al Estatuto Marco (Ley 55/2003)</strong>.</li></ul>",
+      "keyTrap": "TRES CLÁSICOS INFALIBLES LPRL: 1) El uniforme blanco o pijama sanitario estándar del TCAE NO se considera legalmente un EPI según el Art. 4.8 LPRL (solo son EPIs los guantes, mascarillas FFP2/quirúrgicas certificadas, gafas o batas impermeables frente a riesgo biológico/químico). 2) Siempre se antepone la protección COLECTIVA (ej. cabina de bioseguridad, extracción localizada) a la individual (Art. 15.1.h). 3) Para calificar la gravedad de un riesgo (Art. 4.2) se cruzan dos variables: PROBABILIDAD y SEVERIDAD.",
+      "mnemonics": [
+        "Art. 15 Orden de oro: 1.º Evitar -> 2.º Evaluar lo inevitable -> 3.º Combatir en el origen -> Colectiva SIEMPRE antes que Individual.",
+        "Gravedad Riesgo (Art. 4.2) = Probabilidad x Severidad."
+      ],
+      "normativeRefs": [
+        "Arts. 4, 14, 15, 19, 21, 22, 25, 26 y 29 Ley 31/1995"
+      ]
+    },
+    {
+      "id": "T06-EP2",
+      "title": "T06-EP2: Delegados de Prevención (Art. 35) y Comité de Seguridad y Salud (Arts. 38-39 LPRL)",
+      "contentHtml": "<h4>1. Los Delegados de Prevención (Arts. 35 a 37 LPRL)</h4><p>Son los <strong>representantes de los trabajadores con funciones específicas en materia de prevención de riesgos en el trabajo</strong>. Se designan por y entre los representantes del personal (Juntas de Personal / Comités de Empresa) con arreglo a la siguiente <strong>escala numérica exacta del Art. 35.2 LPRL (¡Memorizar al 100 %!)</strong>:</p><ul><li>Hasta 30 trabajadores: <strong>1</strong> Delegado de Prevención (que será el Delegado de Personal).</li><li>De 31 a 49 trabajadores: <strong>1</strong> Delegado de Prevención (elegido por y entre los Delegados de Personal).</li><li>De <strong>50 a 100</strong> trabajadores: <strong>2</strong> Delegados de Prevención.</li><li>De <strong>101 a 500</strong> trabajadores: <strong>3</strong> Delegados de Prevención.</li><li>De <strong>501 a 1.000</strong> trabajadores: <strong>4</strong> Delegados de Prevención.</li><li>De <strong>1.001 a 2.000</strong> trabajadores: <strong>5</strong> Delegados de Prevención.</li><li>De <strong>2.001 a 3.000</strong> trabajadores: <strong>6</strong> Delegados de Prevención.</li><li>De <strong>3.001 a 4.000</strong> trabajadores: <strong>7</strong> Delegados de Prevención.</li><li>De <strong>4.001 en adelante</strong>: <strong>8</strong> Delegados de Prevención (¡tope máximo legal de la escala!).</li></ul><h4>2. El Comité de Seguridad y Salud — CSS (Arts. 38 y 39 LPRL)</h4><ul><li><strong>Naturaleza y umbral obligatorio (Art. 38):</strong> Es el <strong>órgano paritario y colegiado de participación</strong> destinado a la consulta regular y periódica de las actuaciones de la empresa/centro en materia de prevención de riesgos. Se constituirá obligatoriamente en todas las empresas o centros de trabajo que cuenten con <strong>50 o más trabajadores</strong>.</li><li><strong>Composición paritaria:</strong> Formado, de una parte, por los <strong>Delegados de Prevención</strong> y, de otra, por el <strong>empresario y/o sus representantes en número IGUAL al de los Delegados de Prevención</strong> (ej. en un hospital del SAS de 2.500 trabajadores: 6 Delegados de Prevención + 6 representantes de la Administración = 12 miembros con voto). <em>Asisten con voz pero SIN voto:</em> los Delegados Sindicales y los responsables técnicos de la Unidad de Prevención (si no están incluidos ya en la representación).</li><li><strong>Periodicidad de reuniones:</strong> Se reunirá <strong>trimestralmente</strong> y siempre que lo solicite alguna de las representaciones en el mismo.</li></ul>",
+      "keyTrap": "PREGUNTA NUMÉRICA CLÁSICA DEL SAS: 'Un hospital del SAS con 3.200 trabajadores, ¿cuántos Delegados de Prevención tiene y cuántos miembros con voto integran su Comité de Seguridad y Salud?' -> Entre 3.001 y 4.000 trabajadores corresponden 7 Delegados de Prevención; al ser el Comité PARITARIO, tendrá 7 + 7 = 14 miembros con derecho a voto (reunión trimestral, obligatorio desde >=50 trabajadores).",
+      "mnemonics": [
+        "Escala Delegados Prevención (Art. 35.2): <50 = 1 | 50-100 = 2 | 101-500 = 3 | 501-1000 = 4 | 1001-2000 = 5 | 2001-3000 = 6 | 3001-4000 = 7 | >=4001 = 8.",
+        "Comité Seguridad y Salud (Art. 38) = >= 50 trabajadores + PARITARIO (N + N) + Reunión TRIMESTRAL."
+      ],
+      "normativeRefs": [
+        "Arts. 35, 36, 37, 38 y 39 Ley 31/1995"
+      ]
+    },
+    {
+      "id": "T06-EP3",
+      "title": "T06-EP3: Organización de la Prevención en el SAS: Unidades de Prevención (Orden 11 de marzo de 2004)",
+      "contentHtml": "<p>El Servicio Andaluz de Salud organiza la prevención mediante un <strong>Servicio de Prevención Propio</strong> articulado a través de la <strong>Unidad de Coordinación de Prevención de Riesgos Laborales</strong> (dependiente de la Dirección General de Personal del SAS) y las <strong>Unidades de Prevención de Riesgos Laborales (UPRL)</strong> en los centros asistenciales, creadas por la <strong>Orden conjunta de 11 de marzo de 2004</strong> (modificada puntualmente para adaptarla a las Áreas de Gestión Sanitaria).</p><h4>1. Las 4 Especialidades / Disciplinas Preventivas (RD 39/1997)</h4><ol><li><strong>Seguridad en el Trabajo</strong> (caídas, incendios, electricidad, máquinas, golpes, cortes).</li><li><strong>Higiene Industrial</strong> (contaminantes físicos —ruido, radiaciones, ambiente térmico—, químicos y biológicos).</li><li><strong>Ergonomía y Psicosociología Aplicada</strong> (carga física, posturas, manipulación de pacientes, PVD, turnos, estrés, burnout).</li><li><strong>Medicina del Trabajo</strong> (vigilancia de la salud específica por protocolos sanitarios, inmunización, adaptación a trabajadores especialmente sensibles).</li></ol><h4>2. Clasificación de las Unidades de Prevención del SAS en 3 Niveles (Orden 11/03/2004 — ¡Muy preguntado!)</h4><p>La Orden de 11 de marzo de 2004 clasifica las Unidades de Prevención de los centros del SAS en <strong>TRES NIVELES</strong> según las disciplinas que asumen directamente:</p><ul><li><strong>UPRL de Nivel 3 (Las más completas, ubicadas en Hospitales Regionales / Grandes Complejos de referencia provincial):</strong> Integran las <strong>4 especialidades preventivas</strong> completas (Seguridad en el Trabajo, Higiene Industrial, Ergonomía y Psicosociología Aplicada, y Medicina del Trabajo / Vigilancia de la Salud) y prestan apoyo técnico especializado (especialmente en Higiene Industrial y Vigilancia de la Salud donde corresponda) a las unidades de Nivel 1 y 2 de su demarcación provincial.</li><li><strong>UPRL de Nivel 2:</strong> Cuentan con técnicos superiores de Seguridad, Ergonomía/Psicosociología y unidad de Vigilancia de la Salud (Medicina y Enfermería del Trabajo), recibiendo apoyo en Higiene Industrial compleja del Nivel 3 de referencia.</li><li><strong>UPRL de Nivel 1 (Habituales en Distritos de Atención Primaria / Hospitales Comarcales menores):</strong> Cuentan con técnicos de las áreas técnicas básicas (Seguridad y Ergonomía/Psicosociología), apoyándose en las unidades de Nivel 2 o Nivel 3 de su provincia para Higiene Industrial y Medicina del Trabajo.</li></ul><p><em>Dependencia jerárquica local:</em> Cada Unidad de Prevención depende directamente de la <strong>Dirección Gerencia</strong> del Hospital, Distrito de Atención Primaria o Área de Gestión Sanitaria donde se ubica, bajo la coordinación funcional de la Dirección General de Personal del SAS. Además, el SAS cuenta con el vigente <strong>Plan de Prevención y Atención frente a Agresiones a Profesionales del SSPA</strong> (asistencia jurídica y psicológica inmediata, profesional guía y registro en RIAC).</p>",
+      "tcaeRole": "Todo accidente laboral del TCAE (ej. pinchazo accidental percutáneo o salpicadura biológica a mucosas, sobreesfuerzo al movilizar o agresión verbal/física de un usuario) debe comunicarse de inmediato al mando intermedio (Supervisión/Coordinación de Enfermería), registrarse mediante el documento CATI (Comunicado de Accidente de Trabajo e Incidente) y ser valorado por la UPRL / Urgencias.",
+      "keyTrap": "CUIDADO CON EL ORDEN INVERSO DE LOS NIVELES EN LA ORDEN DE 11 DE MARZO DE 2004 DEL SAS: En las UPRL del SAS, la Unidad que tiene las 4 ESPECIALIDADES COMPLETAS (incluyendo Higiene Industrial y Medicina del Trabajo propias y apoyo provincial) NO es la de Nivel 1, sino la de NIVEL 3. Y todas las UPRL dependen orgánicamente de la Dirección Gerencia del centro respectivo.",
+      "mnemonics": [
+        "UPRL SAS (Orden 11/03/2004): Nivel 3 = Máxima dotación (las 4 especialidades completas: Seguridad + Higiene + Ergonomía/Psico + Medicina Trabajo). Dependen de Dirección Gerencia.",
+        "Accidente en SAS = Comunicar mando intermedio + Parte CATI + Vigilancia Salud UPRL."
+      ],
+      "normativeRefs": [
+        "Orden de 11 de marzo de 2004 (BOJA núm. 58)",
+        "RD 39/1997 Servicios de Prevención"
+      ]
+    }
+  ],
+  "expressSummary": [
+    "Ley 31/1995 LPRL (desarrolla Art. 40.2 CE): Gravedad del riesgo = Probabilidad x Severidad (Art. 4.2). El uniforme ordinario de trabajo NO es un EPI (Art. 4.8).",
+    "Principios Art. 15 LPRL: 1.º Evitar riesgos -> 2.º Evaluar los inevitables -> 3.º Combatir en el origen -> Anteponer siempre la protección COLECTIVA a la individual.",
+    "Vigilancia de la Salud (Art. 22): Voluntaria como regla general (3 excepciones tasadas); confidencialidad médica absoluta (la Dirección solo recibe 'Apto / No apto / Con adaptación'). Coste de prevención y formación (en jornada) nunca recae en el trabajador.",
+    "Escala Delegados de Prevención (Art. 35.2): <50 = 1 | 50-100 = 2 | 101-500 = 3 | 501-1.000 = 4 | 1.001-2.000 = 5 | 2.001-3.000 = 6 | 3.001-4.000 = 7 | >=4.001 = 8.",
+    "Comité de Seguridad y Salud (Art. 38): Obligatorio en centros de >= 50 trabajadores; órgano colegiado PARITARIO (Delegados Prevención + igual nº Administración) con reunión ordinaria TRIMESTRAL.",
+    "Unidades de Prevención en el SAS (Orden 11 de marzo de 2004): Servicio de Prevención Propio dependiente localmente de la Dirección Gerencia y coordinado por la D.G. de Personal, estructurado en Niveles 1, 2 y Nivel 3 (el Nivel 3 integra las 4 especialidades completas: Seguridad, Higiene Industrial, Ergonomía/Psicosociología y Medicina del Trabajo)."
+  ],
+  "examRadar": [
+    {
+      "questionPattern": "Cálculo de Delegados de Prevención y composición del Comité de Seguridad y Salud",
+      "whatTribunalAsks": "¿A partir de cuántos trabajadores es obligatorio constituir Comité de Seguridad y Salud, cada cuánto se reúne y cuántos Delegados corresponden según plantilla?",
+      "classicTrap": "Poner que el Comité es obligatorio a partir de 100 o 250 trabajadores, o que se reúne mensualmente.",
+      "goldenAnswer": "Obligatorio a partir de 50 o más trabajadores, composición paritaria y reunión trimestral. Escala clave: 50-100 (2), 101-500 (3), 501-1000 (4), 1001-2000 (5), 2001-3000 (6), 3001-4000 (7), >=4001 (8).",
+      "frequencyTag": "Pregunta fija en casi todas las OEP SAS"
+    },
+    {
+      "questionPattern": "Niveles de las Unidades de Prevención del SAS (Orden de 11 de marzo de 2004)",
+      "whatTribunalAsks": "¿Qué nivel de Unidad de Prevención del SAS integra las cuatro especialidades o disciplinas preventivas y de quién depende orgánicamente en el centro?",
+      "classicTrap": "Marcar 'Nivel 1' creyendo que el 1 es el superior o decir que depende de la Dirección Médica.",
+      "goldenAnswer": "Las Unidades de Prevención de Nivel 3 integran las 4 disciplinas (Seguridad, Higiene Industrial, Ergonomía/Psicosociología y Medicina del Trabajo), dependiendo directamente de la Dirección Gerencia del centro asistencial.",
+      "frequencyTag": "Pregunta específica SAS muy repetida"
+    }
+  ],
+  "comparisonTables": [
+    {
+      "title": "Escala Legal de Delegados de Prevención (Art. 35.2 Ley 31/1995)",
+      "headers": [
+        "Plantilla del Centro / Empresa",
+        "N.º Delegados de Prevención",
+        "Miembros con Voto en Comité Seguridad y Salud (Paritario)"
+      ],
+      "rows": [
+        [
+          "Hasta 49 trabajadores (<=30 y 31-49)",
+          "1 Delegado de Prevención",
+          "No es obligatorio constituir Comité (exige >= 50)"
+        ],
+        [
+          "De 50 a 100 trabajadores",
+          "2 Delegados",
+          "4 miembros (2 + 2)"
+        ],
+        [
+          "De 101 a 500 trabajadores",
+          "3 Delegados",
+          "6 miembros (3 + 3)"
+        ],
+        [
+          "De 501 a 1.000 trabajadores",
+          "4 Delegados",
+          "8 miembros (4 + 4)"
+        ],
+        [
+          "De 1.001 a 2.000 trabajadores",
+          "5 Delegados",
+          "10 miembros (5 + 5)"
+        ],
+        [
+          "De 2.001 a 3.000 trabajadores",
+          "6 Delegados",
+          "12 miembros (6 + 6)"
+        ],
+        [
+          "De 3.001 a 4.000 trabajadores",
+          "7 Delegados",
+          "14 miembros (7 + 7)"
+        ],
+        [
+          "De 4.001 en adelante",
+          "8 Delegados (máximo)",
+          "16 miembros (8 + 8)"
+        ]
+      ]
+    }
+  ],
+  "mindMap": {
+    "id": "mm-t06",
+    "label": "Tema 6: Ley 31/1995 PRL y Unidades Prevención SAS",
+    "detail": "Art. 40.2 CE · Orden 11/03/2004 SAS",
+    "children": [
+      {
+        "id": "mm-t06-1",
+        "label": "Principios y Derechos",
+        "detail": "Riesgo = Probabilidad x Severidad · Colectiva > Individual · Vigilancia voluntaria"
+      },
+      {
+        "id": "mm-t06-2",
+        "label": "Participación (Arts. 35 y 38)",
+        "detail": "Delegados (1 a 8 según escala) · Comité Seguridad y Salud (>=50 trab., paritario, trimestral)"
+      },
+      {
+        "id": "mm-t06-3",
+        "label": "UPRL en el SAS (Orden 2004)",
+        "detail": "Dependen de Dir. Gerencia · Nivel 3 = 4 especialidades completas · Parte CATI"
+      }
+    ]
+  },
+  "visualThinkingType": "prl_sas_escala"
+}

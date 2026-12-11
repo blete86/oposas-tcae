@@ -1,0 +1,142 @@
+{
+  "id": 25,
+  "code": "T25",
+  "title": "Constantes vitales, preparación para exploraciones, cuidados pre/intra/postoperatorios, drenajes e instrumental",
+  "block": "especifico",
+  "version": "1.1.0",
+  "lastReviewed": "2026-12-10",
+  "status": "validado",
+  "sources": [
+    "Manuales de Procedimientos Clínicos, Quirófano y Cuidados Perioperatorios del Servicio Andaluz de Salud",
+    "Guía de Valoración del Dolor (5.ª Constante Vital — EVA / Escala Numérica) y Manejo de Drenajes Quirúrgicos"
+  ],
+  "objectives": [
+    "Memorizar los rangos fisiológicos normales, alteraciones y colores clásicos de la gráfica hospitalaria de las 4 constantes vitales (Negro = Respiración, Azul = Temperatura, Rojo = Pulso, Verde = Tensión Arterial) más el Dolor como 5.ª constante (EVA 0-10).",
+    "Clasificar sin fallo el instrumental quirúrgico básico en sus 5 tiempos/grupos (Diéresis/corte, Disección, Hemostasia: Pean/Kocher/Mosquito, Exposición/separadores: Farabeuf/Gosset/Doyen, y Síntesis/sutura: Portaagujas Mayo-Hegar/Mathieu y Michel).",
+    "Distinguir todos los tipos de drenajes quirúrgicos: PASIVOS simples por gravedad/capilaridad (Penrose, Tejadillo, Cigarrillo, Kehr o tubo en T biliar) frente a ACTIVOS aspirativos cerrados (Redón, Jackson-Pratt, Saratoga y drenaje torácico tricameral Pleur-evac)."
+  ],
+  "sections": [
+    {
+      "id": "T25-EP1",
+      "title": "T25-EP1: Constantes Vitales (Valores Normales, Alteraciones y Colores de Gráfica) y 5.ª Constante (Dolor)",
+      "contentHtml": "<h4>1. Las 4 Constantes Vitales Clásicas + 5.ª Constante (Dolor)</h4><ul><li><strong>Código clásico de colores en gráficas hospitalarias (¡Muy preguntado en test tipo MAD y SAS!):</strong><ul><li><strong>NEGRO = R</strong>espiración.</li><li><strong>AZUL = T</strong>emperatura.</li><li><strong>ROJO = P</strong>ulso (Frecuencia cardíaca).</li><li><strong>VERDE = T</strong>ensión Arterial. <em>(Regla mnemotécnica infalible: <strong>«R-T-P-T -> Ne-Az-Ro-Ve»</strong>).</em></li></ul></li><li><strong>1. Temperatura corporal (Centro termorregulador: HIPOTÁLAMO):</strong><ul><li><em>Normal axilar adulto:</em> <strong>36 °C - 37 °C</strong> (la temperatura rectal o timpánica central es ~<strong>0,5 °C superior</strong> a la axilar).</li><li><em>Alteraciones:</em> <strong>Hipotermia</strong> (&lt; 35 °C) | <strong>Febrícula o décimas</strong> (<strong>37,1 °C - 37,9 °C</strong>) | <strong>Fiebre o Pirexia</strong> (<strong>&ge; 38 °C</strong>) | <strong>Hiperpirexia</strong> (&gt; 40 - 41 °C). (Patrones: continua, remitente, intermitente en picos, recurrente/ondulante).</li></ul></li><li><strong>2. Pulso arterial (Frecuencia Cardíaca):</strong><ul><li><em>Normal adulto en reposo:</em> <strong>60 - 100 latidos por minuto (lpm)</strong> (en recién nacido: 120-160 lpm). <strong>Taquicardia</strong> (&gt; 100 lpm) | <strong>Bradicardia</strong> (&lt; 60 lpm).</li><li><em>Zonas de palpación:</em> <strong>Radial</strong> (la más habitual en muñeca, <strong>JAMÁS palpar con el dedo PULGAR del TCAE</strong> porque tiene latido propio y medirías tu propio pulso; usar índice y corazón), <strong>Carotídeo</strong> (de elección en parada/emergencia), <strong>Apical/Central</strong> (con fonendoscopio en 5.º espacio intercostal línea medioclavicular izquierda; obligatorio en arritmias o antes de dar digoxina), femoral, poplíteo y pedio.</li></ul></li><li><strong>3. Frecuencia Respiratoria (FR):</strong><ul><li><em>Normal adulto (<strong>Eupnea</strong>):</em> <strong>12 - 20 respiraciones por minuto (rpm)</strong> (en recién nacido: 30-50/60 rpm). <em>Consejo técnico:</em> Contarla discretamente simulando que se sigue tomando el pulso radial, porque si el paciente sabe que le miran la respiración modifica voluntariamente su ritmo.</li><li><em>Alteraciones clave:</em> <strong>Taquipnea</strong> (&gt; 20 rpm) | <strong>Bradipnea</strong> (&lt; 12 rpm) | <strong>Apnea</strong> (cese respiración) | <strong>Ortopnea</strong> (disnea intensa al tumbarse en decúbito que obliga a sentarse) | <strong>Respiración de Cheyne-Stokes</strong> (ciclos crecientes y decrecientes seguidos de pausas de apnea, típica de daño cerebral/insuficiencia cardíaca terminal) | <strong>Respiración de Kussmaul</strong> (profunda, rápida y suspirante por hambre de aire en <strong>cetoacidosis diabética / acidosis metabólica</strong>) | <strong>Biot</strong> (totalmente arrítmica con apneas bruscas en meningitis/lesión bulbar).</li></ul></li><li><strong>4. Tensión Arterial (TA — Presión Sistólica o Máxima / Diastólica o Mínima):</strong><ul><li><em>Óptima/Normal adulto:</em> Sistólica <strong>&lt; 120-130 mmHg</strong> y Diastólica <strong>&lt; 80-85 mmHg</strong>. <strong>Hipertensión arterial (HTA):</strong> cifras mantenidas <strong>&ge; 140 / 90 mmHg</strong>. <strong>Hipotensión:</strong> &lt; 90 / 60 mmHg. (Un manguito demasiado estrecho para un brazo obeso da lecturas <em>falsamente elevadas</em>; demasiado ancho da lecturas falsamente bajas).</li></ul></li><li><strong>5. El Dolor (5.ª Constante Vital):</strong> Evaluado con la <strong>Escala Visual Analógica (EVA / Escala Numérica de 0 a 10)</strong>, Escala de caras de Wong-Baker en niños o PAINAD en demencia avanzada.</li></ul>",
+      "keyTrap": "TRES CLÁSICOS DE CONSTANTES EN EL SAS: 1) Prohibido tomar el pulso con el dedo PULGAR (tiene pulso propio de la arteria radial/colateral). 2) Respiración profunda y rápida de la cetoacidosis diabética = KUSSMAUL (la cíclica creciente-decreciente con pausas de apnea es CHEYNE-STOKES). 3) Colores gráfica tradicional: Negro = Respiración, Azul = Temperatura, Rojo = Pulso, Verde = Tensión Arterial.",
+      "mnemonics": [
+        "Gráfica colores: Negro = Respiración | Azul = Temperatura | Rojo = Pulso (corazón sangre) | Verde = Tensión Arterial.",
+        "Febrícula = 37,1 a 37,9 ºC · Fiebre >= 38 ºC · Eupnea adulto = 12-20 rpm · Pulso adulto = 60-100 lpm."
+      ],
+      "normativeRefs": [
+        "Manual Procedimientos Generales Enfermería SAS"
+      ]
+    },
+    {
+      "id": "T25-EP2",
+      "title": "T25-EP2: Clasificación del Instrumental Quirúrgico Básico por Tiempos Operativos",
+      "contentHtml": "<p>El tribunal del SAS pregunta de forma recurrente a qué grupo funcional pertenece una pinza o separador concreto (a veces incluso mediante imagen o descripción de sus dientes):</p><ol><li><strong>1. Instrumental de DIÉRESIS o Corte:</strong> Bisturí (mango n.º 3 o 4 con hojas desechables o bisturí eléctrico), <strong>Tijeras de Mayo</strong> (fuertes, rectas para cortar hilos/material o curvas para fascias resistentes), <strong>Tijeras de Metzenbaum</strong> (finas, largas y ligeras para disección delicada de tejidos profundos), Tijeras de Littauer (quitar puntos con muesca en semiluna) y Tijeras de Lister (abotonadas anguladas para cortar vendajes/ropa sin pinchar piel), Cizallas, Costotomo y Gubia.</li><li><strong>2. Instrumental de DISECCIÓN y Prensión (se sujetan con los dedos como un lápiz, sin cremallera):</strong> Pinza de disección <strong>sin dientes</strong> (tejidos delicados/vísceras) y <strong>con dientes de ratón</strong> (piel y aponeurosis); pinzas de <strong>Allis</strong>, <strong>Foerster (porta-torundas en aro)</strong>, <strong>Duval-Collin</strong> y pinzas de campo o <strong>cangrejos (Backhaus / Jones</strong>: fijan los paños estériles del campo quirúrgico).</li><li><strong>3. Instrumental de HEMOSTASIA (cohibir sangrado ocluyendo vasos; tienen anillas y CREMALLERA de bloqueo):</strong><ul><li><strong>Pinzas de Pean:</strong> Punta redondeada estriada <strong>SIN dientes</strong>.</li><li><strong>Pinzas de Kocher:</strong> Estriadas transversales y <strong>CON dientes en la punta</strong> (sujeción firme, más traumática).</li><li><strong>Pinzas de Halsted o «Mosquito»:</strong> Muy pequeñas y finas (rectas o curvas, con o sin dientes) para hemostasia de vasos pequeños superficiales. (<em>Crile</em> y <em>Kelly</em>: tamaño mediano sin dientes).</li></ul></li><li><strong>4. Instrumental de EXPOSICIÓN o Separadores:</strong><ul><li><em>Manuales o dinámicos (necesitan que un ayudante tire de ellos):</em> <strong>Separador de Farabeuf</strong> (el más clásico en forma de doble L plana), <em>Roux</em>, <em>Langenbeck</em>, <em>Volkmann</em> (garfios) y valvas de <em>Doyen</em>.</li><li><em>Autoestáticos (se mantienen abiertos solos mediante cremallera o tornillo):</em> <strong>Gosset</strong> y <strong>Balfour</strong> (cavidad abdominal), <strong>Finochietto</strong> (costillas/tórax), <strong>Adson / Weitlaner</strong>.</li></ul></li><li><strong>5. Instrumental de SÍNTESIS o Sutura:</strong> <strong>Portaagujas de Mayo-Hegar</strong> (con anillas y cremallera similar a hemostasia pero ramas cortas y robustas con canal central para abrazar agujas curvas), <strong>Portaagujas de Mathieu</strong> (sin anillas, mango curvo con resorte en palma que se abre y cierra apretando), Agujas traumáticas/atraumáticas y <strong>Pinzas de Michel</strong> (colocar y quitar agrafes/grapas metálicas cutáneas).</li></ol>",
+      "keyTrap": "PAREJAS DE INSTRUMENTAL QUE MÁS CAEN EN EL SAS: 1) Kocher (hemostasia CON dientes) vs Pean (hemostasia SIN dientes) vs Mosquito/Halsted (hemostasia diminuta). 2) Farabeuf (separador MANUAL) vs Gosset / Finochietto (separadores AUTOESTÁTICOS). 3) Metzenbaum (tijera fina tejidos delicados) vs Mayo (tijera fuerte fascias/hilos) vs Lister (abotonada vendajes). 4) Backhaus o Jones = pinzas de campo ('cangrejos').",
+      "mnemonics": [
+        "Hemostasia: Kocher = CON dientes ('Ko-Con') | Pean = SIN dientes | Mosquito = Halsted (vasos finos).",
+        "Separadores: Farabeuf = Manual | Gosset (abdomen) y Finochietto (tórax) = Autoestáticos."
+      ],
+      "normativeRefs": [
+        "Manual Instrumental Quirúrgico y Central Esterilización SAS"
+      ]
+    },
+    {
+      "id": "T25-EP3",
+      "title": "T25-EP3: Cuidados Perioperatorios y Clasificación Completa de Drenajes Quirúrgicos",
+      "contentHtml": "<h4>1. Las 3 Fases Perioperatorias</h4><ul><li><strong>Preoperatoria:</strong> Verificación de ayuno (dieta absoluta ~6-8 h sólidos), higiene prequirúrgica con jabón antiséptico (clorhexidina), si precisa rasurado hacerlo lo más cercano posible a la cirugía con <strong>cortadora/maquinilla eléctrica (cabezal desechable), NUNCA con cuchilla de afeitar manual</strong> (las microheridas de la cuchilla multiplican la infección de herida quirúrgica), retirar prótesis dentales, lentillas, joyas y esmalte de uñas, vaciar vejiga y comprobar pulsera + consentimiento informado firmado.</li><li><strong>Intraoperatoria</strong> (desde entrada a bloque quirúrgico hasta paso a URPA) y <strong>Postoperatoria</strong> (inmediata en <strong>URPA / Reanimación</strong> vigilando vía aérea, hemorragia de apósitos, dolor, constante e inicio de diuresis espontánea en las primeras 6-8 h, y tardía en planta con deambulación precoz para prevenir tromboembolismo).</li></ul><h4>2. Clasificación Oficial de los Drenajes Quirúrgicos: PASIVOS vs ACTIVOS (¡Tabla de Oro!)</h4><ul><li><strong>1. Drenajes PASIVOS o Simples (Actúan por GRAVEDAD o CAPILARIDAD, sin succión/vacío negativo):</strong><ul><li><strong>Penrose:</strong> Tubo blando y aplanado de látex/goma de una sola luz (capilaridad hacia las gasas del apósito, fijado con punto o imperdible de seguridad para que no se cuele dentro de la herida).</li><li><strong>Tejadillo (Silastic corrugado)</strong> y gasas en mecha / <strong>Cigarrillo</strong> (Penrose relleno de gasa).</li><li><strong>Tubo en «T» o Drenaje de KEHR (¡Pregunta fija!):</strong> Tubo de silicona/goma en forma de T cuyas ramas cortas se insertan en el <strong>conducto colédoco / vía biliar</strong> tras cirugía biliar, saliendo la rama larga al exterior conectada a bolsa colectora <strong>por gravedad</strong> (sin aspiración) para descomprimir la bilis.</li></ul></li><li><strong>2. Drenajes ACTIVOS o Cerrados Aspirativos (Actúan por SUCCIÓN / Presión Negativa de vacío):</strong><ul><li><strong>Redón:</strong> Tubo multiperforado radiopaco conectado a un <strong>frasco/botella rígida con fuelle superior indicador de vacío</strong> (alto vacío; muy usado en traumatología, mama y tiroides). Si el fuelle se expande del todo significa que <strong>ha perdido el vacío</strong> y debe avisarse a Enfermería para cambiar el bote.</li><li><strong>Jackson-Pratt («Pera» o bulbo flexible de silicona):</strong> Vacío suave de baja presión al comprimir la perilla y cerrar el tapón (cirugía abdominal, urología, neurocirugía). (<em>Hemovac</em> = fuelle cilíndrico grande en acordeón).</li><li><strong>Saratoga / Abramson:</strong> Drenajes mixtos de doble/triple luz (permiten entrada de aire o lavado continuo + aspiración activa al vacío).</li><li><strong>Drenaje Torácico con Sello de Agua — «Pleur-evac®» (Espacio pleural en neumotórax/hemotórax/derrame):</strong> Sistema compacto tricameral (1.ª cámara recolectora graduada, 2.ª cámara de <strong>sello de agua a 2 cm</strong> que actúa como válvula unidireccional impidiendo que el aire vuelva a entrar al tórax —su columna oscila con la respiración—, y 3.ª cámara de <strong>control de aspiración a -20 cm $H_2O$</strong> conectada a vacío). <strong>¡Regla vital TCAE!:</strong> Mantener siempre <strong>VERTICAL y por debajo del nivel del tórax</strong>; <strong>NO pinzar rutinariamente en traslados</strong> (pinzar un neumotórax con fuga activa puede provocar un <em>neumotórax a tensión mortal</em>; solo se pinza brevemente si se rompe el equipo para cambiarlo bajo orden clínica).</li></ul></li></ul>",
+      "tcaeRole": "En preparación quirúrgica usar maquinilla eléctrica (nunca cuchilla manual), vigilar que el fuelle del Redón o la pera del Jackson-Pratt conserven su depresión de vacío, y mantener el Pleur-evac siempre vertical por debajo del tórax sin elevarlo ni volcarlo.",
+      "keyTrap": "CUATRO CLÁSICOS QUIRÚRGICOS EN EL SAS: 1) Drenaje en forma de 'T' específico para descomprimir las vías biliares (colédoco) por gravedad = Drenaje de KEHR. 2) Penrose y Tejadillo son PASIVOS (capilaridad); Redón y Jackson-Pratt son ACTIVOS (vacío/aspiración). 3) Rasurado prequirúrgico = SIEMPRE con maquinilla eléctrica/cortadora (cuchilla manual prohibida por guías de Cirugía Segura). 4) El Pleur-evac va siempre vertical por debajo del tórax y NO se pinza rutinariamente para pasear o trasladar al paciente.",
+      "mnemonics": [
+        "Drenajes Pasivos (sin vacío) = Penrose + Tejadillo + KEHR ('T' biliar colédoco) | Activos (con vacío) = Redón (frasco fuelle) + Jackson-Pratt (pera) + Hemovac.",
+        "Pleur-evac = 3 cámaras (Recolección + Sello agua 2 cm + Aspiración 20 cm) · Vertical bajo el tórax · NO pinzar en traslados."
+      ],
+      "normativeRefs": [
+        "Guía Prevención Infección Quirúrgica SNS / SAS"
+      ]
+    }
+  ],
+  "expressSummary": [
+    "Constantes adulto: T.ª axilar 36-37 ºC (febrícula 37,1-37,9; fiebre >=38 ºC; rectal +0,5 ºC); Pulso 60-100 lpm (nunca palpar con el pulgar); FR eupnea 12-20 rpm (Kussmaul = acidosis diabética; Cheyne-Stokes = ciclos con apneas); TA normal <130/85 (HTA >=140/90). 5.ª constante = Dolor (EVA 0-10). Gráfica colores: Negro=Respiración, Azul=Temperatura, Rojo=Pulso, Verde=TA.",
+    "Instrumental quirúrgico: Diéresis (bisturí, tijeras Mayo fuertes, Metzenbaum finas, Littauer puntos, Lister vendajes), Disección/Campo (con/sin dientes, Allis, Backhaus/Jones cangrejos), Hemostasia (Pean SIN dientes, Kocher CON dientes, Mosquito/Halsted pequeños), Exposición (Farabeuf manual; Gosset abdomen y Finochietto tórax autoestáticos), Síntesis (Portaagujas Mayo-Hegar/Mathieu, Michel grapas).",
+    "Preoperatorio seguro: Si requiere eliminar vello usar maquinilla eléctrica (prohibida cuchilla de afeitar manual), retirar prótesis/joyas/esmalte y ducha con clorhexidina.",
+    "Drenajes: Pasivos por capilaridad/gravedad -> Penrose, Tejadillo, Cigarrillo y Tubo en T de KEHR (vía biliar/colédoco). Activos por aspiración/vacío -> Redón (bote rígido con testigo fuelle), Jackson-Pratt (pera silicona), Hemovac y Saratoga. Torácico Pleur-evac (3 cámaras con sello de agua): siempre vertical bajo nivel del tórax y sin pinzar en traslados."
+  ],
+  "examRadar": [
+    {
+      "questionPattern": "Diferenciar Drenajes Pasivos (Penrose, Kehr) de Activos (Redón, Jackson-Pratt) y cuidados del Pleur-evac",
+      "whatTribunalAsks": "¿Qué tipo de drenaje es el tubo en T de Kehr y dónde se coloca, frente al drenaje de Redón?",
+      "classicTrap": "Decir que el drenaje de Kehr es un drenaje aspirativo activo de alto vacío o que el Penrose funciona por vacío.",
+      "goldenAnswer": "El drenaje de Kehr es un tubo en 'T' PASIVO (por gravedad) colocado en las vías biliares (colédoco), igual que el Penrose es pasivo por capilaridad. Redón y Jackson-Pratt son drenajes ACTIVOS cerrados por vacío/aspiración.",
+      "frequencyTag": "Cae prácticamente en todos los exámenes TCAE SAS"
+    },
+    {
+      "questionPattern": "Identificación de Instrumental Quirúrgico (Kocher vs Pean, Farabeuf vs Gosset, Mayo vs Metzenbaum)",
+      "whatTribunalAsks": "¿En qué se diferencian las pinzas hemostáticas de Pean y de Kocher, y qué tipo de instrumento es el de Farabeuf?",
+      "classicTrap": "Invertir los dientes diciendo que Pean lleva dientes y Kocher no, o decir que Farabeuf es una tijera de sutura.",
+      "goldenAnswer": "Ambas son pinzas de hemostasia con cremallera, pero Kocher tiene dientes en la punta y Pean NO tiene dientes. Farabeuf es un separador manual dinámico (mientras que Gosset o Finochietto son separadores autoestáticos).",
+      "frequencyTag": "Frecuencia altísima"
+    }
+  ],
+  "comparisonTables": [
+    {
+      "title": "Clasificación Maestra de Drenajes Quirúrgicos para Examen SAS",
+      "headers": [
+        "Drenaje",
+        "Mecanismo",
+        "Descripción / Indicación Estrella"
+      ],
+      "rows": [
+        [
+          "Penrose / Tejadillo",
+          "PASIVO (Capilaridad)",
+          "Lámina blanda de látex/silicona que drena hacia gasas externas"
+        ],
+        [
+          "Tubo en 'T' de KEHR",
+          "PASIVO (Gravedad)",
+          "Tubo en T insertado en el COLÉDOCO (cirugía de vías biliares) a bolsa sin vacío"
+        ],
+        [
+          "Redón",
+          "ACTIVO (Alto vacío)",
+          "Tubo multiperforado conectado a frasco rígido con fuelle testigo de vacío"
+        ],
+        [
+          "Jackson-Pratt",
+          "ACTIVO (Bajo vacío)",
+          "Reservorio flexible en forma de 'PERA' o bulbo comprimible"
+        ],
+        [
+          "Pleur-evac® (Torácico)",
+          "Sello de agua (+/- vacío)",
+          "3 cámaras (recolectora, sello agua 2 cm, aspiración -20 cm) · Vertical bajo tórax · NO pinzar"
+        ]
+      ]
+    }
+  ],
+  "mindMap": {
+    "id": "mm-t25",
+    "label": "Tema 25: Constantes, Instrumental Quirúrgico y Drenajes",
+    "detail": "Colores Gráfica · 5 Tiempos Quirúrgicos · Kehr/Redón/Pleur-evac",
+    "children": [
+      {
+        "id": "mm-t25-1",
+        "label": "Constantes y Gráfica",
+        "detail": "Negro=Resp(12-20) · Azul=T.ª(36-37) · Rojo=Pulso(60-100, NO pulgar) · Verde=TA · 5.ª=Dolor EVA"
+      },
+      {
+        "id": "mm-t25-2",
+        "label": "Instrumental Quirúrgico",
+        "detail": "Metzenbaum(fina)/Mayo · Kocher(CON dientes)/Pean(SIN) · Farabeuf(manual)/Gosset(auto)"
+      },
+      {
+        "id": "mm-t25-3",
+        "label": "Preop y Drenajes",
+        "detail": "Rasurado eléctrico (NO cuchilla) · Pasivos: Penrose y Kehr(biliar) · Activos: Redón y Jackson-Pratt · Pleur-evac"
+      }
+    ]
+  },
+  "visualThinkingType": "constantes_drenajes_instrumental"
+}

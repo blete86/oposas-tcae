@@ -1,0 +1,142 @@
+{
+  "id": 7,
+  "code": "T07",
+  "title": "Ley 12/2007 de Igualdad de Género en Andalucía y Ley 13/2007 de Prevención y Protección Integral contra la Violencia de Género",
+  "block": "comun",
+  "version": "1.1.0",
+  "lastReviewed": "2026-12-10",
+  "status": "validado",
+  "sources": [
+    "Ley 12/2007, de 26 de noviembre, para la promoción de la igualdad de género en Andalucía (texto consolidado con la reforma de la Ley 9/2018, de 8 de octubre)",
+    "Ley 13/2007, de 26 de noviembre, de medidas de prevención y protección integral contra la violencia de género (texto consolidado con la reforma de la Ley 7/2018, de 30 de julio)",
+    "Ley Orgánica 3/2007 de Igualdad efectiva, LO 1/2004 de Violencia de Género y Protocolo Andaluz para la Actuación Sanitaria ante la Violencia de Género (SSPA)"
+  ],
+  "objectives": [
+    "Dominar las definiciones exactas de la Ley 12/2007 (reformada por Ley 9/2018): transversalidad, representación equilibrada (regla 60 % / 40 %), discriminación directa e indirecta, acoso sexual vs acoso por razón de sexo y políticas de salud con perspectiva de género.",
+    "Conocer el concepto ampliado de violencia de género en Andalucía tras la reforma de la Ley 7/2018 sobre la Ley 13/2007 (incluyendo violencia física, psicológica, económica, sexual y abusos sexuales, exista o no relación de pareja, así como violencia vicaria y ciberviolencia, y considerando víctimas directas a hijas/os menores).",
+    "Aplicar el Protocolo Andaluz para la Actuación Sanitaria ante la Violencia de Género en consultas y urgencias del SAS y conocer el Plan de Igualdad del SAS."
+  ],
+  "sections": [
+    {
+      "id": "T07-EP1",
+      "title": "T07-EP1: Ley 12/2007, de 26 de noviembre, de Igualdad de Género en Andalucía (modificada por Ley 9/2018)",
+      "contentHtml": "<p>La <strong>Ley 12/2007, de 26 de noviembre</strong> (ampliamente actualizada por la <strong>Ley 9/2018, de 8 de octubre</strong>) desarrolla los artículos 10.2, 15 y 38 del Estatuto de Autonomía (y el Art. 14 CE / LO 3/2007 estatal).</p><h4>1. Conceptos Legales Clave del Artículo 3 Ley 12/2007 (¡Muy preguntados!)</h4><ul><li><strong>Discriminación directa por razón de sexo:</strong> Situación en que se encuentra una persona que sea, haya sido o pudiera ser tratada, en atención a su sexo, de manera menos favorable que otra en situación comparable (incluye todo trato desfavorable relacionado con el <strong>embarazo o la maternidad</strong>).</li><li><strong>Discriminación indirecta por razón de sexo:</strong> Situación en que la aplicación de una disposición, criterio o práctica <strong>aparentemente neutros</strong> pone a las personas de un sexo en desventaja particular con respecto a las personas del otro (salvo justificación objetiva en una finalidad legítima y medios necesarios).</li><li><strong>Representación equilibrada (Regla 60/40 — Art. 3.3 y Art. 11):</strong> Aquella situación que garantice la presencia de mujeres y hombres de forma que, en el conjunto a que se refiera, <strong>cada sexo ni supere el 60 % ni sea menos del 40 %</strong> (aplicable a órganos directivos, colegiados y tribunales de selección de OEP del SAS).</li><li><strong>Transversalidad (<em>Mainstreaming</em> — Art. 3.4 y Art. 5):</strong> El instrumento para integrar la perspectiva de género en el ejercicio de las competencias de las distintas políticas y acciones públicas, desde la consideración sistemática de las situaciones, condiciones y necesidades respectivas de mujeres y hombres. Exige el <strong>Informe de Evaluación del Impacto de Género</strong> en todos los proyectos de ley, reglamentos y planes (Art. 6) y presupuesto con enfoque de género (Comisión de Impacto de Género en los Presupuestos, Art. 8).</li><li><strong>Acoso sexual vs Acoso por razón de sexo (Art. 3.5 y 3.6):</strong> <em>Acoso sexual</em> = comportamiento verbal, no verbal o físico de <strong>índole sexual</strong> que atente contra la dignidad o cree un entorno intimidatorio/hostil. <em>Acoso por razón de sexo</em> = comportamiento realizado <strong>en función del sexo de una persona</strong> con el mismo propósito o efecto intimidatorio/degradante (sin necesidad de connotación sexual).</li></ul><h4>2. Igualdad y Salud en Andalucía (Arts. 40-44 Ley 12/2007) y Órganos</h4><ul><li>Las políticas de salud del SSPA integran la perspectiva de género (investigación desagregada por sexo de diferencias biológicas y sociales en morbimortalidad, salud sexual y reproductiva, corresponsabilidad en cuidados y prevención de riesgos laborales con enfoque de género).</li><li><strong>Órganos institucionales clave en Andalucía:</strong><ul><li><strong>Instituto Andaluz de la Mujer (IAM):</strong> Agencia administrativa encargada de impulsar y coordinar las políticas de igualdad.</li><li><strong>Comisión Interdepartamental para la Igualdad de Mujeres y Hombres</strong> y las <strong>Unidades de Igualdad de Género</strong> en cada Consejería (Art. 60).</li><li><strong>Consejo Andaluz de Participación de las Mujeres (CAPM, Art. 62):</strong> Órgano de participación de las organizaciones de mujeres.</li><li><strong>Plan Estratégico para la Igualdad de Mujeres y Hombres en Andalucía:</strong> Se aprueba por el <strong>Consejo de Gobierno cada 4 años</strong> (Art. 7).</li></ul></li></ul>",
+      "keyTrap": "TRES TRAMPAS FIJAS DE LA LEY 12/2007: 1) Representación equilibrada NO es 50 % exacto obligatorio, sino la horquilla 60 % máximo / 40 % mínimo para cada sexo. 2) Criterio 'aparentemente neutro' que perjudica a un sexo = Discriminación INDIRECTA. 3) El Plan Estratégico para la Igualdad en Andalucía lo aprueba el Consejo de Gobierno con periodicidad CUATRIENAL (cada 4 años).",
+      "mnemonics": [
+        "Representación equilibrada = Horquilla '60 / 40' (ningún sexo >60 % ni <40 %).",
+        "Aparentemente neutro = Discriminación INDIRECTA. Plan Estratégico Igualdad = cada 4 años."
+      ],
+      "normativeRefs": [
+        "Arts. 3, 5, 6, 7, 11, 40-44 y 58-62 Ley 12/2007 (consolidada Ley 9/2018)"
+      ]
+    },
+    {
+      "id": "T07-EP2",
+      "title": "T07-EP2: Ley 13/2007 de Prevención y Protección Integral contra la Violencia de Género (mod. Ley 7/2018)",
+      "contentHtml": "<p>La <strong>Ley 13/2007, de 26 de noviembre</strong>, reformada profundamente por la <strong>Ley 7/2018, de 30 de julio</strong> para adaptarla al Convenio de Estambul, amplía en Andalucía el concepto asistencial y preventivo de violencia de género más allá de la LO 1/2004 estatal.</p><h4>1. Concepto Andaluz Ampliado y Víctimas Reconocidas (Arts. 1 bis y 3 Ley 13/2007)</h4><ul><li><strong>Ámbito más amplio que la pareja/expareja (¡Diferencia clave con LO 1/2004!):</strong> Mientras que la LO 1/2004 estatal ciñe su ámbito penal/integral a la violencia ejercida por quien sea o haya sido cónyuge o ligado por relación afectiva análoga aun sin convivencia, la <strong>Ley 13/2007 andaluza (tras Ley 7/2018)</strong> abarca tanto la violencia ejercida en el ámbito de la pareja/expareja como otras manifestaciones de violencia machista ejercidas sobre las mujeres por el mero hecho de serlo (agresiones y abusos sexuales, acoso sexual, trata con fines de explotación sexual, mutilación genital femenina, matrimonio forzado o ciberviolencia) <strong>aunque NO exista ni haya existido relación de afectividad con el agresor</strong>.</li><li><strong>Reconocimiento expreso de otras víctimas (Art. 1 bis):</strong> Se consideran también <strong>víctimas directas de violencia de género</strong> a las <strong>hijas e hijos menores</strong> (y personas dependientes o sujetas a tutela/guarda y custodia) que sufran la violencia a la que está sometida la mujer.</li><li><strong>Tipología legal de manifestaciones de violencia (Art. 3.4 Ley 13/2007):</strong><ol><li><strong>Violencia física.</strong></li><li><strong>Violencia psicológica</strong> (desvalorización, humillación, amenazas, control, aislamiento).</li><li><strong>Violencia económica</strong> (privación intencionada y no justificada legalmente de recursos para el bienestar físico o psicológico de la mujer o sus hijas/os, o limitación en la disposición de recursos propios/comunes).</li><li><strong>Violencia sexual y abusos sexuales.</strong></li><li><strong>Violencia vicaria:</strong> La ejercida sobre las hijas e hijos (o personas allegadas/mascotas según contexto) con la finalidad de causar el máximo daño psicológico a la madre/mujer.</li><li><strong>Ciberviolencia</strong> (redes sociales/TIC), trata, mutilación genital femenina y violencia simbólica/institucional.</li></ol></li></ul>",
+      "keyTrap": "DIFERENCIA CRUCIAL DE EXAMEN SAS ENTRE LO 1/2004 (ESTATAL) Y LEY 13/2007 (ANDALUZA, REF. 2018): En la LO 1/2004 estatal se exige relación de matrimonio o afectividad análoga (presente o pasada, aun sin convivencia); en cambio, en la Ley 13/2007 de Andalucía (tras la Ley 7/2018) se incluyen agresiones sexuales, trata o mutilación genital femenina AUNQUE NO HAYA EXISTIDO RELACIÓN DE PAREJA O AFECTIVIDAD, además de tipificar expresamente la violencia económica y la violencia vicaria.",
+      "mnemonics": [
+        "Ley 13/2007 (Ref. Ley 7/2018): Incluye violencia Física + Psicológica + Económica + Sexual + Vicaria (con o sin relación previa de pareja; hijas/os son víctimas directas)."
+      ],
+      "normativeRefs": [
+        "Arts. 1, 1 bis y 3 Ley 13/2007 (consolidada Ley 7/2018)",
+        "Art. 1 LO 1/2004"
+      ]
+    },
+    {
+      "id": "T07-EP3",
+      "title": "T07-EP3: Protocolo Andaluz para la Actuación Sanitaria ante la Violencia de Género y Plan de Igualdad SAS",
+      "contentHtml": "<h4>1. Actuación Sanitaria en el SSPA ante la Violencia de Género</h4><p>Los servicios sanitarios (Atención Primaria y Urgencias) son con frecuencia la <strong>primera puerta a la que acude una mujer víctima de maltrato</strong> (por síntomas psicosomáticos crónicos, ansiedad, cefaleas o lesiones físicas). El <strong>Protocolo Andaluz para la Actuación Sanitaria ante la Violencia de Género</strong> y la Red Andaluza de Formación Contra el Maltrato a las Mujeres (<strong>Red FORMMA</strong>) establecen pautas estrictas:</p><ul><li><strong>Entrevista en privacidad absoluta:</strong> Atender siempre a la mujer <strong>A SOLAS</strong> (invitando con naturalidad asistencial al acompañante/pareja a esperar fuera; jamás preguntar por maltrato delante de la pareja ni utilizar a sus hijos/as como traductores).</li><li><strong>Actitud profesional:</strong> Escucha activa empática, no culpabilizar ni juzgar sus decisiones, creer su relato, garantizar confidencialidad y valorar el <strong>riesgo vital extremo</strong> (amenazas de muerte, armas, embarazo, escalada reciente, intento de separación).</li><li><strong>Registro en Diraya y Parte al Juzgado de Guardia:</strong><ul><li>Si existen lesiones físicas o sospecha fundada de delito/riesgo grave: emisión por el personal facultativo del <strong>Parte al Juzgado de Guardia</strong> (informando siempre previamente a la mujer) y activación, si hay agresión sexual aguda o riesgo inmediato, de las Fuerzas y Cuerpos de Seguridad / Médico Forense (conservando muestras biológicas/ropa en bolsa de papel transpirable, <strong>sin lavar ni duchar a la víctima antes de la toma forense de muestras</strong> en agresión sexual reciente).</li><li>Derivación coordinada a Trabajo Social sanitario, Centros Municipales de Información a la Mujer (CMIM), IAM y teléfono gratuito confidencial 24 h (<strong>900 200 999 en Andalucía</strong> y <strong>016 estatal</strong>, que no dejan rastro en factura telefónica).</li></ul></li><li><strong>Equipos Provinciales de Atención a la Mujer y Familia (Equipos de Referencia VG en el SAS):</strong> Equipos multidisciplinares (enfermería, trabajo social, psicología/medicina) desplegados en Distritos y Áreas del SAS para acompañamiento especializado.</li></ul><h4>2. Plan de Igualdad del Servicio Andaluz de Salud</h4><p>Integra medidas de acceso/promoción sin sesgo, conciliación y corresponsabilidad, lenguaje no sexista, protección retributiva durante embarazo/lactancia de riesgo y el <strong>Protocolo de prevención y actuación frente al acoso sexual y por razón de sexo o identidad/orientación en el SAS</strong>.</p>",
+      "tcaeRole": "En Urgencias o Consulta, el TCAE facilita de forma discreta que la mujer pase SOLA al box de exploración, cuida su intimidad y confort emocional, y ante una agresión sexual aguda recuerda una regla forense vital: NO lavar a la paciente ni guardar su ropa húmeda en bolsas de plástico cerradas (que pudren el ADN por hongos/humedad), sino en BOLSAS DE PAPEL rotuladas con cadena de custodia.",
+      "keyTrap": "DOS DETALLES CLÍNICOS DE EXAMEN EN VIOLENCIA DE GÉNERO / SEXUAL: 1) Teléfono andaluz específico del IAM 24 h = 900 200 999 (junto al 016 nacional). 2) En agresión sexual aguda, la ropa con restos biológicos se guarda en BOLSA DE PAPEL (nunca plástico hermético) y no se realiza higiene genital previa a la exploración médico-forense.",
+      "mnemonics": [
+        "Teléfonos VG: 016 (Estatal) y 900 200 999 (IAM Andalucía). Red formativa SSPA = Red FORMMA.",
+        "Agresión sexual aguda: Entrevista A SOLAS + Sin lavado previo a forense + Ropa en BOLSA DE PAPEL."
+      ],
+      "normativeRefs": [
+        "Protocolo Andaluz Actuación Sanitaria ante Violencia de Género SSPA",
+        "Arts. 27-31 Ley 13/2007"
+      ]
+    }
+  ],
+  "expressSummary": [
+    "Ley 12/2007 Igualdad Andalucía (mod. Ley 9/2018): Representación equilibrada = ningún sexo >60 % ni <40 %. Discriminación indirecta = criterio aparentemente neutro que genera desventaja. Transversalidad = enfoque de género en todas las políticas + Informe de Impacto de Género. Plan Estratégico = aprobado por Consejo de Gobierno cada 4 años.",
+    "Órganos igualdad Andalucía: Instituto Andaluz de la Mujer (IAM), Unidades de Igualdad en Consejerías, Comisión Impacto Género en Presupuestos y Consejo Andaluz de Participación de las Mujeres (CAPM).",
+    "Ley 13/2007 Violencia Género Andalucía (mod. Ley 7/2018): Amplía el concepto más allá de la pareja/expareja (incluye violencia sexual, trata, MGF, ciberviolencia sin relación afectiva previa), reconoce la violencia económica y la violencia vicaria, y declara víctimas directas a las hijas e hijos menores.",
+    "Protocolo Sanitario SSPA (Red FORMMA): Entrevistar SIEMPRE a solas (nunca usar hijos como intérpretes), valorar riesgo vital, registro en Diraya, Parte médico al Juzgado de Guardia, derivación a Trabajo Social / Equipos VG SAS y teléfonos 900 200 999 (Andalucía) / 016. En agresión sexual reciente: no lavar antes del forense y guardar ropa en bolsas de papel."
+  ],
+  "examRadar": [
+    {
+      "questionPattern": "Porcentaje de Representación Equilibrada y Discriminación Directa vs Indirecta (Ley 12/2007)",
+      "whatTribunalAsks": "¿Qué se entiende por representación equilibrada según la Ley 12/2007 de Igualdad de Andalucía?",
+      "classicTrap": "Contestar 'exactamente un 50 % de mujeres y un 50 % de hombres' o 'al menos un 30 %'.",
+      "goldenAnswer": "Aquella situación en la que en el conjunto al que se refiera cada sexo ni supere el 60 % ni sea menos del 40 %.",
+      "frequencyTag": "Cae de forma constante en Parte Común SAS"
+    },
+    {
+      "questionPattern": "Novedades de la Ley 7/2018 en la Ley 13/2007 de Violencia de Género de Andalucía",
+      "whatTribunalAsks": "Según la vigente Ley 13/2007 de Andalucía, ¿se exige que exista o haya existido relación de pareja para considerar violencia de género una agresión sexual, y qué consideración tienen los hijos menores?",
+      "classicTrap": "Responder conforme a la LO 1/2004 estatal diciendo que solo es violencia de género si el agresor es pareja o expareja.",
+      "goldenAnswer": "Tras la reforma por Ley 7/2018, la ley andaluza incluye actos de violencia machista (sexual, trata, MGF, etc.) aunque NO exista relación de pareja previa, tipifica la violencia económica y vicaria, y considera víctimas directas a las hijas e hijos menores.",
+      "frequencyTag": "Frecuencia muy alta"
+    }
+  ],
+  "comparisonTables": [
+    {
+      "title": " Conceptos Diferenciales de Igualdad y Violencia de Género para Test SAS",
+      "headers": [
+        "Concepto Legal",
+        "Definición Clave que Pregunta el Tribunal"
+      ],
+      "rows": [
+        [
+          "Discriminación Directa (Ley 12/2007)",
+          "Trato menos favorable en atención a su sexo (incluye todo trato desfavorable por embarazo o maternidad)"
+        ],
+        [
+          "Discriminación Indirecta (Ley 12/2007)",
+          "Disposición, criterio o práctica APARENTEMENTE NEUTROS que ponen a un sexo en desventaja particular"
+        ],
+        [
+          "Representación Equilibrada",
+          "Cada sexo ni supera el 60 % ni es inferior al 40 % (regla 60/40)"
+        ],
+        [
+          "Acoso Sexual vs Por Razón de Sexo",
+          "Acoso sexual = comportamiento de índole sexual; Por razón de sexo = en función del sexo sin índole sexual"
+        ],
+        [
+          "Violencia Económica (Ley 13/2007)",
+          "Privación intencionada y no justificada legalmente de recursos para el bienestar de la mujer o sus hijos/as"
+        ],
+        [
+          "Violencia Vicaria (Ley 13/2007)",
+          "Violencia ejercida sobre las hijas e hijos (percibidos como instrumento) con el fin de dañar a la mujer"
+        ]
+      ]
+    }
+  ],
+  "mindMap": {
+    "id": "mm-t07",
+    "label": "Tema 7: Igualdad (Ley 12/2007) y Violencia Género (Ley 13/2007)",
+    "detail": "Reformas Ley 9/2018 y Ley 7/2018 · Protocolo SSPA",
+    "children": [
+      {
+        "id": "mm-t07-1",
+        "label": "Ley 12/2007 Igualdad",
+        "detail": "Equilibrada 60/40 · Indirecta (neutro) · Transversalidad · Plan cada 4 años · IAM"
+      },
+      {
+        "id": "mm-t07-2",
+        "label": "Ley 13/2007 Violencia Género",
+        "detail": "Con o sin relación pareja · Física, Psicológica, Económica, Sexual, Vicaria · Hijos víctimas directas"
+      },
+      {
+        "id": "mm-t07-3",
+        "label": "Protocolo Sanitario SSPA",
+        "detail": "Entrevista A SOLAS · Red FORMMA · Tel. 900 200 999 / 016 · Agresión sexual: bolsa papel, sin lavar"
+      }
+    ]
+  },
+  "visualThinkingType": "igualdad_violencia_andalucia"
+}

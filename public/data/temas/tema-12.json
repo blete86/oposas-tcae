@@ -1,0 +1,137 @@
+{
+  "id": 12,
+  "code": "T12",
+  "title": "Trabajo en equipo, comunicación, Plan de Humanización del SSPA y Estrategia para la Seguridad del Paciente",
+  "block": "especifico",
+  "version": "1.1.0",
+  "lastReviewed": "2026-12-10",
+  "status": "validado",
+  "sources": [
+    "Plan de Humanización del Sistema Sanitario Público de Andalucía (Consejería competente en Salud)",
+    "Estrategia para la Seguridad del Paciente del SSPA (Observatorio para la Seguridad del Paciente de Andalucía)",
+    "Estatuto de Personal Sanitario no Facultativo (Arts. 74-85 históricos vigentes como marco referencial de funciones TCAE junto al RD 546/1995 del título TCAE)"
+  ],
+  "objectives": [
+    "Diferenciar grupo de trabajo frente a equipo multidisciplinar/interdisciplinar, y delimitar con nitidez las funciones propias, delegadas y prohibidas del TCAE.",
+    "Dominar las habilidades de comunicación terapéutica (escucha activa, empatía, asertividad, comunicación no verbal) y las 4 áreas estratégicas del Plan de Humanización del SSPA.",
+    "Memorizar las líneas críticas de la Estrategia para la Seguridad del Paciente de Andalucía: identificación inequívoca, transferencia estructurada SBAR/IDEAS, medicamentos de alto riesgo (MAR), listado de verificación quirúrgica (LVQ) y notificación no punitiva de incidentes."
+  ],
+  "sections": [
+    {
+      "id": "T12-EP1",
+      "title": "T12-EP1: Trabajo en Equipo Multidisciplinar y Límites Competenciales del TCAE",
+      "contentHtml": "<h4>1. Grupo vs Equipo Multidisciplinar / Interdisciplinar</h4><ul><li>En un simple <em>grupo</em> cada individuo trabaja de forma independiente sumando tareas individuales; en un <strong>equipo asistencial interdisciplinar</strong> existe un <strong>objetivo común centrado en el paciente</strong>, sinergia, roles complementarios definidos, comunicación bidireccional fluida y corresponsabilidad en la continuidad de cuidados.</li><li><strong>Funciones y Límites Competenciales del TCAE (¡Foco directo de casos prácticos SAS!):</strong><ul><li><em>Funciones asistenciales propias o bajo supervisión de Enfermería:</em> Higiene y aseo del paciente, hechura de camas, cambios posturales y prevención de UPP, apoyo en alimentación oral y cuidados básicos en enteral, colocación de cuñas/botellas y cuidados externos del sondaje/bolsa, administración de enemas de limpieza, colaboración en toma y registro de constantes vitales/somatometría, recogida/transporte de muestras no invasivas, limpieza/desinfección/esterilización de instrumental, reposición de carros/almacenes y acompañamiento emocional.</li><li><strong>Actuaciones EXPRESAMENTE EXCLUIDAS / PROHIBIDAS al TCAE (competencia de Enfermería o Medicina):</strong> Punción venosa o arterial, administración de medicación por vía parenteral (intravenosa, intramuscular, subcutánea, intradérmica), canalización de catéteres o inserción técnica estéril de sonda vesical/nasogástrica, realización de escarificaciones o suturas y aplicación de tratamientos curativos complejos sin supervisión facultativa/enfermera.</li></ul></li></ul>",
+      "keyTrap": "EN CASOS PRÁCTICOS SAS: Si un enunciado plantea 'en plena urgencia o sobrecarga de planta se pide al TCAE que pinche una heparina subcutánea, canalice una vía periférica o inserte una sonda Foley', la respuesta correcta es SIEMPRE que excede sus competencias profesionales y corresponde a Enfermería (el TCAE prepara el material, acomoda al paciente y colabora durante la técnica).",
+      "mnemonics": [
+        "Límite legal TCAE: CERO agujas parenterales (IV, IM, SC, ID) y CERO inserción de sondas invasivas (SNG/Foley); el TCAE prepara el campo, asiste y cuida el mantenimiento externo."
+      ],
+      "normativeRefs": [
+        "RD 546/1995 Título TCAE",
+        "Ley 44/2003 de Ordenación de las Profesiones Sanitarias (LOPS)"
+      ]
+    },
+    {
+      "id": "T12-EP2",
+      "title": "T12-EP2: Comunicación Terapéutica y Plan de Humanización del SSPA",
+      "contentHtml": "<h4>1. Habilidades de Comunicación Terapéutica con el Paciente y Familia</h4><ul><li><strong>Empatía vs Simpatía:</strong> La <em>empatía</em> es la capacidad cognitiva y afectiva de ponerse en el lugar del paciente comprendiendo sus emociones sin perder la objetividad terapéutica ni sobreimplicarse emocionalmente.</li><li><strong>Escucha Activa:</strong> Escuchar con atención plena verbal y no verbal (contacto visual, postura abierta inclinada ligeramente, asentir, <strong>parafrasear</strong> para confirmar comprensión, hacer preguntas abiertas, respetar silencios terapéuticos y <strong>evitar juzgar, interrumpir o dar falsas esperanzas banales</strong> como «no te preocupes, seguro que no es nada»).</li><li><strong>Estilos comunicativos:</strong> Frente al estilo <em>pasivo/inhibido</em> y al <em>agresivo</em>, el profesional entrena la <strong>ASERTIVIDAD</strong> (expresar criterios, límites y derechos propios de forma clara, serena y respetuosa sin agredir ni someterse; técnicas como el «disco rayado» o el «banco de niebla» ante demandas hostiles).</li><li><strong>Componentes no verbales:</strong> <em>Kinesia</em> (gestos, expresión facial, mirada, postura), <em>Proxémica</em> (manejo del espacio interpersonal/íntimo, pidiendo permiso siempre antes de invadir el espacio íntimo en el aseo) y <em>Paralingüística</em> (tono, volumen, velocidad y pausas de la voz).</li></ul><h4>2. El Plan de Humanización del Sistema Sanitario Público de Andalucía</h4><p>Sitúa la <strong>dignidad de la persona, la equidad, la participación y la calidez humana</strong> en el centro de la asistencia, estructurándose en <strong>4 grandes Áreas Estratégicas (¡Muy preguntadas!)</strong>:</p><ol><li><strong>Área Organizativa:</strong> Accesibilidad, gestión de tiempos de espera, continuidad asistencial, acompañamiento flexible (UCI de puertas abiertas, parto/pediatría, final de la vida).</li><li><strong>Área Estructural:</strong> Espacios físicos amables, confort acústico (reducción de ruido nocturno en plantas), iluminación natural, señalización accesible e intimidad (habitaciones individuales en situaciones de especial vulnerabilidad).</li><li><strong>Área Asistencial:</strong> Atención centrada en la persona, decisiones compartidas, control del dolor, adecuación del esfuerzo terapéutico y respeto a valores/Voluntad Vital Anticipada.</li><li><strong>Área Relacional:</strong> Cultura de buen trato, comunicación empática, formación en competencias relacionales y <strong>cuidado emocional de los propios profesionales</strong> (prevención del desgaste por empatía y <em>burnout</em>).</li></ol>",
+      "keyTrap": "Recuerda las 4 Áreas del Plan de Humanización del SSPA ('O-E-A-R'): Organizativa, Estructural, Asistencial y Relacional.",
+      "mnemonics": [
+        "4 Áreas Plan Humanización SSPA = 'O-E-A-R': Organizativa, Estructural, Asistencial y Relacional."
+      ],
+      "normativeRefs": [
+        "Plan de Humanización del SSPA"
+      ]
+    },
+    {
+      "id": "T12-EP3",
+      "title": "T12-EP3: Estrategia para la Seguridad del Paciente de Andalucía: Prácticas Seguras",
+      "contentHtml": "<p>Impulsada junto al <strong>Observatorio para la Seguridad del Paciente de Andalucía</strong>, promueve una <strong>cultura de seguridad proactiva y NO punitiva</strong> orientada a aprender de los errores del sistema (Modelo del «Queso Suizo» de James Reason).</p><h4>1. Conceptos Clave de Taxonomía OMS en Seguridad del Paciente</h4><ul><li><strong>Incidente relacionado con la seguridad del paciente:</strong> Evento o circunstancia que ha ocasionado o podría haber ocasionado un daño innecesario a un paciente. Se divide en:<ul><li><em>Cuasiincidente (Near miss):</em> No llega a alcanzar al paciente (ej. se detecta el fármaco equivocado antes de dárselo).</li><li><em>Incidente sin daño:</em> Alcanza al paciente pero no le provoca daño apreciable.</li><li><strong>Evento Adverso (EA):</strong> Incidente que <strong>SÍ produce daño</strong> no intencionado al paciente derivado de la asistencia sanitaria y no de su enfermedad de base (si es grave con muerte o daño permanente se denomina <strong>Evento Centinela</strong>).</li></ul></li></ul><h4>2. Prácticas Seguras Corporativas de Obligado Conocimiento por el TCAE</h4><ul><li><strong>1. Identificación Inequívoca del Paciente:</strong> Uso obligatorio de <strong>pulsera identificativa</strong> verificando al menos <strong>2 identificadores</strong> inequívocos (nombre y apellidos + fecha de nacimiento y/o NUHSA). <strong>¡PROHIBIDO identificar nunca a un paciente por su número de cama o habitación!</strong> («el de la 304B»).</li><li><strong>2. Comunicación efectiva en el cambio de turno / transferencia (Técnica SBAR / IDEAS):</strong><ul><li><em>SBAR:</em> <strong>S</strong>ituation (Situación), <strong>B</strong>ackground (Antecedentes), <strong>A</strong>ssessment (Evaluación), <strong>R</strong>ecommendation (Recomendación).</li><li><em>Adaptación española IDEAS:</em> <strong>I</strong>dentificación, <strong>D</strong>iagnóstico, <strong>E</strong>stado, <strong>A</strong>ctuaciones, <strong>S</strong>ignos de alarma.</li></ul></li><li><strong>3. Uso seguro de Medicamentos de Alto Riesgo (MAR) e Higiene de Manos:</strong> Separación y etiquetado de alerta de electrolitos concentrados (cloruro potásico IV nunca en botiquines generales sin control), anticoagulantes, insulinas, opioides y citostáticos, más conciliación de la medicación.</li><li><strong>4. Cirugía Segura (Listado de Verificación Quirúrgica — LVQ / Checklist OMS en 3 fases):</strong> 1.ª <em>Entrada</em> (antes de inducción anestésica), 2.ª <em>Pausa quirúrgica</em> (antes de incisión cutánea) y 3.ª <em>Salida</em> (antes de que el paciente abandone quirófano, incluyendo recuento exacto de gasas, compresas, agujas e instrumental).</li><li><strong>5. Sistema de Notificación de Incidentes:</strong> Voluntario, confidencial/anónimo y <strong>no punitivo</strong> para rediseñar barreras preventivas (además de prevención de IRAS, UPP, caídas y contenciones).</li></ul>",
+      "tcaeRole": "Antes de trasladar a un paciente a quirófano/rayos, entregar una bandeja de dieta terapéutica o recoger una muestra, el TCAE comprueba activamente la pulsera identificativa (nombre + fecha nacimiento/NUHSA), jamás guiándose por el número de habitación o cama.",
+      "keyTrap": "TRES DARDOS DE SEGURIDAD DEL PACIENTE SAS: 1) El número de habitación o de cama NUNCA es un identificador válido de seguridad. 2) Evento Adverso = incidente que SÍ produce daño al paciente (si no produce daño es 'cuasiincidente' o 'incidente sin daño'). 3) Las 3 fases del Checklist Quirúrgico OMS son: Entrada (antes anestesia), Pausa quirúrgica (antes incisión) y Salida (antes salir de quirófano, con recuento de gasas/instrumental).",
+      "mnemonics": [
+        "Transferencia segura: SBAR (Situation-Background-Assessment-Recommendation) = IDEAS.",
+        "Identificación SAS: Mínimo 2 datos (Nombre + Fecha Nac./NUHSA) en pulsera · JAMÁS por nº de cama."
+      ],
+      "normativeRefs": [
+        "Estrategia para la Seguridad del Paciente del SSPA"
+      ]
+    }
+  ],
+  "expressSummary": [
+    "Límites TCAE: Colabora en cuidados básicos, higiene, movilización, constantes, muestras no invasivas, enemas y esterilización; tiene PROHIBIDAS punciones venosas/arteriales, medicación parenteral (IV/IM/SC/ID) e inserción de sondas invasivas.",
+    "Comunicación terapéutica: Empatía, escucha activa (parafrasear, no juzgar ni banalizar), asertividad y control de kinesia (gestos), proxémica (espacio) y paralingüística (tono/voz).",
+    "Plan de Humanización del SSPA: 4 Áreas Estratégicas -> Organizativa, Estructural, Asistencial y Relacional ('O-E-A-R').",
+    "Seguridad del Paciente SSPA: Cultura no punitiva (Modelo Queso Suizo de Reason). Evento Adverso = incidente que SÍ causa daño al paciente.",
+    "Prácticas seguras clave: 1) Identificación inequívoca con pulsera y >=2 identificadores (JAMÁS por número de cama/habitación); 2) Transferencia estructurada SBAR / IDEAS; 3) Checklist quirúrgico OMS en 3 tiempos (Entrada, Pausa quirúrgica y Salida con recuento de gasas); 4) Control de Medicamentos de Alto Riesgo y notificación voluntaria confidencial."
+  ],
+  "examRadar": [
+    {
+      "questionPattern": "Identificación inequívoca del paciente y taxonomía de Eventos Adversos",
+      "whatTribunalAsks": "¿Qué dato NUNCA debe utilizarse para identificar a un paciente antes de un procedimiento y qué diferencia un incidente sin daño de un evento adverso?",
+      "classicTrap": "Aceptar 'número de habitación y cama' como segundo identificador, o llamar evento adverso a un error interceptado antes de tocar al paciente.",
+      "goldenAnswer": "Jamás se identifica por número de cama o habitación (deben usarse al menos 2 identificadores personales como nombre/apellidos, fecha de nacimiento o NUHSA). Solo es Evento Adverso cuando el incidente llega al paciente y le produce DAÑO real.",
+      "frequencyTag": "Cae en casi todas las convocatorias SAS"
+    },
+    {
+      "questionPattern": "Las 4 áreas del Plan de Humanización del SSPA y herramienta SBAR/IDEAS",
+      "whatTribunalAsks": "¿Cuáles son las cuatro áreas del Plan de Humanización del SSPA y para qué sirve la técnica SBAR (o IDEAS)?",
+      "classicTrap": "Inventar áreas económicas/financieras en el Plan de Humanización o decir que SBAR es una escala de úlceras.",
+      "goldenAnswer": "Las 4 áreas son Organizativa, Estructural, Asistencial y Relacional. SBAR/IDEAS es la herramienta estandarizada de comunicación estructurada en la transferencia de información clínica entre profesionales/turnos.",
+      "frequencyTag": "Frecuencia muy alta"
+    }
+  ],
+  "comparisonTables": [
+    {
+      "title": "Taxonomía OMS de Seguridad del Paciente y Límites TCAE",
+      "headers": [
+        "Concepto",
+        "Definición Clave en Examen SAS"
+      ],
+      "rows": [
+        [
+          "Cuasiincidente (Near miss)",
+          "Incidente detectado a tiempo que NO llega a alcanzar al paciente"
+        ],
+        [
+          "Incidente sin daño",
+          "Alcanza al paciente pero NO le ocasiona ningún daño apreciable"
+        ],
+        [
+          "Evento Adverso (EA)",
+          "Incidente derivado de la asistencia que SÍ ocasiona daño innecesario al paciente"
+        ],
+        [
+          "Evento Centinela",
+          "Evento adverso grave inesperado que produce muerte o daño físico/psíquico grave permanente"
+        ],
+        [
+          "SBAR / IDEAS",
+          "Comunicación segura en cambios de turno: Situación, Antecedentes, Evaluación y Recomendación"
+        ]
+      ]
+    }
+  ],
+  "mindMap": {
+    "id": "mm-t12",
+    "label": "Tema 12: Equipo, Comunicación, Humanización y Seguridad",
+    "detail": "Límites TCAE · Plan Humanización · Estrategia Seguridad SSPA",
+    "children": [
+      {
+        "id": "mm-t12-1",
+        "label": "Equipo y Comunicación",
+        "detail": "Prohibido al TCAE vía parenteral/sondar · Asertividad · Kinesia/Proxémica/Paralingüística"
+      },
+      {
+        "id": "mm-t12-2",
+        "label": "Plan Humanización SSPA",
+        "detail": "4 Áreas O-E-A-R: Organizativa, Estructural, Asistencial y Relacional"
+      },
+      {
+        "id": "mm-t12-3",
+        "label": "Seguridad del Paciente",
+        "detail": "Evento Adverso = daño · Pulsera >=2 datos (NO cama) · SBAR/IDEAS · Checklist 3 fases"
+      }
+    ]
+  },
+  "visualThinkingType": "diraya_humanizacion_seguridad"
+}

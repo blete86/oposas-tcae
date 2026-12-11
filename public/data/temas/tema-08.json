@@ -1,0 +1,140 @@
+{
+  "id": 8,
+  "code": "T08",
+  "title": "Régimen jurídico del personal: Ley 55/2003 del Estatuto Marco del personal estatutario de los servicios de salud",
+  "block": "comun",
+  "version": "1.1.0",
+  "lastReviewed": "2026-12-10",
+  "status": "validado",
+  "sources": [
+    "Ley 55/2003, de 16 de diciembre, del Estatuto Marco del personal estatutario de los servicios de salud (texto consolidado con RDL 12/2022)",
+    "RDL 5/2015 TREBEP y Ley 53/1984 de Incompatibilidades"
+  ],
+  "objectives": [
+    "Clasificar legalmente al TCAE (Personal Estatutario Sanitario de FP Grado Medio, Técnico Subgrupo C2, Art. 6.2.b) y dominar los topes de interinidad tras el RDL 12/2022 (vacante 3a, programa 3a, acumulación tareas 9m en 18m).",
+    "Dominar adquisición y pérdida de la condición de fijo (Art. 21), jornada/descansos y situaciones administrativas (excedencia interés particular 5a/2a; suspensión firme >6m pierde puesto).",
+    "Memorizar el régimen disciplinario específico de la Ley 55/2003: faltas, sanciones y prescripción (faltas 4a/2a/6m; sanciones 4a/2a/1a)."
+  ],
+  "sections": [
+    {
+      "id": "T08-EP1",
+      "title": "T08-EP1: Clasificación (Reforma RDL 12/2022), Adquisición y Pérdida de la Condición (Arts. 5-28)",
+      "contentHtml": "<ul><li><strong>Encuadramiento del TCAE (Art. 6.2.b Ley 55/2003):</strong> Personal Estatutario <strong>Sanitario de Formación Profesional de Grado Medio (Técnico, Subgrupo C2)</strong>.</li><li><strong>Reforma de temporalidad (RDL 12/2022 — Arts. 9 y 9 bis):</strong> Se suprimió el antiguo nombramiento eventual. El <strong>personal estatutario interino (Art. 9)</strong> solo cabe en 3 supuestos tasados: <strong>1) Vacante</strong> (máximo <strong>3 años</strong>), <strong>2) Programas temporales</strong> (máximo <strong>3 años</strong>) y <strong>3) Exceso o acumulación de tareas</strong> (máximo <strong>9 meses dentro de un período de 18 meses</strong>). El <strong>sustituto (Art. 9 bis)</strong> cubre vacaciones, permisos, dispensas, reducciones o selección (máx. 3 años).</li><li><strong>Pérdida de condición de fijo (Art. 21 — 5 causas):</strong> 1) <strong>Renuncia escrita</strong> (solicitar mín. <strong>15 días</strong> antes; no inhabilita para volver a opositar), 2) Pérdida de nacionalidad, 3) <strong>Separación del servicio</strong> firme, 4) Pena de inhabilitación absoluta o especial firme, y 5) <strong>Jubilación</strong> (forzosa a los 65 años, prorrogable voluntariamente hasta los <strong>70 años</strong> si conserva capacidad funcional, Art. 26.2) o incapacidad permanente.</li></ul>",
+      "keyTrap": "Tras el RDL 12/2022 ya NO existe personal eventual y el tope por exceso o acumulación de tareas es de 9 MESES en un periodo de 18 MESES (no 12 en 24).",
+      "mnemonics": [
+        "Interino Art. 9: Vacante 3a | Programa 3a | Acumulación 9m en 18m. Pérdida fijo: Re-Na-Se-In-Ju."
+      ],
+      "normativeRefs": [
+        "Arts. 5, 6, 8, 9, 9 bis y 20-28 Ley 55/2003"
+      ]
+    },
+    {
+      "id": "T08-EP2",
+      "title": "T08-EP2: Selección, Promoción Interna, Jornada y Situaciones Administrativas (Arts. 29-69)",
+      "contentHtml": "<ul><li><strong>Selección y Promoción Interna:</strong> Sistema general = <strong>concurso-oposición</strong> (Art. 31). En <em>Promoción Interna Temporal</em> (Art. 35) se cobran las retribuciones de la categoría superior <strong>excepto los trienios</strong>, que siguen siendo los del nombramiento fijo original.</li><li><strong>Jornada y descansos (Arts. 46-53):</strong> Pausa no inferior a <strong>15 minutos</strong> si la jornada continuada excede de <strong>6 horas</strong>; descanso diario entre jornadas mínimo <strong>12 horas</strong>; descanso semanal 24 h + 12 h = <strong>36 horas</strong>; tope ordinaria + complementaria = <strong>48 horas semanales</strong> en cómputo semestral.</li><li><strong>Situaciones Administrativas (Art. 62):</strong> 1) Servicio activo; 2) <strong>Servicios especiales</strong> (computa antigüedad/carrera y reserva misma plaza y localidad); 3) Servicios bajo otro régimen jurídico (reserva 3 primeros años); 4) Excedencia por servicios en el sector público; 5) <strong>Excedencia voluntaria por interés particular</strong> (exige <strong>5 años inmediatamente anteriores</strong> de servicios efectivos en AA.PP. y permanencia mínima de <strong>2 años</strong>, sin reserva ni antigüedad; la de agrupación familiar NO exige los 5 años); y 6) <strong>Suspensión de funciones</strong> (si la suspensión firme supera los <strong>6 meses</strong>, conlleva la <strong>pérdida del puesto de trabajo</strong>/destino).</li></ul>",
+      "keyTrap": "Excedencia voluntaria por interés particular = 5 años previos trabajados y 2 años mínimos de permanencia. Suspensión firme > 6 meses = pérdida del puesto de trabajo.",
+      "mnemonics": [
+        "Excedencia interés particular = '5 previos - 2 mínimo'. Suspensión > 6m = adiós al destino."
+      ],
+      "normativeRefs": [
+        "Arts. 29-39, 46-53 y 62-69 Ley 55/2003"
+      ]
+    },
+    {
+      "id": "T08-EP3",
+      "title": "T08-EP3: Régimen Disciplinario (Faltas, Sanciones y Prescripción) e Incompatibilidades (Arts. 70-77)",
+      "contentHtml": "<ul><li><strong>Faltas por ausencia injustificada y confidencialidad (Art. 72):</strong><ul><li><strong>Muy Grave:</strong> Abandono del servicio, ausencia <strong>&gt; 5 días continuados (6+) o 7 faltas en 2 meses</strong>, y el <strong>quebranto de la debida reserva respecto a la intimidad/proceso clínico de los usuarios</strong>.</li><li><strong>Grave:</strong> Ausencia injustificada <strong>&gt; 3 días continuados (4 o 5 días) o 5-6 faltas en 2 meses</strong>, falta de obediencia debida o grave desconsideración.</li><li><strong>Leve:</strong> Ausencia de 1 a 3 días continuados (o hasta 4 en 2 meses), incumplimiento leve de horario o incorrección.</li></ul></li><li><strong>Sanciones (Art. 73):</strong> <em>Separación del servicio</em> (solo MG: 6 años fuera), <em>Traslado forzoso con cambio de localidad</em> (MG máx. 4a sin volver / G máx. 2a), <em>Suspensión de funciones</em> (MG de &gt;2 a 6 años / G hasta 2 años) y <em>Apercibimiento</em> (solo Leves, <strong>siempre por escrito</strong>).</li><li><strong>Prescripción en Ley 55/2003 (Arts. 72.5 y 73.2):</strong><ul><li><strong>FALTAS:</strong> Muy graves = <strong>4 años</strong> | Graves = <strong>2 años</strong> | Leves = <strong>6 meses</strong>.</li><li><strong>SANCIONES:</strong> Muy graves = <strong>4 años</strong> | Graves = <strong>2 años</strong> | Leves = <strong>1 año</strong>.</li><li><strong>Cancelación de oficio tras cumplir sanción (Art. 75.3):</strong> 4 años (MG), 2 años (G) y 6 meses (L). La separación del servicio <strong>nunca se cancela</strong>.</li></ul></li></ul>",
+      "tcaeRole": "Acceder en Diraya a la historia clínica de un conocido o familiar sin vínculo asistencial es falta MUY GRAVE (Art. 72.2.c Ley 55/2003), además de delito penal.",
+      "keyTrap": "No confundas con el TREBEP: en el Estatuto Marco (Ley 55/2003) las faltas muy graves prescriben a los 4 AÑOS (no a los 3), las graves a los 2 años y las leves a los 6 meses; y las sanciones leves prescriben al AÑO.",
+      "mnemonics": [
+        "Prescripción Faltas Ley 55/2003 = '4a - 2a - 6m'. Prescripción Sanciones = '4a - 2a - 1a'."
+      ],
+      "normativeRefs": [
+        "Arts. 70 a 77 Ley 55/2003",
+        "Ley 53/1984"
+      ]
+    }
+  ],
+  "expressSummary": [
+    "TCAE = Personal Estatutario Sanitario FP Grado Medio (Técnico C2, Art. 6.2.b). Selección general: concurso-oposición.",
+    "Interinidad tras RDL 12/2022 (Art. 9): Vacante máx. 3 años, Programa temporal máx. 3 años, Exceso/acumulación tareas máx. 9 meses en 18 meses.",
+    "Jornada: Pausa >=15 min si >6 h seguidas; descanso diario 12 h; semanal 36 h; máximo semestral 48 h/sem. Renuncia escrita: avisar mín. 15 días antes.",
+    "Excedencia interés particular: 5 años previos efectivos y mín. 2 años de permanencia. Suspensión firme > 6 meses implica pérdida del puesto.",
+    "Ausencias injustificadas: 1-3 días = Leve; >3 días (4-5) o 5 en 2m = Grave; >5 días (6+) o 7 en 2m = Muy Grave.",
+    "Prescripción Ley 55/2003: Faltas -> 4 años (MG), 2 años (G), 6 meses (L). Sanciones -> 4 años (MG), 2 años (G), 1 año (L)."
+  ],
+  "examRadar": [
+    {
+      "questionPattern": "Prescripción de faltas y sanciones en la Ley 55/2003",
+      "whatTribunalAsks": "¿En qué plazos prescriben las faltas disciplinarias en el Estatuto Marco?",
+      "classicTrap": "Marcar 3 años / 2 años / 6 meses (TREBEP).",
+      "goldenAnswer": "Muy graves a los 4 años, graves a los 2 años y leves a los 6 meses (y las sanciones a los 4 años, 2 años y 1 año).",
+      "frequencyTag": "Frecuencia altísima"
+    },
+    {
+      "questionPattern": "Tope de interinidad por acumulación de tareas tras RDL 12/2022",
+      "whatTribunalAsks": "Duración máxima del nombramiento interino por exceso o acumulación de tareas (Art. 9.1.c).",
+      "classicTrap": "Marcar 12 meses en 24 meses (antiguo eventual derogado).",
+      "goldenAnswer": "Máximo de 9 meses dentro de un período de 18 meses.",
+      "frequencyTag": "Foco caliente 2025-2027"
+    }
+  ],
+  "comparisonTables": [
+    {
+      "title": "Cuadro Maestro Disciplinario Ley 55/2003",
+      "headers": [
+        "Gravedad",
+        "Ausencias sin justificar",
+        "Prescripción FALTA",
+        "Prescripción SANCIÓN",
+        "Cancelación"
+      ],
+      "rows": [
+        [
+          "Muy Grave",
+          "> 5 días seguidos (6+) o 7 en 2 meses",
+          "4 años",
+          "4 años",
+          "4 años (Separación NO cancela)"
+        ],
+        [
+          "Grave",
+          "> 3 días seguidos (4-5) o 5-6 en 2 meses",
+          "2 años",
+          "2 años",
+          "2 años"
+        ],
+        [
+          "Leve",
+          "1 a 3 días seguidos (<=4 en 2 meses)",
+          "6 meses",
+          "1 año",
+          "6 meses (Apercibimiento escrito)"
+        ]
+      ]
+    }
+  ],
+  "mindMap": {
+    "id": "mm-t08",
+    "label": "Tema 8: Estatuto Marco (Ley 55/2003)",
+    "detail": "TCAE C2 · RDL 12/2022 · Régimen Disciplinario",
+    "children": [
+      {
+        "id": "mm-t08-1",
+        "label": "Vínculo e Interinidad",
+        "detail": "Vacante 3a · Programa 3a · Acumulación 9m en 18m · Renuncia 15d"
+      },
+      {
+        "id": "mm-t08-2",
+        "label": "Jornada y Situaciones",
+        "detail": ">6h pausa 15m · Diario 12h · Exc. interés part. 5a/2a · Susp. >6m pierde puesto"
+      },
+      {
+        "id": "mm-t08-3",
+        "label": "Disciplinario",
+        "detail": "Faltas: 4a / 2a / 6m · Sanciones: 4a / 2a / 1a · Apercibimiento escrito"
+      }
+    ]
+  },
+  "visualThinkingType": "estatuto_marco_disciplinario"
+}

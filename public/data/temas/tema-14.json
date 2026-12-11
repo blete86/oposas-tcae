@@ -1,0 +1,139 @@
+{
+  "id": 14,
+  "code": "T14",
+  "title": "Principios fundamentales de la Bioética, secreto profesional, conflictos éticos y Biobancos del SSPA",
+  "block": "especifico",
+  "version": "1.1.0",
+  "lastReviewed": "2026-12-10",
+  "status": "validado",
+  "sources": [
+    "Beauchamp y Childress (Principios de Ética Biomédica) y Jerarquía de Diego Gracia (Ética de mínimos vs Ética de máximos)",
+    "Estrategia de Bioética del Sistema Sanitario Público de Andalucía y Decreto 8/2020 (Órganos de Ética Asistencial y de la Investigación Biomédica en Andalucía)",
+    "Ley 14/2007 de Investigación Biomédica, Real Decreto 1716/2011 y Decreto 1/2013 por el que se regula el Biobanco del SSPA"
+  ],
+  "objectives": [
+    "Dominar los 4 Principios de la Bioética (No maleficencia, Justicia, Autonomía y Beneficencia) y la jerarquía española de Diego Gracia (Nivel 1 público de mínimos = No maleficencia y Justicia; Nivel 2 privado de máximos = Autonomía y Beneficencia).",
+    "Conocer el alcance legal del secreto profesional (y sus excepciones legales), la objeción de conciencia y el carácter consultivo (no vinculante) de los Comités de Ética Asistencial (CEA) en Andalucía.",
+    "Conocer la estructura, sede coordinadora en Granada y régimen gratuito de cesión de muestras del Biobanco del Sistema Sanitario Público de Andalucía (RD 1716/2011 y Decreto 1/2013)."
+  ],
+  "sections": [
+    {
+      "id": "T14-EP1",
+      "title": "T14-EP1: Los 4 Principios de la Bioética (Beauchamp y Childress) y la Jerarquía de Diego Gracia",
+      "contentHtml": "<p>El término <strong>Bioética</strong> fue acuñado en 1970/1971 por el oncólogo <strong>Van Rensselaer Potter</strong> (y sistematizado clínicamente tras el <strong>Informe Belmont de 1978</strong> sobre investigación en humanos —respeto a las personas, beneficencia y justicia— por <strong>Tom L. Beauchamp y James F. Childress</strong> en 1979).</p><h4>1. Los 4 Principios Clásicos de la Bioética</h4><ol><li><strong>No Maleficencia (<em>Primum non nocere</em>):</strong> Obligación absoluta de <strong>no hacer daño</strong> intencionadamente ni someter al paciente a riesgos innecesarios o prácticas contrarias a la <em>lex artis</em> (evitar encarnizamiento u obstinación terapéutica).</li><li><strong>Justicia:</strong> Distribución equitativa, no discriminatoria y eficiente de los recursos, cargas y prestaciones sanitarias (dar a cada paciente lo que necesita con igualdad de oportunidades).</li><li><strong>Autonomía:</strong> Respeto a la capacidad de autodeterminación de la persona libre e informada para decidir sobre su cuerpo, su salud y su vida (se materializa en el <strong>Consentimiento Informado</strong> y en la <strong>Voluntad Vital Anticipada</strong>).</li><li><strong>Beneficencia:</strong> Actuar buscando el mayor bien y bienestar del paciente, pero <strong>respetando su propio sistema de valores</strong> (la beneficencia sin contar con la autonomía del paciente degenera en <em>paternalismo médico</em>).</li></ol><h4>2. Jerarquización de Diego Gracia (¡Muy preguntada en oposiciones sanitarias españolas!)</h4><p>Ante un conflicto entre principios, el bioeticista español <strong>Diego Gracia</strong> los ordena en <strong>DOS NIVELES jerárquicos</strong>:</p><ul><li><strong>Nivel 1 — Ética de MÍNIMOS (Deberes públicos/universales exigibles coactivamente por la Ley, tienen prioridad jerárquica):</strong> <strong>NO MALEFICENCIA</strong> y <strong>JUSTICIA</strong>. (Ni siquiera aunque un paciente autónomo lo pida se puede hacer algo contrario a la ley/no maleficencia o quitar injustamente recursos a terceros).</li><li><strong>Nivel 2 — Ética de MÁXIMOS (Deberes privados/personales ligados al proyecto vital y valores de cada paciente):</strong> <strong>AUTONOMÍA</strong> y <strong>BENEFICENCIA</strong>.</li></ul>",
+      "keyTrap": "PREGUNTA CLÁSICA DE BIOÉTICA EN EL SAS: 1) ¿Quién acuñó el término 'Bioética'? -> Van Rensselaer Potter (mientras que los 4 principios clínicos los formularon Beauchamp y Childress a partir del Informe Belmont). 2) En la jerarquía de Diego Gracia, ¿qué dos principios forman el Nivel 1 o 'Ética de Mínimos'? -> NO MALEFICENCIA y JUSTICIA (y la 'Ética de Máximos' o Nivel 2 la forman Autonomía y Beneficencia).",
+      "mnemonics": [
+        "4 Principios Bioética: Nivel 1 Mínimos (Públicos) = NO MALEFICENCIA + JUSTICIA | Nivel 2 Máximos (Privados) = AUTONOMÍA + BENEFICENCIA."
+      ],
+      "normativeRefs": [
+        "Estrategia de Bioética del SSPA"
+      ]
+    },
+    {
+      "id": "T14-EP2",
+      "title": "T14-EP2: Secreto Profesional, Conflictos Éticos y Comités de Ética Asistencial en Andalucía (Decreto 8/2020)",
+      "contentHtml": "<h4>1. El Secreto Profesional Sanitario y sus Excepciones Legales</h4><ul><li>Es un deber ético, estatutario (falta muy grave en Ley 55/2003) y jurídico-penal (<strong>Art. 199.2 del Código Penal</strong>: pena de prisión e inhabilitación especial al profesional que divulgue los secretos de otra persona) que protege toda información conocida con motivo de la atención sanitaria, perdurando incluso <strong>después del fallecimiento del paciente</strong>.</li><li><strong>¿Cuándo cede legalmente el secreto profesional (excepciones tasadas)?</strong><ol><li>Ante riesgo grave para la <strong>salud pública o enfermedades de declaración obligatoria (EDO)</strong>.</li><li>Deber legal de denuncia de delitos públicos / <strong>parte de lesiones al Juzgado de Guardia</strong> (especialmente ante sospecha de maltrato infantil, violencia de género o agresión).</li><li>Cuando el profesional sea llamado a declarar como testigo/perito por imperativo judicial en los términos procesales, o para evitar un daño grave e inminente a un tercero identificado.</li></ol></li></ul><h4>2. Órganos de Ética en Andalucía (Decreto 8/2020, de 30 de enero)</h4><ul><li><strong>Comités de Ética Asistencial (CEA):</strong> Órganos colegiados, interdisciplinares (médicos, enfermería, cuidados/TCAE, juristas, ciudadanía lega) de deliberación y asesoramiento ante conflictos éticos clínicos (final de la vida, rechazo de tratamientos, limitación del esfuerzo terapéutico). <strong>¡Dato clave de examen!:</strong> Sus informes y recomendaciones son de carácter <strong>CONSULTIVO / ASESOR y NO VINCULANTES</strong>, y <strong>NO juzgan ni imponen sanciones disciplinarias</strong> ni sustituyen la decisión clínica o judicial.</li><li><strong>Comités de Ética de la Investigación / con medicamentos (CEI / CEIm):</strong> Evalúan y emiten dictamen (este <strong>SÍ es preceptivo y vinculante</strong> para poder iniciar un ensayo clínico o proyecto de investigación biomédica en humanos).</li><li><strong>Comité de Bioética de Andalucía (CBA):</strong> Máximo órgano colegiado consultivo autonómico adscrito a la Consejería competente en salud.</li></ul>",
+      "keyTrap": "DIFERENCIA CLAVE EN TEST: Los informes del Comité de Ética ASISTENCIAL (CEA) ante un dilema clínico NO son vinculantes (solo asesoran y no sancionan); en cambio, el dictamen favorable del Comité de Ética de la INVESTIGACIÓN (CEI/CEIm) SÍ es obligatorio/vinculante antes de empezar un ensayo clínico.",
+      "mnemonics": [
+        "CEA (Asistencial) = Consultivo, NO vinculante, NO sanciona | CEIm (Investigación) = Preceptivo y vinculante para investigar."
+      ],
+      "normativeRefs": [
+        "Decreto 8/2020 de Órganos de Ética en Andalucía",
+        "Art. 199.2 Código Penal"
+      ]
+    },
+    {
+      "id": "T14-EP3",
+      "title": "T14-EP3: Biobanco del Sistema Sanitario Público de Andalucía (RD 1716/2011 y Decreto 1/2013)",
+      "contentHtml": "<p>Regulado por la <strong>Ley 14/2007 de Investigación Biomédica</strong>, el <strong>Real Decreto 1716/2011</strong> y a nivel autonómico por el <strong>Decreto 1/2013, de 8 de enero</strong>, un <strong>Biobanco</strong> es un establecimiento público o privado, <strong>sin ánimo de lucro</strong>, que acoge una o varias colecciones de muestras biológicas de origen humano con fines de <strong>investigación biomédica</strong> (y en el caso andaluz integra también bancos con fines terapéuticos/asistenciales).</p><h4>Características Esenciales de Examen del Biobanco del SSPA</h4><ul><li><strong>Estructura en Red y Nodo Coordinador:</strong> El <strong>Biobanco del Sistema Sanitario Público de Andalucía</strong> funciona como un <strong>biobanco en red único</strong> desplegado en nodos hospitalarios y centros de transfusión/tejidos de las 8 provincias, cuyo <strong>Nodo Coordinador Central tiene su sede en GRANADA</strong> (Parque Tecnológico de la Salud). Integra muestras para investigación biomédica, tejidos terapéuticos, sangre/hemoderivados y el Registro Andaluz de Donantes de Muestras para Investigación Biomédica.</li><li><strong>Gratuidad y Ausencia total de lucro (¡Pregunta fija!):</strong> La donación y obtención de muestras biológicas humanas es estrictamente <strong>gratuita y altruista</strong>; el Biobanco <strong>no puede vender muestras con beneficio comercial</strong> (únicamente puede repercutir a los investigadores los costes estrictos de obtención, procesamiento, mantenimiento y transporte de las muestras).</li><li><strong>Consentimiento informado y Revocación del sujeto fuente:</strong> Exige consentimiento específico escrito previo del donante (sujeto fuente), quien conserva en todo momento el derecho a <strong>revocar su consentimiento</strong> y solicitar la destrucción o anonimización irreversible de su muestra (sin que ello invalide los datos científicos ya obtenidos en estudios previos). Todo biobanco cuenta obligatoriamente con un Director Científico, un Responsable del Fichero y está adscrito a dos comités externos (un <strong>Comité Científico</strong> y un <strong>Comité de Ética</strong>).</li></ul>",
+      "tcaeRole": "En quirófano, consultas o extracciones donde se recogen excedentes quirúrgicos o muestras destinadas al Biobanco del SSPA, el TCAE verifica que esté adjunto el consentimiento específico firmado de biobanco y respeta los tiempos/frío de trazabilidad sin añadir formol cuando la muestra requiera congelación en fresco.",
+      "keyTrap": "TRES DATOS CLAVE DEL BIOBANCO DEL SSPA (Decreto 1/2013): 1) Carece SIEMPRE de ánimo de lucro (solo repercute costes técnicos de procesamiento/transporte). 2) Funciona en red en toda Andalucía con Nodo Coordinador en GRANADA. 3) Requiere adscripción obligatoria a dos comités externos: Comité Científico y Comité de Ética.",
+      "mnemonics": [
+        "Biobanco SSPA (Decreto 1/2013): Red única + Nodo coordinador en GRANADA + SIN ánimo de lucro + 2 Comités (Científico y Ética)."
+      ],
+      "normativeRefs": [
+        "Ley 14/2007 Investigación Biomédica",
+        "RD 1716/2011",
+        "Decreto 1/2013 Biobanco del SSPA"
+      ]
+    }
+  ],
+  "expressSummary": [
+    "Bioética: Término acuñado por V.R. Potter (1970); 4 principios de Beauchamp y Childress (tras Informe Belmont): No maleficencia, Justicia, Autonomía y Beneficencia.",
+    "Jerarquía de Diego Gracia: Nivel 1 Ética de Mínimos (pública/exigible por ley: No maleficencia y Justicia) > Nivel 2 Ética de Máximos (privada/valores del paciente: Autonomía y Beneficencia).",
+    "Secreto profesional: Deber estatutario y penal (Art. 199.2 CP) que persiste tras fallecer el paciente; cede ante salud pública (EDO), parte judicial de lesiones/maltrato o mandato judicial.",
+    "Comités de Ética en Andalucía (Decreto 8/2020): Los CEA (Asistenciales) emiten informes consultivos NO vinculantes y nunca sancionan; los CEI/CEIm (Investigación) emiten dictámenes vinculantes obligatorios para investigar.",
+    "Biobanco del SSPA (RD 1716/2011 y Decreto 1/2013): Establecimiento en red SIN ánimo de lucro (solo repercute gastos de gestión/envío), Nodo Coordinador en Granada, adscrito a un Comité Científico y un Comité de Ética, con donación gratuita y consentimiento escrito revocable."
+  ],
+  "examRadar": [
+    {
+      "questionPattern": "Ética de Mínimos vs Ética de Máximos (Diego Gracia) y carácter de los CEA",
+      "whatTribunalAsks": "Según la jerarquización de los principios bioéticos de Diego Gracia, ¿qué principios integran el Nivel 1 o ética de mínimos, y qué valor jurídico tienen los informes de un Comité de Ética Asistencial?",
+      "classicTrap": "Poner Autonomía y Beneficencia en la ética de mínimos, o afirmar que las resoluciones del Comité de Ética Asistencial son de obligado cumplimiento vinculante.",
+      "goldenAnswer": "La ética de mínimos (Nivel 1 prioritario) la integran No Maleficencia y Justicia (Autonomía y Beneficencia forman el Nivel 2 o ética de máximos). Los informes de los CEA son meramente consultivos/asesores, NO vinculantes y no sancionadores.",
+      "frequencyTag": "Pregunta clásica en exámenes SAS"
+    },
+    {
+      "questionPattern": "Naturaleza jurídica y económica del Biobanco del SSPA (Decreto 1/2013)",
+      "whatTribunalAsks": "En relación con el Biobanco del Sistema Sanitario Público de Andalucía, indique la opción correcta:",
+      "classicTrap": "Decir que tiene ánimo de lucro comercial para financiar hospitales o que el donante cobra por sus muestras y no puede revocar su consentimiento.",
+      "goldenAnswer": "Carece de ánimo de lucro (donación altruista gratuita; solo repercute costes técnicos de procesamiento y transporte), se organiza en red con Nodo Coordinador en Granada y permite al donante revocar su consentimiento en cualquier momento.",
+      "frequencyTag": "Frecuencia media-alta"
+    }
+  ],
+  "comparisonTables": [
+    {
+      "title": "Jerarquía Bioética de Diego Gracia y Órganos Éticos en Andalucía",
+      "headers": [
+        "Nivel / Órgano",
+        "Componentes / Naturaleza",
+        "Clave de Examen SAS"
+      ],
+      "rows": [
+        [
+          "Nivel 1: Ética de Mínimos",
+          "NO MALEFICENCIA + JUSTICIA",
+          "Deberes públicos universales exigibles por ley (prioridad jerárquica)"
+        ],
+        [
+          "Nivel 2: Ética de Máximos",
+          "AUTONOMÍA + BENEFICENCIA",
+          "Deberes ligados al proyecto vital y valores personales del paciente"
+        ],
+        [
+          "Comité Ética Asistencial (CEA)",
+          "Órgano deliberativo clínico (D. 8/2020)",
+          "Informes CONSULTIVOS, NO vinculantes y NO disciplinarios"
+        ],
+        [
+          "Biobanco del SSPA (D. 1/2013)",
+          "Red autonómica · Nodo central Granada",
+          "SIN ánimo de lucro · Comité Científico + Comité Ética · Revocable"
+        ]
+      ]
+    }
+  ],
+  "mindMap": {
+    "id": "mm-t14",
+    "label": "Tema 14: Bioética, Secreto Profesional y Biobanco SSPA",
+    "detail": "4 Principios · Decreto 8/2020 · Decreto 1/2013",
+    "children": [
+      {
+        "id": "mm-t14-1",
+        "label": "4 Principios y Diego Gracia",
+        "detail": "Mínimos (No maleficencia + Justicia) > Máximos (Autonomía + Beneficencia)"
+      },
+      {
+        "id": "mm-t14-2",
+        "label": "Secreto y Comités (D. 8/2020)",
+        "detail": "Art. 199.2 CP (persiste post-mortem) · CEA = NO vinculante · CEIm = vinculante"
+      },
+      {
+        "id": "mm-t14-3",
+        "label": "Biobanco SSPA (D. 1/2013)",
+        "detail": "Red única · Nodo Granada · SIN ánimo de lucro · C. Científico + C. Ética"
+      }
+    ]
+  },
+  "visualThinkingType": "riesgos_bioetica_tcae"
+}

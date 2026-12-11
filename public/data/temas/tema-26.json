@@ -1,0 +1,154 @@
+{
+  "id": 26,
+  "code": "T26",
+  "title": "Atención a la Salud Mental en el SSPA (Decreto 77/2008): red de dispositivos, TMG y cuidados del TCAE",
+  "block": "especifico",
+  "version": "1.1.0",
+  "lastReviewed": "2026-12-10",
+  "status": "validado",
+  "sources": [
+    "Decreto 77/2008, de 4 de marzo, de ordenación administrativa y funcional de los servicios de Salud Mental en el ámbito del Servicio Andaluz de Salud (BOJA núm. 53)",
+    "Plan Estratégico de Salud Mental y Adicciones de Andalucía (PESMA-A 2026-2029) y Proceso Asistencial Integrado Trastorno Mental Grave (TMG)",
+    "Protocolo de Prevención y Actuación en Contención Mecánica Humanizada y Prevención del Suicidio del SSPA"
+  ],
+  "objectives": [
+    "Dominar la arquitectura comunitaria de los 6 dispositivos asistenciales de Salud Mental del SAS según el Decreto 77/2008 (USMC como puerta de entrada especializada, UHSM, USMIJ, URSM, HDSM y CTSM) más el papel sociolaboral/residencial de FAISEM.",
+    "Distinguir la semiología psiquiátrica básica (alucinación vs ilusión vs delirio), el PAI de Trastorno Mental Grave (TMG) y la atención infanto-juvenil.",
+    "Aplicar el protocolo del SAS en prevención del riesgo suicida, desescalada verbal y Contención Mecánica (último recurso bajo prescripción médica, mínimo 4-5 profesionales con 1 dirigiendo la cabeza, revisión cada 15-30 min y prevención de tromboembolismo)."
+  ],
+  "sections": [
+    {
+      "id": "T26-EP1",
+      "title": "T26-EP1: Red de Dispositivos de Salud Mental en Andalucía (Decreto 77/2008) y FAISEM",
+      "contentHtml": "<p>Tras la reforma psiquiátrica iniciada con la Ley 14/1986 General de Sanidad (Art. 20: plena integración de la salud mental en el sistema sanitario general y cierre de los antiguos manicomios provinciales / IASA), Andalucía ordena su modelo <strong>comunitario</strong> mediante el <strong>Decreto 77/2008, de 4 de marzo</strong>, integrando los dispositivos en Unidades de Gestión Clínica de Salud Mental:</p><h4>Los 6 Dispositivos Asistenciales de Salud Mental del SAS (Art. 4 Decreto 77/2008 — ¡Siglas Fijas!)</h4><ol><li><strong>1. USMC — Unidad de Salud Mental Comunitaria (¡Eje central!):</strong> Es el <strong>primer nivel de atención especializada</strong> a la salud mental y el dispositivo básico con el que se coordinan todos los demás y Atención Primaria (puerta de entrada ordinaria derivada desde el médico de familia/pediatra). Presta atención ambulatoria, domiciliaria y comunitaria.</li><li><strong>2. UHSM — Unidad de Hospitalización de Salud Mental:</strong> Ubicada siempre integrada dentro de un <strong>Hospital General</strong>. Atiende ingresos de <strong>corta estancia en crisis agudas</strong> (voluntarios o involuntarios con autorización judicial conforme al Art. 763 LEC: en internamiento involuntario urgente hay que comunicarlo al Juez en un plazo máximo de <strong>24 horas</strong>, y el Juez ratifica o no en un máximo de <strong>72 horas</strong>).</li><li><strong>3. USMIJ — Unidad de Salud Mental Infanto-Juvenil:</strong> Atención especializada (ambulatoria y hospitalización parcial/completa de referencia para menores) a población infantil y adolescente con trastornos graves.</li><li><strong>4. URSM — Unidad de Rehabilitación de Salud Mental:</strong> Dispositivo ambulatorio orientado a la recuperación de habilidades personales y sociales de pacientes con <strong>Trastorno Mental Grave (TMG)</strong> para su integración comunitaria.</li><li><strong>5. HDSM — Hospital de Día de Salud Mental:</strong> Dispositivo de <strong>hospitalización parcial diurna</strong> intensiva y estructurada para crisis subagudas, evitando el ingreso completo o facilitando el alta precoz de la UHSM.</li><li><strong>6. CTSM — Comunidad Terapéutica de Salud Mental:</strong> Dispositivo residencial sanitario intensivo de <strong>media/larga estancia temporal</strong> para pacientes con TMG de evolución compleja y grave deterioro psicopatológico que requieren tratamiento multidisciplinar continuo 24 h.</li></ol><h4>FAISEM (Fundación Pública Andaluza para la Integración Social de Personas con Enfermedad Mental)</h4><p>No es un dispositivo clínico del Decreto 77/2008, sino la <strong>fundación pública intersectorial de apoyo social de la Junta de Andalucía</strong> que gestiona recursos <strong>residenciales comunitarios (casas hogar, viviendas supervisadas), centros de día ocupacionales y empleo/orientación laboral</strong> para personas con TMG.</p>",
+      "keyTrap": "TRES PREGUNTAS CLÁSICAS DEL DECRETO 77/2008 EN EL SAS: 1) ¿Cuál es el dispositivo básico con el que se coordina Atención Primaria y puerta de entrada a la red especializada? -> La USMC (Unidad de Salud Mental Comunitaria). 2) ¿Dónde se ubica la UHSM de agudos? -> Siempre integrada en un Hospital General. 3) Plazos del internamiento involuntario urgente (Art. 763 LEC): el centro comunica al Juez en máx. 24 HORAS y el Juez resuelve en máx. 72 HORAS. Y recuerda: casas hogar y apoyo laboral/residencial social = FAISEM.",
+      "mnemonics": [
+        "6 Dispositivos D. 77/2008: USMC (Puerta entrada) · UHSM (Agudos Hospital General) · USMIJ (Menores) · URSM (Rehabilitación) · HDSM (Hospital Día parcial) · CTSM (Comunidad Terapéutica). Social = FAISEM.",
+        "Internamiento involuntario urgente (Art. 763 LEC): Avisar Juez <= 24 h · Ratificación Juez <= 72 h."
+      ],
+      "normativeRefs": [
+        "Decreto 77/2008, de 4 de marzo (BOJA n.º 53)",
+        "Art. 763 Ley Enjuiciamiento Civil"
+      ]
+    },
+    {
+      "id": "T26-EP2",
+      "title": "T26-EP2: Semiología Psiquiátrica Diferencial y Proceso Asistencial Trastorno Mental Grave (TMG)",
+      "contentHtml": "<h4>1. Conceptos Gemelos de Psicopatología (¡Muy preguntados en test!)</h4><ul><li><strong>Alucinación vs Ilusión vs Delirio:</strong><ul><li><strong>Alucinación (trastorno de la percepción):</strong> Percepción sensorial <strong>SIN objeto o estímulo real externo</strong> con total convencimiento de realidad (ej. oír voces que le insultan en una habitación vacía —alucinaciones auditivas típicas de la esquizofrenia— o ver insectos inexistentes —visuales típicas del <em>delirium tremens</em> abstinencial/orgánico—).</li><li><strong>Ilusión (trastorno de la percepción):</strong> Percepción deformada o distorsionada de un <strong>objeto real que SÍ existe</strong> (ej. ver una bata colgada en la penumbra y creer que es un intruso).</li><li><strong>Idea Delirante / Delirio crónico (trastorno del contenido del pensamiento):</strong> Creencia falsa, irreductible a la argumentación lógica y no compartida por su cultura (perjuicio/persecución, grandeza/megalomanía, ruina, celotípico). <em>(No confundir con el «Delirium» o síndrome confusional agudo orgánico fluctuante del anciano hospitalizado).</em></li></ul></li><li><strong>Trastorno Mental Grave (TMG — PAI Andalucía):</strong> Engloba psicosis no orgánicas (esquizofrenia, trastorno esquizoafectivo, trastorno bipolar grave, depresión mayor psicótica o trastornos graves de personalidad como TLP) de duración prolongada (&ge; 2 años de evolución/tratamiento) con discapacidad severa en el funcionamiento psicosocial, requiriendo un <strong>Plan Individualizado de Tratamiento (PIT)</strong> consensuado desde la USMC.</li></ul>",
+      "keyTrap": "DIFERENCIA CLAVE DE TEST: Alucinación = percepción SIN objeto real | Ilusión = deformación de un objeto real que SÍ está ahí | Delirio (idea delirante) = alteración del PENSAMIENTO (creencia falsa irreductible).",
+      "mnemonics": [
+        "Alucinación = CERO objeto | Ilusión = SÍ hay objeto deformado | Idea delirante = Pensamiento irreductible. TMG = Plan Individualizado de Tratamiento (PIT)."
+      ],
+      "normativeRefs": [
+        "PAI Trastorno Mental Grave SSPA",
+        "PESMA-A 2026-2029"
+      ]
+    },
+    {
+      "id": "T26-EP3",
+      "title": "T26-EP3: Prevención del Riesgo Suicida, Desescalada Verbal y Protocolo de Contención Mecánica",
+      "contentHtml": "<h4>1. Cuidados del TCAE ante Riesgo Suicida en UHSM / Planta</h4><ul><li><strong>Mito falso de examen:</strong> Es rotundamente FALSO que «quien avisa o habla de suicidarse nunca lo hace» (la inmensa mayoría verbaliza señales previas; preguntar con empatía por ideas suicidas NO induce al suicidio, sino que alivia y permite proteger). <em>¡Momento paradójico de máximo peligro!:</em> El inicio de la mejoría psicomotora tras comenzar antidepresivos (recupera la energía para ejecutar el acto antes de que remita la desesperanza).</li><li><strong>Control ambiental riguroso por el TCAE:</strong> Retirar al ingreso cordones, cinturones, objetos cortantes/vidrio, bolsas plásticas, cables largos de cargadores y mecheros; cubiertos seguros; comprobar la <strong>deglución real de la medicación oral</strong> (evitando que acumulen pastillas bajo la lengua o mejillas para una sobreingesta letal) y vigilancia estrecha especialmente en cambios de turno y madrugada.</li></ul><h4>2. Agitación Psicomotriz y Protocolo de Contención Mecánica en el SAS</h4><ul><li><strong>Escalonamiento obligatorio (Tendencia a Contenciones Cero):</strong> <strong>1.º Medidas ambientales y Desescalada Verbal</strong> (espacio tranquilo sin estímulos, distancia de seguridad fuera del alcance de brazos/piernas manteniendo la puerta de salida accesible para profesional y paciente, voz calmada, no retar ni acorralar) -> <strong>2.º Contención Farmacológica</strong> pautada -> <strong>3.º Contención Mecánica (ÚLTIMO RECURSO excepcional y temporal</strong> cuando fracasan las anteriores y existe riesgo inminente grave de autoagresión o heteroagresión).</li><li><strong>Reglas Técnicas Exactas de la Contención Mecánica (¡Preguntas frecuentes SAS!):</strong><ul><li>Exige <strong>indicación/prescripción médica escrita</strong> motivada en Diraya (si por urgencia vital extrema la inicia Enfermería, el facultativo debe acudir a valorar y ratificarla de inmediato, generalmente en <strong>&lt; 15 - 30 minutos</strong>, e informar al Juzgado si procede).</li><li><strong>Equipo mínimo:</strong> <strong>5 profesionales (mínimo 4-5)</strong> coordinados previamente -> <strong>1 líder situado en la CABEZA</strong> (es quien dirige la maniobra, sujeta/protege la cabeza y habla tranquilizando al paciente) y <strong>1 profesional asignado a cada una de las 4 extremidades</strong> (sujetando a nivel de grandes articulaciones: hombros/muñecas y encima de rodillas/tobillos).</li><li><strong>Sistemas homologados (cierre magnético Segufix® o similar, NUNCA sábanas anudadas ni vendas):</strong> Puede ser <em>Completa</em> (cinturón abdominal + las 4 extremidades) o <em>Parcial</em> (<strong>cinturón abdominal + 2 extremidades en DIAGONAL</strong>: ej. muñeca derecha + tobillo izquierdo, o muñeca izquierda + tobillo derecho; <strong>jamás sujetar solo cintura sin extremidades o las dos del mismo lado dejando libre el otro por riesgo de giro y asfixia/estrangulamiento</strong>).</li><li><strong>Vigilancia intensiva TCAE/Enfermería durante la contención:</strong> Cabecero ligeramente elevado (~30º para evitar broncoaspiración), observación directa y revisión de perfusión distal, pulso/color/temperatura de dedos, piel, hidratación, eliminación y confort cada <strong>15 - 30 minutos</strong> (con reevaluación clínica periódica para retirarla lo antes posible y valoración médica de heparina profiláctica si se prolonga por riesgo de trombosis venosa profunda / TEP).</li></ul></li></ul>",
+      "tcaeRole": "En una contención mecánica el TCAE sujeta una de las extremidades asignadas siguiendo las órdenes del profesional situado en la cabeza, asegura que solo se usen correas homologadas con holgura de un dedo sin comprimir vasos ni nervios, eleva el cabecero 30º y revisa cada 15-30 min hidratación, micción y relleno capilar distal.",
+      "keyTrap": "TRES REGLAS CRÍTICAS DE CONTENCIÓN MECÁNICA EN EL SAS: 1) Es SIEMPRE el ÚLTIMO recurso (tras desescalada verbal y fármacos). 2) Equipo ideal = 5 personas (1 en la cabeza dirigiendo y hablando al paciente + 1 por cada extremidad). 3) En contención parcial de 3 puntos se sujeta SIEMPRE cintura + 2 extremidades CRUZADAS EN DIAGONAL (brazo derecho con pierna izquierda o viceversa), con cabecero a 30º y vigilancia cada 15-30 minutos.",
+      "mnemonics": [
+        "Escalada agitación: 1.º Desescalada verbal -> 2.º Fármacos -> 3.º Contención mecánica (5 personas: 1 cabeza líder + 4 miembros).",
+        "Contención parcial segura = Cintura + DIAGONAL (muñeca contraria al tobillo) + Cabecero 30º + Control cada 15-30 min."
+      ],
+      "normativeRefs": [
+        "Protocolo de Contención Mecánica del Servicio Andaluz de Salud"
+      ]
+    }
+  ],
+  "expressSummary": [
+    "Red Salud Mental SAS (Decreto 77/2008 — 6 dispositivos): 1) USMC (puerta de entrada especializada coordinada con Primaria), 2) UHSM (agudos integrada en Hospital General; internamiento involuntario Art. 763 LEC: avisar Juez <=24 h, ratificación <=72 h), 3) USMIJ (infanto-juvenil), 4) URSM (rehabilitación), 5) HDSM (hospitalización parcial diurna) y 6) CTSM (comunidad terapéutica residencial sanitaria). Recursos sociales/casas hogar/empleo = FAISEM.",
+    "Psicopatología: Alucinación (percepción SIN objeto real) vs Ilusión (deformación de objeto real existente) vs Idea delirante (trastorno del pensamiento irreductible). TMG: gestionado mediante Plan Individualizado de Tratamiento (PIT).",
+    "Riesgo suicida: Retirar objetos lesivos/cordones, comprobar deglución real de fármacos y máxima alerta al inicio de mejoría motora con antidepresivos.",
+    "Contención mecánica SAS: Último recurso tras desescalada verbal y contención farmacológica; prescripción médica; equipo de 5 personas (1 líder en cabeza + 4 en extremidades); solo sistemas homologados (parcial = cintura + 2 miembros en DIAGONAL); cabecero 30º y revisión de perfusión distal/necesidades cada 15-30 min."
+  ],
+  "examRadar": [
+    {
+      "questionPattern": "Dispositivos de Salud Mental del Decreto 77/2008 y papel de FAISEM",
+      "whatTribunalAsks": "Según el Decreto 77/2008 del SAS, ¿cuál es el dispositivo básico de primer nivel especializado en salud mental con el que se coordina Atención Primaria, y qué entidad gestiona casas hogar y empleo?",
+      "classicTrap": "Contestar la UHSM o la Comunidad Terapéutica como puerta de entrada, o incluir a FAISEM como unidad clínica hospitalaria del Decreto 77/2008.",
+      "goldenAnswer": "La Unidad de Salud Mental Comunitaria (USMC) es el dispositivo básico y puerta de entrada especializada. FAISEM es la fundación pública andaluza que gestiona el apoyo social residencial y laboral.",
+      "frequencyTag": "Pregunta fija del Tema 26 en el SAS"
+    },
+    {
+      "questionPattern": "Técnica segura de Contención Mecánica Parcial y equipo necesario",
+      "whatTribunalAsks": "Cuando está indicada excepcionalmente una sujeción o contención mecánica parcial en cama con sistema homologado, ¿qué puntos deben fijarse?",
+      "classicTrap": "Fijar únicamente el cinturón abdominal dejando los 4 miembros libres o fijar brazo y pierna del mismo lado.",
+      "goldenAnswer": "Cinturón abdominal más dos extremidades en DIAGONAL (miembro superior de un lado y miembro inferior contralateral), ejecutada idealmente por 5 profesionales (1 dirigiendo en la cabeza), cabecero a 30º y controles cada 15-30 minutos.",
+      "frequencyTag": "Frecuencia muy alta"
+    }
+  ],
+  "comparisonTables": [
+    {
+      "title": "Los 6 Dispositivos Clínicos de Salud Mental del SAS (Decreto 77/2008) + FAISEM",
+      "headers": [
+        "Sigla",
+        "Nombre Oficial",
+        "Función Específica de Examen"
+      ],
+      "rows": [
+        [
+          "USMC",
+          "Unidad de Salud Mental Comunitaria",
+          "Puerta de entrada especializada y eje coordinador con Atención Primaria"
+        ],
+        [
+          "UHSM",
+          "Unidad de Hospitalización de Salud Mental",
+          "Ingresos breves en crisis agudas, integrada siempre en Hospital General"
+        ],
+        [
+          "USMIJ",
+          "Unidad de Salud Mental Infanto-Juvenil",
+          "Atención especializada a menores y adolescentes"
+        ],
+        [
+          "URSM",
+          "Unidad de Rehabilitación de Salud Mental",
+          "Recuperación ambulatoria de habilidades psicosociales en TMG"
+        ],
+        [
+          "HDSM",
+          "Hospital de Día de Salud Mental",
+          "Hospitalización PARCIAL diurna intensiva"
+        ],
+        [
+          "CTSM",
+          "Comunidad Terapéutica de Salud Mental",
+          "Ingreso residencial sanitario temporal de media/larga estancia para TMG grave"
+        ],
+        [
+          "FAISEM",
+          "Fundación Andaluza Integración Social Enf. Mental",
+          "Recursos SOCIALES no clínicos: viviendas supervisadas, casas hogar y empleo"
+        ]
+      ]
+    }
+  ],
+  "mindMap": {
+    "id": "mm-t26",
+    "label": "Tema 26: Salud Mental en el SSPA (Decreto 77/2008)",
+    "detail": "6 Dispositivos + FAISEM · TMG · Contención Humanizada",
+    "children": [
+      {
+        "id": "mm-t26-1",
+        "label": "Red Decreto 77/2008",
+        "detail": "USMC(puerta) · UHSM(agudos Hosp.Gral; juez 24/72h) · USMIJ · URSM · HDSM · CTSM · Social=FAISEM"
+      },
+      {
+        "id": "mm-t26-2",
+        "label": "Semiología y TMG",
+        "detail": "Alucinación(sin objeto) vs Ilusión(objeto deformado) vs Delirio(pensamiento) · PIT en TMG"
+      },
+      {
+        "id": "mm-t26-3",
+        "label": "Suicidio y Contención",
+        "detail": "1.º Desescalada -> 2.º Fármacos -> 3.º Mecánica (5 pers., parcial en DIAGONAL, 30º, cada 15-30m)"
+      }
+    ]
+  },
+  "visualThinkingType": "salud_mental_red"
+}

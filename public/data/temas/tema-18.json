@@ -1,0 +1,126 @@
+{
+  "id": 18,
+  "code": "T18",
+  "title": "Muestras biológicas: recogida, manipulación, conservación, transporte y errores preanalíticos",
+  "block": "especifico",
+  "version": "1.1.0",
+  "lastReviewed": "2026-12-10",
+  "status": "validado",
+  "sources": [
+    "Procedimientos de Microbiología Clínica SEIMC / Laboratorios del SSPA",
+    "Guía OMS / ADR Transporte de Sustancias Infecciosas (Triple Envase UN 3373) y Estándar CLSI de extracción venosa"
+  ],
+  "objectives": [
+    "Dominar la recogida de orina (urocultivo sin antiséptico, punción de puerto en sondados, bolsa de lactante máx. 30 min y orina de 24 horas).",
+    "Distinguir conservación en nevera (4 ºC: urocultivo, esputo, coprocultivo) frente a muestras donde está PROHIBIDA la nevera (LCR microbiológico, hemocultivos y gonococo -> T.ª ambiente / estufa 37 ºC), así como el Test de Graham.",
+    "Memorizar código de colores/aditivos, orden CLSI de tubos de sangre y el Sistema de Triple Envase."
+  ],
+  "sections": [
+    {
+      "id": "T18-EP1",
+      "title": "T18-EP1: Fase Preanalítica y Muestras de Orina (Urocultivo, Sondados, Lactante y 24 Horas)",
+      "contentHtml": "<p>La <strong>fase preanalítica</strong> concentra la mayoría de errores de laboratorio. Etiquetar siempre el <strong>cuerpo del tubo/frasco, nunca la tapa</strong>.</p><ul><li><strong>Urocultivo:</strong> Lavado genital con <strong>agua y jabón neutro (SIN antisépticos</strong> para evitar falsos negativos), chorro medio en bote estéril. Si demora &gt;1-2 h -> <strong>refrigerar a 4 °C</strong>.<ul><li><em>Paciente con sonda vesical:</em> <strong>Jamás tomar de la bolsa colectora</strong> ni desconectar sonda-bolsa; pinzar 15-30 min, desinfectar el <strong>puerto específico de punción</strong> y aspirar con aguja/jeringa estéril.</li><li><em>Lactante (bolsa adhesiva perineal):</em> Si no orina, <strong>cambiar la bolsa cada 30 minutos</strong> lavando y secando de nuevo sin talco ni cremas.</li></ul></li><li><strong>Orina de 24 horas:</strong> Día 1 a las 08:00 h el paciente orina y esa <strong>1.ª micción SE DESECHA</strong>; desde ahí se guardan todas las micciones del día y noche en frío/conservante <strong>INCLUYENDO la 1.ª micción de las 08:00 h del día 2</strong>.</li></ul>",
+      "keyTrap": "1) Urocultivo: agua y jabón (cero antiséptico). 2) Sondado: puncionar puerto (nunca de la bolsa). 3) Bolsa lactante: cambiar cada 30 min. 4) Orina 24h: tirar la 1.ª del día 1 e incluir la 1.ª del día 2.",
+      "mnemonics": [
+        "Orina 24h: 'Primera Día 1 fuera -> Todo adentro -> Primera Día 2 adentro'."
+      ],
+      "normativeRefs": [
+        "Procedimientos Microbiología SEIMC / SAS"
+      ]
+    },
+    {
+      "id": "T18-EP2",
+      "title": "T18-EP2: Heces (Coprocultivo, Parásitos, Test de Graham), Esputo y Hemocultivos",
+      "contentHtml": "<ul><li><strong>Coprocultivo y Parásitos:</strong> Heces sin orina (elegir porción con moco, pus o sangre); parásitos en <strong>3 muestras seriadas</strong> de días distintos.</li><li><strong>Test de Graham (Oxiuros — <em>Enterobius vermicularis</em>):</strong> Aplicar <strong>cinta adhesiva transparente</strong> en pliegues perianales <strong>al despertar por la mañana ANTES de levantarse, defecar o lavarse</strong> y adherirla a un portaobjetos (3 mañanas).</li><li><strong>Esputo:</strong> Matutino en ayunas tras enjuague bucal solo con agua, expectoración bronquial profunda (3 mañanas seriadas en sospecha de Tuberculosis). Si demora -> nevera 4 °C.</li><li><strong>Hemocultivos:</strong> Extraer antes del antibiótico (parejas aerobio + anaerobio). <strong>¡PROHIBIDO METER EN NEVERA!</strong> Conservar a temperatura ambiente hasta incubador (35-37 °C).</li></ul>",
+      "keyTrap": "Test de Graham = cinta transparente perianal al despertar para oxiuros. Hemocultivos = NUNCA en nevera.",
+      "mnemonics": [
+        "Nevera NO (Ambiente/37 ºC): Hemocultivos + LCR microbiológico + Gonococo."
+      ],
+      "normativeRefs": [
+        "Guías SEIMC"
+      ]
+    },
+    {
+      "id": "T18-EP3",
+      "title": "T18-EP3: Líquido Cefalorraquídeo (LCR), Código de Tubos de Sangre y Triple Envase",
+      "contentHtml": "<ul><li><strong>Líquido Cefalorraquídeo (LCR — Punción lumbar L3-L4/L4-L5 en posición fetal):</strong> Muestra urgente entregada en mano (&lt;15-30 min, 3 tubos estériles). <strong>¡REGLA DE ORO!:</strong> El LCR para Microbiología <strong>JAMÁS se refrigera en nevera</strong>; ante demora se mantiene a <strong>temperatura ambiente o estufa a 35-37 °C</strong> (el frío destruye a <em>Neisseria meningitidis</em> y <em>Haemophilus</em>).</li><li><strong>Código y Orden CLSI de Tubos de Sangre:</strong> <strong>1.º Hemocultivos</strong> -> <strong>2.º Azul celeste</strong> (Citrato 9:1: <strong>Coagulación</strong>, enrase exacto) -> <strong>3.º Rojo / Amarillo-Oro</strong> (Gel/sin anticoagulante: <strong>Suero Bioquímica y Serología</strong>) -> <strong>4.º Verde</strong> (Heparina: Plasma urgente) -> <strong>5.º Morado / Lila</strong> (<strong>EDTA: Hemograma</strong> y Banco de Sangre) -> <strong>6.º Gris</strong> (Fluoruro: Glucemia/Lactato). <em>Tapón Negro</em> (Citrato 4:1) = <strong>VSG</strong>.</li><li><strong>Sistema de Triple Envase (UN 3373):</strong> 1) Recipiente <strong>Primario</strong> estanco envuelto en <strong>material absorbente</strong> suficiente; 2) Embalaje <strong>Secundario</strong> estanco impermeable; 3) Embalaje <strong>Exterior</strong> rígido resistente a golpes.</li></ul>",
+      "tcaeRole": "Mantener los tubos verticales en gradilla, comprobar etiquetado en el cuerpo del tubo y asegurar que el LCR microbiológico y los hemocultivos jamás entren en nevera.",
+      "keyTrap": "Tapón AZUL = Citrato (Coagulación, va el 2.º); Tapón MORADO = EDTA (Hemograma, va el 5.º para no contaminar con potasio el tubo de bioquímica). LCR microbiológico = prohibido nevera.",
+      "mnemonics": [
+        "Orden tubos: 1.Hemocultivo -> 2.Azul (Citrato) -> 3.Rojo/Oro (Suero) -> 4.Verde (Heparina) -> 5.Morado (EDTA) -> 6.Gris."
+      ],
+      "normativeRefs": [
+        "CLSI GP41",
+        "ADR / OMS UN 3373"
+      ]
+    }
+  ],
+  "expressSummary": [
+    "Urocultivo: agua y jabón (sin antiséptico), chorro medio; demora -> nevera 4 ºC. Sondado: punción en puerto (jamás de la bolsa). Lactante: cambiar bolsa cada 30 min.",
+    "Orina 24 h: desechar 1.ª micción mañana día 1 e incluir 1.ª micción mañana día 2. Test de Graham: cinta transparente perianal al despertar (oxiuros).",
+    "PROHIBIDO meter en nevera: LCR microbiológico, Hemocultivos y Gonococo (mantener a T.ª ambiente o estufa 35-37 ºC).",
+    "Tubos sangre (orden): 1.Hemocultivo, 2.Azul (Citrato-Coagulación), 3.Rojo/Amarillo (Suero-Bioquímica), 4.Verde (Heparina), 5.Morado (EDTA-Hemograma), 6.Gris (Fluoruro). Negro = VSG.",
+    "Triple Envase UN 3373: Primario estanco + absorbente -> Secundario estanco -> Exterior rígido."
+  ],
+  "examRadar": [
+    {
+      "questionPattern": "Conservación térmica del LCR para Microbiología",
+      "whatTribunalAsks": "¿Cómo debe conservarse un tubo de LCR para cultivo bacteriano si no puede procesarse al instante?",
+      "classicTrap": "Marcar nevera a 4 ºC.",
+      "goldenAnswer": "A temperatura ambiente o en estufa a 35-37 ºC (nunca en frigorífico, porque el frío inactiva al meningococo).",
+      "frequencyTag": "Pregunta reina del Tema 18"
+    },
+    {
+      "questionPattern": "Tubos de extracción sanguínea y Orina de 24 horas",
+      "whatTribunalAsks": "Relacionar tapón azul/morado con su estudio y pauta de inicio de orina 24 h.",
+      "classicTrap": "Cruzar EDTA con coagulación o guardar la primera orina del primer día.",
+      "goldenAnswer": "Azul = Citrato (Coagulación); Morado = EDTA (Hemograma). En orina 24 h se tira la primera orina del día 1 y se guarda la primera del día 2.",
+      "frequencyTag": "Frecuencia altísima"
+    }
+  ],
+  "comparisonTables": [
+    {
+      "title": "Conservación Microbiológica ante Demora",
+      "headers": [
+        "Muestra",
+        "Conservación",
+        "Razón Clave"
+      ],
+      "rows": [
+        [
+          "Urocultivo / Esputo / Coprocultivo",
+          "NEVERA (4 ºC)",
+          "Frenar sobrecrecimiento de flora contaminante"
+        ],
+        [
+          "LCR Microbiología / Hemocultivos / Gonococo",
+          "T.ª AMBIENTE o ESTUFA 37 ºC (¡NO NEVERA!)",
+          "El frío destruye meningococo, gonococo y Haemophilus"
+        ]
+      ]
+    }
+  ],
+  "mindMap": {
+    "id": "mm-t18",
+    "label": "Tema 18: Muestras Biológicas",
+    "detail": "Preanalítica · Conservación · Tubos CLSI",
+    "children": [
+      {
+        "id": "mm-t18-1",
+        "label": "Orina y Graham",
+        "detail": "Urocultivo sin antiséptico (4 ºC) · Sondado: puerto · Lactante: 30m · 24h: tirar 1.ª día 1 · Graham: oxiuros"
+      },
+      {
+        "id": "mm-t18-2",
+        "label": "Prohibido Nevera",
+        "detail": "LCR microbiológico + Hemocultivos + Gonococo -> Ambiente / 37 ºC"
+      },
+      {
+        "id": "mm-t18-3",
+        "label": "Tubos y Triple Envase",
+        "detail": "Azul=Citrato(2º) · Oro=Suero(3º) · Verde=Heparina(4º) · Morado=EDTA(5º) · Negro=VSG"
+      }
+    ]
+  },
+  "visualThinkingType": "muestras_tubos"
+}

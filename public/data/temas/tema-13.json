@@ -1,0 +1,151 @@
+{
+  "id": 13,
+  "code": "T13",
+  "title": "Prevención de riesgos laborales específicos del TCAE: cargas, riesgos biológicos, químicos y psicosociales",
+  "block": "especifico",
+  "version": "1.1.0",
+  "lastReviewed": "2026-12-10",
+  "status": "validado",
+  "sources": [
+    "Real Decreto 487/1997 (Manipulación manual de cargas), Real Decreto 664/1997 (Agentes biológicos) y Orden ESS/1451/2013 (Prevención de lesiones con instrumental cortopunzante)",
+    "Protocolo de Actuación ante Accidente Biológico Percutáneo / Mucocutáneo del SAS",
+    "Plan de Prevención y Atención frente a Agresiones a Profesionales del Sistema Sanitario Público de Andalucía (BOJA)"
+  ],
+  "objectives": [
+    "Memorizar los pesos máximos recomendados de manipulación manual de cargas (RD 487/1997 / Guía INSST: 25 kg general, 15 kg mujeres/jóvenes/mayores/protección reforzada, 40 kg entrenados esporádicos y 5 kg sentado; riesgo no tolerable a partir de >3 kg).",
+    "Dominar la clasificación de Agentes Biológicos en los Grupos 1, 2, 3 y 4 del RD 664/1997 y la actuación inmediata paso a paso ante un pinchazo accidental (PASO A PASO: NO apretar/exprimir con lejía, lavar con agua y jabón, antiséptico, serología fuente y profilaxis post-exposición).",
+    "Identificar los riesgos químicos (citostáticos en cabina Clase II tipo B, aldehídos, gases anestésicos), físicos (radiaciones ionizantes: distancia, tiempo y blindaje), psicosociales (burnout de Maslach vs mobbing) y el Plan de Agresiones del SAS."
+  ],
+  "sections": [
+    {
+      "id": "T13-EP1",
+      "title": "T13-EP1: Riesgos Ergonómicos y Manipulación Manual de Cargas (RD 487/1997 y Guía INSST)",
+      "contentHtml": "<p>Los trastornos musculoesqueléticos dorsolumbares son la patología laboral más frecuente en la categoría TCAE. El <strong>Real Decreto 487/1997, de 14 de abril</strong> y la Guía Técnica del INSST fijan cifras exactas muy preguntadas en el SAS:</p><ul><li><strong>¿A partir de qué peso una carga entraña riesgo dorsolumbar potencial si se manipula en condiciones desfavorables?</strong> Toda carga que pese <strong>más de 3 kg</strong> (por debajo de 3 kg solo hay riesgo repetitivo de miembro superior).</li><li><strong>Pesos máximos recomendados en condiciones ideales (carga pegada al cuerpo, altura codo-nudillos, sin giro):</strong><ul><li><strong>En general (trabajadores adultos estándar, protege al 85 % de población):</strong> <strong>25 kg</strong>.</li><li><strong>Mayor protección (mujeres, trabajadores jóvenes o de mayor edad —protege al 95 % de población—):</strong> <strong>15 kg</strong>. (En trabajadoras embarazadas se evita manejo repetido y se limita drásticamente).</li><li><strong>Trabajadores sanos y específicamente entrenados de forma esporádica:</strong> Hasta <strong>40 kg</strong>.</li><li><strong>Manipulación en posición SENTADA:</strong> Máximo <strong>5 kg</strong>.</li></ul></li><li>En movilización de pacientes (cargas vivas que superan ampliamente los 25 kg), es prioritario el uso de <strong>ayudas mecánicas</strong> (grúas de techo o suelo, bipedestadores, tablas de transferencia <em>rollboard</em>, sábanas deslizantes y camas regulables en altura).</li></ul>",
+      "keyTrap": "CIFRAS EXACTAS DE CARGAS INSST EN TEST SAS: Umbral mínimo de riesgo = > 3 kg | Tope general ideal = 25 kg | Mayor protección (mujeres/jóvenes/mayores, 95 % protección) = 15 kg | Posición sentada = 5 kg | Entrenados esporádicos = 40 kg.",
+      "mnemonics": [
+        "Pesos cargas INSST: '>3 - 5 - 15 - 25 - 40' (>3 kg riesgo, 5 kg sentado, 15 kg mujeres/mayor protección, 25 kg general, 40 kg entrenados)."
+      ],
+      "normativeRefs": [
+        "Real Decreto 487/1997 y Guía Técnica INSST"
+      ]
+    },
+    {
+      "id": "T13-EP2",
+      "title": "T13-EP2: Agentes Biológicos (RD 664/1997: Grupos 1 a 4) y Protocolo Post-Pinchazo Accidental",
+      "contentHtml": "<h4>1. Clasificación Legal de los Agentes Biológicos en 4 Grupos (Art. 3 RD 664/1997 — ¡Pregunta fija!)</h4><ul><li><strong>Grupo 1:</strong> Poco probable que cause enfermedad en el hombre.</li><li><strong>Grupo 2:</strong> Puede causar enfermedad y suponer peligro para los trabajadores, es <strong>poco probable que se propague a la colectividad</strong> y existen generalmente <strong>profilaxis o tratamientos eficaces</strong> (ej. virus Gripe común, <em>Staphylococcus aureus</em>, <em>Legionella</em>, <em>Candida</em>, VHA).</li><li><strong>Grupo 3:</strong> Puede causar una <strong>enfermedad grave</strong> en el hombre y presenta un serio peligro para los trabajadores, con <strong>riesgo de que se propague a la colectividad</strong> y existiendo generalmente una <strong>profilaxis o tratamiento eficaz</strong> (ej. <strong><em>Mycobacterium tuberculosis</em>, Virus Hepatitis B —VHB—, Virus Hepatitis C —VHC—, VIH</strong>, <em>Brucella</em>, SARS-CoV-2). <em>*(Nota: VHB, VHC y VIH llevan nota V/D al no transmitirse por vía aérea).*</em></li><li><strong>Grupo 4:</strong> Causa una <strong>enfermedad grave</strong> en el hombre, supone serio peligro, <strong>muchas probabilidades de que se propague a la colectividad</strong> y <strong>SIN que exista generalmente una profilaxis o un tratamiento eficaz</strong> (ej. <strong>Virus del Ébola, Marburg, Fiebre de Lassa, Viruela</strong>).</li></ul><p><em>Riesgo de seroconversión tras pinchazo percutáneo con aguja contaminada («Regla del 3»):</em> <strong>VHB (en no vacunados) ~30 %</strong> | <strong>VHC ~3 % (1,8-3 %)</strong> | <strong>VIH ~0,3 %</strong> (y ~0,09 % en salpicadura a mucosa). Por eso la vacunación frente a Hepatitis B (y confirmación de anticuerpos anti-HBs &ge; 10 mUI/ml) es la barrera inmunológica clave en sanitarios, junto a los <strong>dispositivos de bioseguridad</strong> con retracción/protección automática de aguja (Orden ESS/1451/2013).</p><h4>2. Actuación Inmediata del TCAE ante Accidente Biológico Percutáneo (Pinchazo o Corte — ¡Cae literal!)</h4><ol><li><strong>1.º Retirar el objeto</strong> y <strong>dejar fluir la sangre libremente 2-3 minutos bajo el chorro de agua corriente</strong> (o favorecer suavemente sin estrujar ni traumatizar violentamente el tejido, y <strong>JAMÁS succionar con la boca ni frotar con cepillo duro ni echar lejía/agentes cáusticos</strong> sobre la herida, ya que dañan los tejidos y aumentan la absorción vírica).</li><li><strong>2.º Lavar con agua y jabón</strong> abundante.</li><li><strong>3.º Desinfectar la herida</strong> con antiséptico (<strong>clorhexidina acuosa/alcohólica o povidona yodada / alcohol 70º</strong>) y cubrir con apósito impermeable. <em>*(Si fue salpicadura a ojos o mucosas: lavado abundante solo con <strong>suero fisiológico o agua corriente</strong> durante 10-15 minutos en lavaojos, NUNCA antisépticos en mucosa ocular).*</em></li><li><strong>4.º Comunicar de inmediato</strong> al mando intermedio (Supervisión), identificar si es posible al <strong>paciente fuente</strong> (para solicitar con su consentimiento serología urgente VHB, VHC y VIH), cumplimentar el parte <strong>CATI</strong> y acudir de inmediato a <strong>Medicina Preventiva / Vigilancia de la Salud (UPRL) o Urgencias</strong> (la profilaxis antirretroviral post-exposición frente al VIH debe iniciarse idealmente en las <strong>primeras 2 - 4 horas y siempre antes de las 72 horas</strong>).</li></ol>",
+      "tcaeRole": "Ante un pinchazo accidental, no entrar en pánico ni echarse lejía pura sobre el dedo: lavar con agua y jabón dejando sangrar espontáneamente, aplicar clorhexidina/povidona, anotar datos del paciente fuente y acudir en las primeras horas a Preventiva/Urgencias con el comunicado CATI.",
+      "keyTrap": "TRES TRAMPAS DE RIESGO BIOLÓGICO EN EL SAS: 1) Tuberculosis, VHB, VHC y VIH pertenecen al GRUPO 3 del RD 664/1997 (no al Grupo 4; en el Grupo 4 están Ébola o Lassa sin tratamiento estándar). 2) Tras un pinchazo, el virus con MAYOR probabilidad de transmisión en un no vacunado es el VHB (~30 %), seguido de VHC (~3 %) y VIH (~0,3 %: regla 30-3-0,3). 3) Está PROHIBIDO aplicar lejía o frotar con cepillo una herida por pinchazo accidental, y la profilaxis VIH es crítica en las primeras horas (<72 h).",
+      "mnemonics": [
+        "Seroconversión pinchazo ('Regla del 3'): VHB = 30 % | VHC = 3 % | VIH = 0,3 %.",
+        "Grupos RD 664/1997: Grupo 3 = Grave CON tratamiento (TBC, VHB, VHC, VIH) | Grupo 4 = Grave SIN tratamiento eficaz (Ébola, Lassa)."
+      ],
+      "normativeRefs": [
+        "Real Decreto 664/1997",
+        "Orden ESS/1451/2013 Bioseguridad",
+        "Protocolo Accidente Biológico SAS"
+      ]
+    },
+    {
+      "id": "T13-EP3",
+      "title": "T13-EP3: Riesgos Químicos, Físicos (Radiaciones), Psicosociales (Burnout/Mobbing) y Plan de Agresiones SAS",
+      "contentHtml": "<h4>1. Riesgos Químicos y Físicos en el Entorno TCAE</h4><ul><li><strong>Agentes Químicos:</strong><ul><li><em>Citostáticos:</em> Mutagénicos, teratogénicos y carcinógenos; se preparan centralizadamente en Farmacia en <strong>Cabinas de Seguridad Biológica Clase II tipo B</strong> de flujo laminar vertical.</li><li><em>Aldehídos (Formaldehído en Anatomía Patológica y Glutaraldehído), Óxido de Etileno, Gases anestésicos residuales y Látex</em> (sustituido progresivamente en el SAS por guantes de nitrilo/vinilo sin polvo).</li><li><em>Etiquetado Reglamento CLP:</em> Pictogramas en forma de <strong>rombo blanco con borde rojo</strong>, frases <strong>H</strong> (<em>Hazard</em>: indicaciones de peligro) y consejos <strong>P</strong> (<em>Precautionary</em>: prudencia).</li></ul></li><li><strong>Riesgos Físicos — Radiaciones Ionizantes (Rayos X, Medicina Nuclear, Radioterapia):</strong> Los <strong>3 principios básicos de radioprotección operacional (criterio ALARA)</strong> son: <strong>1) Menor TIEMPO</strong> de exposición, <strong>2) Mayor DISTANCIA</strong> a la fuente (la dosis disminuye con el cuadrado de la distancia) y <strong>3) BLINDAJE</strong> adecuado (delantal y protector tiroideo plomados, mamparas), junto al control con dosímetros personales y protección absoluta de trabajadoras embarazadas.</li></ul><h4>2. Riesgos Psicosociales y Plan frente a Agresiones del SSPA</h4><ul><li><strong>Síndrome de <em>Burnout</em> («Estar quemado» — Maslach y Jackson, cuestionario MBI):</strong> Respuesta al estrés laboral crónico asistencial definida por <strong>3 dimensiones exactas</strong>: 1) <strong>Agotamiento o cansancio emocional</strong>, 2) <strong>Despersonalización</strong> (actitud fría, cínica o distante hacia los usuarios) y 3) <strong>Baja realización personal</strong> en el trabajo.</li><li><strong><em>Mobbing</em> (Acoso laboral o moral — Heinz Leymann):</strong> Violencia psicológica hostil, sistemática y prolongada en el tiempo en el lugar de trabajo (descendente/<em>bossing</em>, horizontal entre iguales o ascendente).</li><li><strong>Plan de Prevención y Atención frente a Agresiones a Profesionales del SSPA:</strong> Ante cualquier agresión física o verbal/amenaza en un centro del SAS: activar sistemas de alarma/timbre antipánico o seguridad, recibir asistencia sanitaria/psicológica inmediata, comunicación a Dirección/UPRL, registro informático de la agresión (<strong>RIAC</strong>), designación de un <strong>Profesional Guía</strong> de acompañamiento y <strong>asistencia jurídica gratuita del SAS</strong> (recordando que la agresión física o intimidación grave a un profesional sanitario público en el ejercicio de sus funciones está tipificada como <strong>delito de atentado contra la autoridad/funcionario público en el Art. 550 del Código Penal</strong>).</li></ul>",
+      "keyTrap": "NO CONFUNDAS LAS 3 DIMENSIONES DEL BURNOUT DE MASLACH: 1) Cansancio/agotamiento emocional + 2) Despersonalización + 3) Baja realización personal. Y recuerda que agredir físicamente a un TCAE del SAS trabajando es delito de ATENTADO (Art. 550 CP), contando el Plan del SAS con la figura del 'Profesional Guía' y asistencia letrada.",
+      "mnemonics": [
+        "Radioprotección (ALARA) = 'T-D-B': Menos Tiempo + Más Distancia + Blindaje plomado.",
+        "Burnout (Maslach) = 'C-D-B': Cansancio emocional + Despersonalización + Baja realización personal."
+      ],
+      "normativeRefs": [
+        "Plan de Prevención y Atención de Agresiones del SSPA",
+        "Art. 550 Código Penal"
+      ]
+    }
+  ],
+  "expressSummary": [
+    "Manipulación manual de cargas (RD 487/1997 / INSST): Riesgo a partir de >3 kg. Topes ideales: 25 kg general, 15 kg mayor protección (mujeres, jóvenes, mayores), 5 kg sentado y 40 kg entrenados esporádicos.",
+    "Agentes biológicos (RD 664/1997): Grupo 1 (no patógeno), Grupo 2 (enfermedad con tratamiento y sin propagación comunitaria), Grupo 3 (enfermedad grave, posible propagación y CON profilaxis/tratamiento: TBC, VHB, VHC, VIH), Grupo 4 (enfermedad grave, alta propagación y SIN tratamiento eficaz: Ébola, Lassa). Riesgo tras pinchazo: VHB 30 %, VHC 3 %, VIH 0,3 %.",
+    "Protocolo post-pinchazo SAS: Dejar sangrar suavemente bajo agua sin estrujar ni echar lejía, lavar con agua y jabón, aplicar antiséptico (en ojos/mucosas solo suero fisiológico o agua 10-15 min), identificar fuente, parte CATI y acudir urgente a Preventiva/UPRL (profilaxis VIH ideal <2-4 h y siempre <72 h).",
+    "Radioprotección ALARA: Menor Tiempo, Mayor Distancia y Blindaje plomado. Citostáticos: Cabina Seguridad Biológica Clase II tipo B.",
+    "Psicosociales y Agresiones: Burnout de Maslach = Cansancio emocional + Despersonalización + Baja realización personal. Plan de Agresiones SSPA: registro RIAC, Profesional Guía, asistencia psicológica y jurídica gratuita (delito de atentado Art. 550 CP)."
+  ],
+  "examRadar": [
+    {
+      "questionPattern": "Pesos máximos de cargas (INSST) y Grupos 1-4 de Agentes Biológicos (RD 664/1997)",
+      "whatTribunalAsks": "¿En qué grupo del RD 664/1997 se clasifican el VHB, el VIH y Mycobacterium tuberculosis, y cuál es el peso máximo recomendado para mujeres/protección reforzada o en posición sentada?",
+      "classicTrap": "Meter el VIH o la Tuberculosis en el Grupo 4 (reservado a Ébola/Lassa) o decir que en mujeres el tope general es 25 kg.",
+      "goldenAnswer": "TBC, VHB, VHC y VIH son Agentes Biológicos del GRUPO 3. En cargas: 25 kg general, 15 kg mayor protección (mujeres/jóvenes/mayores), 5 kg sentado y riesgo desde >3 kg.",
+      "frequencyTag": "Frecuencia muy alta en TCAE SAS"
+    },
+    {
+      "questionPattern": "Actuación inmediata ante pinchazo accidental y dimensiones del Burnout",
+      "whatTribunalAsks": "Ante una punción accidental percutánea con aguja hueca utilizada en un paciente, ¿qué actuación está CONTRAINDICADA?",
+      "classicTrap": "Dar por buena 'aplicar lejía pura o exprimir/cepillar enérgicamente la herida'.",
+      "goldenAnswer": "Está contraindicado aplicar agentes cáusticos como lejía, frotar con cepillo o succionar la herida; debe lavarse con agua y jabón dejando fluir la sangre, desinfectar con clorhexidina/povidona y acudir en las primeras horas (<72 h) a Preventiva/UPRL.",
+      "frequencyTag": "Cae de forma recurrente en supuestos prácticos"
+    }
+  ],
+  "comparisonTables": [
+    {
+      "title": "Clasificación Legal de Agentes Biológicos (Art. 3 Real Decreto 664/1997)",
+      "headers": [
+        "Grupo",
+        "Riesgo Individual",
+        "Propagación Colectiva",
+        "¿Profilaxis / Tratamiento Eficaz?",
+        "Ejemplos Clásicos de Examen"
+      ],
+      "rows": [
+        [
+          "Grupo 1",
+          "Poco probable",
+          "No",
+          "Innecesario",
+          "Microorganismos no patógenos"
+        ],
+        [
+          "Grupo 2",
+          "Moderado",
+          "Poco probable",
+          "SÍ existe generalmente",
+          "Gripe estacional, Legionella, S. aureus, VHA"
+        ],
+        [
+          "Grupo 3",
+          "Enfermedad GRAVE",
+          "Riesgo de propagación",
+          "SÍ existe generalmente",
+          "Tuberculosis, VHB, VHC, VIH, Brucella"
+        ],
+        [
+          "Grupo 4",
+          "Enfermedad MUY GRAVE",
+          "Muchas probabilidades",
+          "NO existe generalmente",
+          "Virus Ébola, Marburg, Fiebre de Lassa, Viruela"
+        ]
+      ]
+    }
+  ],
+  "mindMap": {
+    "id": "mm-t13",
+    "label": "Tema 13: Riesgos Específicos TCAE y Plan Agresiones",
+    "detail": "RD 487/1997 · RD 664/1997 · Protocolo Pinchazo SAS",
+    "children": [
+      {
+        "id": "mm-t13-1",
+        "label": "Ergonomía / Cargas",
+        "detail": "Riesgo >3 kg · Sentado 5 kg · Mujer/protección 15 kg · General 25 kg · Entrenado 40 kg"
+      },
+      {
+        "id": "mm-t13-2",
+        "label": "Biológico y Pinchazo",
+        "detail": "Grupo 3 (TBC/VHB/VHC/VIH) vs Grupo 4 (Ébola) · Regla 30-3-0,3% · Agua+jabón+antiséptico (NO lejía), <72h"
+      },
+      {
+        "id": "mm-t13-3",
+        "label": "Químico, Físico y Psicosocial",
+        "detail": "ALARA (Tiempo-Distancia-Blindaje) · Burnout Maslach (3D) · Plan Agresiones (Profesional Guía, Art. 550 CP)"
+      }
+    ]
+  },
+  "visualThinkingType": "riesgos_bioetica_tcae"
+}

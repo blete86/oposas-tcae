@@ -1,0 +1,148 @@
+{
+  "id": 9,
+  "code": "T09",
+  "title": "Ley 41/2002 de Autonomía del Paciente y Ley 5/2003 de Declaración de Voluntad Vital Anticipada en Andalucía",
+  "block": "comun",
+  "version": "1.1.0",
+  "lastReviewed": "2026-12-10",
+  "status": "validado",
+  "sources": [
+    "Ley 41/2002, de 14 de noviembre, básica reguladora de la autonomía del paciente y de derechos y obligaciones en materia de información y documentación clínica (BOE núm. 274, texto consolidado)",
+    "Ley 5/2003, de 9 de octubre, de declaración de voluntad vital anticipada de Andalucía y Decreto 59/2012, de 13 de marzo, por el que se regula la organización y funcionamiento del Registro de Voluntades Vitales Anticipadas de Andalucía",
+    "Ley 2/2010, de 8 de abril, de derechos y garantías de la dignidad de la persona en el proceso de la muerte (Andalucía)"
+  ],
+  "objectives": [
+    "Dominar el derecho a la información asistencial (titularidad = el paciente, regla general verbal, derecho a NO ser informado y estado de necesidad terapéutica) de la Ley 41/2002.",
+    "Memorizar las reglas exactas del Consentimiento Informado (verbal por regla general; 3 supuestos por escrito; excepciones legales; revocabilidad escrita; y mayoría de edad sanitaria a los 16 años con sus excepciones).",
+    "Conocer el régimen legal de la Historia Clínica (fines, acceso del paciente con reserva de anotaciones subjetivas y de terceros, y conservación mínima de 5 años desde el alta de cada proceso asistencial).",
+    "Dominar la Ley 5/2003 y Decreto 59/2012 de Voluntad Vital Anticipada en Andalucía (quién puede otorgarla, formalización sin testigos ante funcionario del Registro, consulta obligatoria y prevalencia sobre familiares)."
+  ],
+  "sections": [
+    {
+      "id": "T09-EP1",
+      "title": "T09-EP1: Información Asistencial, Intimidad y Respeto a la Autonomía (Arts. 1 a 7 Ley 41/2002)",
+      "contentHtml": "<p>La <strong>Ley 41/2002, de 14 de noviembre</strong> (6 Capítulos, 23 artículos) tiene carácter de legislación básica estatal y consagra el paso del antiguo modelo paternalista al principio bioético de <strong>autonomía del paciente</strong>.</p><h4>1. Reglas Exactas del Derecho a la Información Asistencial (Arts. 4 y 5 Ley 41/2002)</h4><ul><li><strong>Forma (Art. 4.1):</strong> La información clínica forma parte de todas las actuaciones asistenciales, será verdadera, se comunicará de manera comprensible y adecuada a sus necesidades y, <strong>como regla general, se proporcionará VERBALMENTE</strong>, dejando constancia en la historia clínica.</li><li><strong>¿Quién es el TITULAR del derecho a la información? (Art. 5.1 — ¡Pregunta estrella!):</strong> El titular del derecho a la información es <strong>EL PACIENTE</strong>. También serán informadas las personas vinculadas a él por razones familiares o de hecho <strong>en la medida que el paciente lo permita de manera expresa o tácita</strong> (jamás se informa primero a la familia ocultándoselo a un paciente capaz, salvo necesidad terapéutica justificada).</li><li><strong>¿Quién garantiza el cumplimiento de la información? (Art. 4.3):</strong> El <strong>médico responsable</strong> del paciente, si bien los demás profesionales que le atiendan durante el proceso o le apliquen una técnica o procedimiento concreto (enfermería, TCAE dentro de sus cuidados) también serán responsables de informarle en lo relativo a su actuación.</li><li><strong>Derecho a NO ser informado (Art. 4.1 y Art. 9.1):</strong> Toda persona tiene derecho a que se respete su voluntad de no ser informada. Cuando el paciente manifieste expresamente su deseo de no ser informado, se respetará su voluntad haciendo constar su renuncia documentalmente, <strong>sin perjuicio de la obtención de su consentimiento previo para la intervención</strong> y con los límites del interés de la salud del propio paciente, de terceros o de la colectividad.</li><li><strong>Estado de Necesidad Terapéutica (Art. 5.4):</strong> Facultad excepcional del médico para actuar profesionalmente sin informar antes al paciente cuando, por razones objetivas, el conocimiento de su propia situación pueda perjudicar su salud de manera grave. El médico dejará constancia razonada en la historia clínica y comunicará su decisión a las personas vinculadas al paciente.</li></ul>",
+      "keyTrap": "TRAMPA RECURRENTE DEL TRIBUNAL SAS: '¿Quién es el titular del derecho a la información asistencial según el Art. 5 de la Ley 41/2002?' -> ÚNICAMENTE EL PACIENTE (los familiares o allegados solo son informados en la medida en que el paciente lo permita expresa o tácitamente).",
+      "mnemonics": [
+        "Información asistencial (Arts. 4-5 Ley 41/2002): Titular = PACIENTE | Regla general = VERBAL (con registro en HC) | Excepción médica objetiva = Necesidad Terapéutica."
+      ],
+      "normativeRefs": [
+        "Arts. 1 a 7 Ley 41/2002"
+      ]
+    },
+    {
+      "id": "T09-EP2",
+      "title": "T09-EP2: Consentimiento Informado (Mayoría Sanitaria 16 Años) e Historia Clínica (Conservación 5 Años)",
+      "contentHtml": "<h4>1. El Consentimiento Informado — CI (Arts. 8 a 10 Ley 41/2002)</h4><ul><li><strong>Forma del Consentimiento (Art. 8.2 — ¡Cae literal!):</strong> El consentimiento será <strong>VERBAL por regla general</strong>. Sin embargo, se prestará <strong>POR ESCRITO en 3 casos</strong>:<ol><li><strong>Intervención quirúrgica.</strong></li><li><strong>Procedimientos diagnósticos y terapéuticos invasores.</strong></li><li>En general, aplicación de procedimientos que suponen <strong>riesgos o inconvenientes de notoria y previsible repercusión negativa</strong> sobre la salud del paciente.</li></ol></li><li><strong>Revocación (Art. 8.5):</strong> El paciente puede <strong>revocar libremente por escrito</strong> su consentimiento en cualquier momento.</li><li><strong>Excepciones en las que el facultativo puede actuar SIN el consentimiento del paciente (Art. 9.2):</strong><ol><li>Cuando existe <strong>riesgo para la salud pública</strong> a causa de razones sanitarias establecidas por la Ley (comunicándose a la autoridad judicial en el plazo máximo de <strong>24 horas</strong> si implica internamiento obligatorio).</li><li>Cuando existe <strong>riesgo inmediato grave para la integridad física o psíquica del enfermo y no es posible conseguir su autorización</strong>, consultando, cuando las circunstancias lo permitan, a sus familiares o personas vinculadas de hecho (urgencia vital).</li></ol></li><li><strong>Consentimiento por representación y Mayoría de Edad Sanitaria (Art. 9.3 y 9.4 — ¡Memorizar!):</strong><ul><li>La <strong>mayoría de edad sanitaria se alcanza a los 16 AÑOS</strong> (o menores emancipados): a partir de los 16 años cumplidos (con capacidad intelectual/emocional para comprender el alcance) <strong>NO cabe prestar el consentimiento por representación</strong>, decidiendo el propio menor de 16 o 17 años. (En menores de 12 a 15 años no capaces/emancipados consienten sus representantes legales tras escuchar su opinión, y siempre se escucha si tiene &ge;12 años o madurez suficiente).</li><li><em>Excepciones donde hasta los 18 años se rige por mayoría civil general / normativa específica (Art. 9.5):</em> Práctica de <strong>ensayos clínicos</strong> y práctica de <strong>técnicas de reproducción humana asistida</strong> (y actuaciones de grave riesgo para la vida o salud según criterio facultativo, donde los padres son informados y su opinión tenida en cuenta; nota: en interrupción voluntaria del embarazo la LO 1/2023 devolvió la autonomía sin permiso paterno a las jóvenes de 16 y 17 años).</li></ul></li></ul><h4>2. La Historia Clínica: Contenido, Acceso y Plazo de Conservación (Arts. 14 a 19 Ley 41/2002)</h4><ul><li><strong>Finalidad principal (Art. 14-15):</strong> Facilitar la asistencia sanitaria dejando constancia de todos los datos que permitan el conocimiento veraz y actualizado del estado de salud.</li><li><strong>Derecho de acceso del paciente y sus 2 límites legales (Art. 18):</strong> El paciente tiene derecho de acceso a la documentación de su historia clínica y a obtener copia de los datos que figuran en ella, con <strong>dos reservas importantes</strong>: 1) No puede ejercerse en perjuicio del derecho de <strong>terceras personas a la confidencialidad</strong> de los datos que constan en ella recogidos en interés terapéutico del paciente, y 2) No abarca las <strong>anotaciones subjetivas</strong> de los profesionales participantes si estos oponen reserva a las mismas. <em>Acceso a HC de personas fallecidas (Art. 18.4):</em> Solo se facilita a personas vinculadas por razones familiares o de hecho, <strong>salvo que el fallecido lo hubiese prohibido expresamente</strong> y así se acredite.</li><li><strong>Plazo mínimo legal de conservación (Art. 17.1 — ¡Cifra fija!):</strong> Los centros sanitarios tienen la obligación de conservar la documentación clínica como mínimo durante <strong>5 AÑOS contados desde la fecha del alta de cada proceso asistencial</strong>.</li></ul>",
+      "tcaeRole": "El TCAE forma parte del personal con acceso estrictamente limitado a los datos de la historia clínica relacionados con sus propias funciones de cuidados (Art. 16.1), quedando sujeto al deber de secreto y recordando que ante el rechazo de tratamiento el paciente tiene derecho al alta voluntaria firmada (Art. 21; si se niega a firmarla y no quiere el tratamiento, la Dirección puede disponer el alta forzosa salvo que existan tratamientos alternativos aceptados).",
+      "keyTrap": "CUATRO PREGUNTAS CLÁSICAS LEY 41/2002: 1) Regla general del Consentimiento Informado = VERBAL (escrito solo en cirugía, invasores y riesgo notorio); en cambio su REVOCACIÓN es siempre POR ESCRITO (Art. 8.5). 2) Mayoría de edad sanitaria general = 16 AÑOS (salvo ensayos clínicos y reproducción asistida = 18 años). 3) Plazo mínimo estatal de conservación de la Historia Clínica = 5 AÑOS desde la fecha del alta de cada proceso asistencial. 4) Al pedir copia de su HC, el paciente NO accede a datos confidenciales de terceros ni a las anotaciones subjetivas reservadas por los profesionales.",
+      "mnemonics": [
+        "Consentimiento Informado: Regla = VERBAL | Escrito en 3 ('C-I-R': Cirugía, Invasor, Riesgo notorio) | Revocación = ESCRITA.",
+        "Cifras Ley 41/2002: 16 años (mayoría sanitaria) · 24 horas (comunicar juez internamiento salud pública) · 5 años desde el alta (conservar HC)."
+      ],
+      "normativeRefs": [
+        "Arts. 8 a 22 Ley 41/2002"
+      ]
+    },
+    {
+      "id": "T09-EP3",
+      "title": "T09-EP3: Voluntad Vital Anticipada en Andalucía (Ley 5/2003 y Decreto 59/2012) y Ley 2/2010 de Muerte Digna",
+      "contentHtml": "<p>Mientras que el Art. 11 de la Ley estatal 41/2002 las denomina <em>«Instrucciones Previas»</em>, en Andalucía su regulación autonómica propia es la <strong>Ley 5/2003, de 9 de octubre, de declaración de voluntad vital anticipada (VVA)</strong> y el <strong>Decreto 59/2012, de 13 de marzo</strong> (que regula el Registro de Voluntades Vitales Anticipadas de Andalucía, <strong>integrado y consultable directamente desde Diraya</strong> y conectado con el Registro Nacional de Instrucciones Previas), complementados por la pionera <strong>Ley 2/2010, de 8 de abril, de derechos y garantías de la dignidad de la persona en el proceso de la muerte</strong>.</p><h4>1. ¿Quién puede otorgar la Voluntad Vital Anticipada en Andalucía? (Art. 4 Ley 5/2003 — ¡Particularidad andaluza!)</h4><ul><li>Cualquier persona <strong>mayor de edad (18 años)</strong>.</li><li>Cualquier <strong>menor emancipado</strong>.</li><li>Personas con discapacidad/medidas de apoyo cuando no esté impedida su capacidad para otorgarla conforme a resolución judicial. <em>(¡Ojo!: un menor de 16 o 17 años NO emancipado tiene mayoría sanitaria para un acto clínico presente según la Ley 41/2002, pero para otorgar Voluntad Vital Anticipada en Andalucía la Ley 5/2003 exige mayoría de edad o estar EMANCIPADO).</em></li></ul><h4>2. Contenido, Formalización en Andalucía y Prevalencia (Arts. 3, 5, 6 y 7 Ley 5/2003 + Decreto 59/2012)</h4><ul><li><strong>Contenido:</strong> Opciones e instrucciones sobre actuaciones médicas que desea o rechaza recibir si llega a una situación en que no pueda expresar personalmente su voluntad, decisión sobre <strong>donación de órganos/tejidos</strong>, valores vitales y designación opcional de una o varias <strong>personas representantes</strong> (y sustitutas) que actúen como interlocutoras con el médico responsable.</li><li><strong>¿Cómo se formaliza e inscribe en Andalucía para su plena eficacia? (¡Trampa frente a otras CC.AA.!):</strong> En Andalucía la declaración se formaliza por escrito e inscribe directamente <strong>ante el personal funcionario habilitado del Registro de Voluntades Vitales Anticipadas de Andalucía</strong> (en puntos habilitados de Centros de Salud, Hospitales y Delegaciones; o mediante desplazamiento al domicilio/hospital si el paciente está impedido, o por vía telemática con certificado digital), <strong>SIN necesidad de aportar 3 testigos</strong> (a diferencia de otras CC.AA. donde existe la vía privada ante 3 testigos).</li><li><strong>Límites legales (no se aplicarán):</strong> Las instrucciones contrarias al <strong>ordenamiento jurídico</strong>, las contrarias a la <strong><em>lex artis</em> (buena práctica clínica)</strong> o las que no se correspondan con el supuesto de hecho previsto por el autor al emitirlas.</li><li><strong>Prevalencia absoluta (Art. 7 Ley 5/2003):</strong> La declaración de Voluntad Vital Anticipada válidamente inscrita <strong>PREVALECE SIEMPRE sobre la opinión y las indicaciones que puedan ser realizadas por los familiares, allegados o incluso por el propio representante designado</strong>, así como por los profesionales que participen en su atención. Puede ser modificada, sustituida o revocada en cualquier momento mientras conserve capacidad (prevaleciendo siempre la última otorgada).</li></ul><h4>3. Claves de la Ley 2/2010 de Dignidad en el Proceso de la Muerte (Andalucía)</h4><p>Reconoce y garantiza el derecho al rechazo de tratamientos (aunque ello conduzca al acortamiento de la vida, sin que suponga eutanasia activa), a la <strong>limitación del esfuerzo terapéutico (LET / adecuación del esfuerzo terapéutico)</strong> evitando la obstinación terapéutica o encarnizamiento, a recibir <strong>cuidados paliativos integrales y sedación paliativa</strong> ante síntomas refractarios, al acompañamiento familiar permanente y a <strong>disponer de habitación individual</strong> en los centros hospitalarios durante la fase final de la vida para preservar su intimidad y recogimiento familiar.</p>",
+      "tcaeRole": "En la atención al final de la vida en hospitales del SAS (Ley 2/2010), el TCAE vela por el confort físico y ambiental en habitación individual, facilita el acompañamiento continuo de seres queridos, cuida la higiene bucal/cutánea atraumática y respeta los valores expresados por el paciente en su VVA.",
+      "keyTrap": "TRES DARDOS ANDALUCES EN LA LEY 5/2003: 1) En Andalucía NO se otorga ante 3 testigos privados, sino mediante inscripción en el Registro de Voluntades Vitales Anticipadas ante personal habilitado (o vía electrónica). 2) La VVA inscrita PREVALECE sobre la opinión de los familiares e incluso sobre el representante si este contradice lo escrito por el paciente. 3) En la Ley 2/2010 de Andalucía, el paciente en situación terminal/agonía hospitalaria tiene derecho expreso a HABITACIÓN INDIVIDUAL.",
+      "mnemonics": [
+        "Quien otorga VVA en Andalucía (Art. 4 Ley 5/2003): Mayor de 18 años o Menor EMANCIPADO.",
+        "Límites de la VVA: No contraria a la Ley + No contraria a la Lex Artis. Prevalece SIEMPRE sobre la familia."
+      ],
+      "normativeRefs": [
+        "Ley 5/2003 Andalucía",
+        "Decreto 59/2012 Registro VVA",
+        "Ley 2/2010 Muerte Digna Andalucía"
+      ]
+    }
+  ],
+  "expressSummary": [
+    "Ley 41/2002: Titular del derecho a la información = EL PACIENTE (familiares solo si él lo permite expresa o tácitamente). Información verbal como regla general. Derecho a no ser informado (constancia documental, sin eximir de obtener consentimiento). Excepción médica objetiva: estado de necesidad terapéutica.",
+    "Consentimiento Informado (Art. 8): Verbal por regla general; POR ESCRITO en 3 supuestos -> 1) Intervención quirúrgica, 2) Procedimientos diagnósticos/terapéuticos invasores, 3) Procedimientos con riesgos notorios previsibles. Revocación libre y por escrito en cualquier momento.",
+    "Mayoría de edad sanitaria (Art. 9.4): 16 años cumplidos (o menor emancipado), salvo ensayos clínicos y reproducción humana asistida (18 años). Actuación sin consentimiento: riesgo salud pública (comunicar al juez en <=24 h si internamiento) o urgencia vital inmediata.",
+    "Historia Clínica (Arts. 14-19): Conservación mínima durante 5 años contados desde la fecha del alta de cada proceso asistencial. Acceso del paciente limitado por confidencialidad de terceros y reserva de anotaciones subjetivas profesionales.",
+    "Voluntad Vital Anticipada en Andalucía (Ley 5/2003 y D. 59/2012): Otorgable por mayores de 18 años y menores emancipados; inscripción en el Registro de VVA de Andalucía (integrado en Diraya, sin sistema de 3 testigos); prevalece SIEMPRE sobre familiares/representante y no se aplica si vulnera la ley o la lex artis.",
+    "Ley 2/2010 Muerte Digna Andalucía: Derecho a rechazar tratamiento, adecuación/limitación del esfuerzo terapéutico (evitar obstinación), sedación paliativa, acompañamiento y habitación individual en la agonía/proceso final."
+  ],
+  "examRadar": [
+    {
+      "questionPattern": "Plazo mínimo de conservación de la Historia Clínica y titularidad de la información (Ley 41/2002)",
+      "whatTribunalAsks": "¿Durante cuánto tiempo como mínimo deben conservar los centros sanitarios la documentación clínica y desde qué momento se computa?",
+      "classicTrap": "Poner '15 años desde el nacimiento', '5 años desde la apertura de la historia' o '10 años desde el fallecimiento'.",
+      "goldenAnswer": "Como mínimo cinco años contados desde la fecha del alta de cada proceso asistencial (Art. 17.1 Ley 41/2002). Y el titular de la información es siempre el paciente (Art. 5.1).",
+      "frequencyTag": "Pregunta fija en casi todas las convocatorias SAS"
+    },
+    {
+      "questionPattern": "Prevalencia y requisitos de la Voluntad Vital Anticipada en Andalucía (Ley 5/2003)",
+      "whatTribunalAsks": "Si un paciente inconsciente tiene inscrita su Voluntad Vital Anticipada en el Registro de Andalucía rechazando soporte vital, pero sus hijos presentes exigen aplicarlo, ¿qué prevalece?",
+      "classicTrap": "Contestar que prevalece la decisión de los familiares directos o del cónyuge presente.",
+      "goldenAnswer": "Prevalece SIEMPRE la declaración de Voluntad Vital Anticipada inscrita por el paciente sobre la opinión e indicaciones de familiares, allegados o representantes (Art. 7 Ley 5/2003), siempre que no sea contraria al ordenamiento jurídico ni a la lex artis.",
+      "frequencyTag": "Frecuencia muy alta"
+    }
+  ],
+  "comparisonTables": [
+    {
+      "title": "Reglas Rápidas de la Ley 41/2002 y Ley 5/2003 para Examen SAS",
+      "headers": [
+        "Institución Jurídico-Sanitaria",
+        "Regla General",
+        "Excepción / Cifra Clave de Examen"
+      ],
+      "rows": [
+        [
+          "Información asistencial (Art. 4-5)",
+          "VERBAL · Titular: EL PACIENTE",
+          "Familia solo si paciente permite · Excepción: Necesidad terapéutica"
+        ],
+        [
+          "Consentimiento Informado (Art. 8)",
+          "VERBAL por regla general",
+          "ESCRITO en: 1) Cirugía, 2) Invasores, 3) Riesgo notorio · Revocación: ESCRITA"
+        ],
+        [
+          "Mayoría de edad sanitaria (Art. 9)",
+          "16 AÑOS cumplidos (o emancipado)",
+          "18 años en: Ensayos clínicos y Reproducción humana asistida"
+        ],
+        [
+          "Conservación Historia Clínica (Art. 17)",
+          "Mínimo 5 AÑOS",
+          "Contados desde la FECHA DEL ALTA de cada proceso asistencial"
+        ],
+        [
+          "Voluntad Vital Anticipada (Ley 5/2003)",
+          "Inscripción en Registro VVA Andalucía",
+          "Mayores 18 años o emancipados · Prevalece SIEMPRE sobre la familia"
+        ]
+      ]
+    }
+  ],
+  "mindMap": {
+    "id": "mm-t09",
+    "label": "Tema 9: Ley 41/2002 Autonomía y Ley 5/2003 Voluntad Vital",
+    "detail": "Consentimiento · Historia Clínica · Muerte Digna Ley 2/2010",
+    "children": [
+      {
+        "id": "mm-t09-1",
+        "label": "Información y Consentimiento",
+        "detail": "Titular = Paciente · Regla verbal · Escrito: cirugía/invasor/riesgo · Mayoría 16 años"
+      },
+      {
+        "id": "mm-t09-2",
+        "label": "Historia Clínica",
+        "detail": "Conservar mín. 5 años desde el alta · Sin acceso a datos terceros ni notas subjetivas"
+      },
+      {
+        "id": "mm-t09-3",
+        "label": "VVA (Ley 5/2003) y Ley 2/2010",
+        "detail": ">=18a o emancipado · Registro VVA Diraya · Prevalece sobre familia · Habitación individual"
+      }
+    ]
+  },
+  "visualThinkingType": "autonomia_paciente"
+}

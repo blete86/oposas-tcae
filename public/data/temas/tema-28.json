@@ -1,0 +1,151 @@
+{
+  "id": 28,
+  "code": "T28",
+  "title": "Cuidados del TCAE en embarazo, parto, puerperio, recién nacido (Test de Apgar, cribado), lactancia y planificación",
+  "block": "especifico",
+  "version": "1.1.0",
+  "lastReviewed": "2026-12-10",
+  "status": "validado",
+  "sources": [
+    "Proceso Asistencial Integrado Embarazo, Parto y Puerperio del Servicio Andaluz de Salud (Proyecto de Humanización de la Atención Perinatal en Andalucía)",
+    "Programa de Cribado Neonatal de Enfermedades Endocrino-Metabólicas de Andalucía (Prueba del talón e Hipoacusia)",
+    "Guía de Lactancia Materna OMS / IHAN / SSPA"
+  ],
+  "objectives": [
+    "Dominar las 3 etapas clínicas del parto (1.ª Dilatación, 2.ª Expulsivo, 3.ª Alumbramiento placentario) y la evolución fisiológica de los loquios en el puerperio (rubra -> serosa -> alba).",
+    "Calcular e interpretar sin fallo el Test de Apgar al minuto 1 y minuto 5 (5 parámetros de 0 a 2 puntos = 0 a 10 pts), conocer la somatometría normal del recién nacido a término (37-42 semanas, 2.500-4.000 g, 48-52 cm, PC 33-35 cm), las profilaxis inmediatas (Vitamina K antihemorrágica + pomada oftálmica eritromicina), el cuidado seco del cordón umbilical y el cribado neonatal del talón (entre las 36-48 y 72 horas de vida).",
+    "Conocer la composición diferencial de la leche materna (calostro -> transición -> madura), los beneficios de la lactancia materna exclusiva hasta los 6 meses y la clasificación de métodos anticonceptivos."
+  ],
+  "sections": [
+    {
+      "id": "T28-EP1",
+      "title": "T28-EP1: Embarazo (Regla de Naegele), Las 3 Fases del Parto y Cuidados del Puerperio (Loquios)",
+      "contentHtml": "<h4>1. Gestación Normal y Regla de Naegele</h4><ul><li>Una gestación humana normal dura ~<strong>40 semanas (280 días)</strong> desde la Fecha de Última Regla (FUR), considerándose <strong>a término entre las 37 y 42 semanas</strong> (&lt;37 semanas = pretérmino/prematuro; &gt;42 semanas = postérmino).</li><li><strong>Regla de Naegele (Cálculo Fecha Probable de Parto — FPP):</strong> $\\text{FPP} = \\text{Primer día de FUR} + 7\\text{ días} - 3\\text{ meses} (+ 1\\text{ año})$. Suplementación preventiva universal periconcepcional: <strong>Ácido fólico (Vitamina B9) + Yodo</strong>. (En 3.er trimestre, evitar decúbito supino plano prolongado en la embarazada para prevenir el <em>síndrome de hipotensión supina</em> por compresión de la vena cava inferior -> preferir <strong>decúbito lateral izquierdo</strong>).</li></ul><h4>2. Las 3 Fases o Períodos del Parto Eutócico (¡Orden exacto!)</h4><ol><li><strong>1.ª Fase — Borramiento y Dilatación cervical:</strong> Desde el inicio de contracciones uterinas regulares efectivas hasta alcanzar la <strong>dilatación completa del cuello uterino (10 cm)</strong> (dividida en fase latente y fase activa a partir de ~4-5 cm).</li><li><strong>2.ª Fase — Período Expulsivo:</strong> Desde la dilatación completa (10 cm) hasta la <strong>salida total del feto al exterior</strong>, promoviendo el <strong>contacto piel con piel inmediato e ininterrumpido</strong> madre-recién nacido al menos durante las primeras 2 horas y el pinzamiento tardío del cordón (&gt;1 min).</li><li><strong>3.ª Fase — Alumbramiento:</strong> Desde el nacimiento del bebé hasta la <strong>expulsión completa de la placenta y las membranas ovulares</strong> (~5-30 min), vigilando estrechamente la contracción uterina («globo de seguridad de Pinard») para prevenir la hemorragia postparto por atonía uterina.</li></ol><h4>3. Puerperio (Cuarentena: ~6 semanas / 40 días) y Evolución de los Loquios</h4><ul><li><strong>Involución uterina y signos de alarma:</strong> Vigilancia de constantes (fiebre puerperal &ge;38 °C), globo uterino firme, micción espontánea precoz y cuidado del periné/episiotomía (lavar siempre de delante hacia atrás y mantener seco).</li><li><strong>Evolución cronológica de los LOQUIOS (exudado uterino puerperal; nunca deben oler fétidos):</strong><ol><li><strong>Loquios Rojos (<em>Lochia rubra</em>):</strong> Primeros <strong>1 a 3-4 días</strong> (hemáticos rojos).</li><li><strong>Loquios Serosos / Rosados (<em>Lochia serosa</em>):</strong> Días <strong>4 a 10</strong> (marronáceos/rosados serohemáticos).</li><li><strong>Loquios Blancos (<em>Lochia alba</em>):</strong> Desde el <strong>día 10-12 hasta las 3-6 semanas</strong> (blanquecino-amarillentos leucocitarios).</li></ol></li></ul>",
+      "keyTrap": "TRES CLÁSICOS OBSTÉTRICOS EN EL SAS: 1) El 'Alumbramiento' NO es el nacimiento del niño (ese es el expulsivo), sino la 3.ª fase de expulsión de la PLACENTA y membranas. 2) En embarazada avanzada mareada, colocar siempre en DECÚBITO LATERAL IZQUIERDO (descomprime la vena cava inferior). 3) Orden de los loquios: Rubra (rojos 1-3d) -> Serosa (rosados 4-10d) -> Alba (blancos >10d); si huelen mal/fétidos con fiebre indican endometritis puerperal.",
+      "mnemonics": [
+        "3 Fases Parto: 1.º Dilatación (hasta 10 cm) -> 2.º Expulsivo (sale bebé) -> 3.º Alumbramiento (sale PLACENTA).",
+        "Loquios: Rubra (Rojos) -> Serosa -> Alba (Blancos). Embarazada = Lateral Izquierdo."
+      ],
+      "normativeRefs": [
+        "PAI Embarazo, Parto y Puerperio SSPA"
+      ]
+    },
+    {
+      "id": "T28-EP2",
+      "title": "T28-EP2: Atención al Recién Nacido: Test de Apgar (1' y 5'), Profilaxis, Somatometría y Cordón Umbilical",
+      "contentHtml": "<h4>1. Test de APGAR (Virginia Apgar — Valoración de vitalidad neonatal al Minuto 1 y Minuto 5)</h4><p>Evalúa la adaptación cardiorrespiratoria extrauterina al <strong>1.er minuto</strong> (orienta necesidad de reanimación inmediata) y a los <strong>5 minutos</strong> (valor pronóstico). Consta de <strong>5 parámetros puntuados de 0, 1 o 2 puntos -> Rango de 0 a 10 puntos (¡Memorizar!)</strong>:</p><ul><li><strong>A — Apariencia / Color de la piel:</strong> <strong>0</strong> = Azul o pálido todo el cuerpo | <strong>1</strong> = Cuerpo rosado y extremidades azules (<em>acrocianosis</em>) | <strong>2</strong> = Totalmente rosado.</li><li><strong>P — Pulso / Frecuencia Cardíaca:</strong> <strong>0</strong> = Ausente | <strong>1</strong> = <strong>&lt; 100 lpm</strong> | <strong>2</strong> = <strong>&ge; 100 lpm</strong>.</li><li><strong>G — Gesto / Irritabilidad refleja (mueca/estímulo):</strong> <strong>0</strong> = Sin respuesta | <strong>1</strong> = Mueca débil | <strong>2</strong> = Llanto vigoroso, tos o estornudo.</li><li><strong>A — Actividad / Tono muscular:</strong> <strong>0</strong> = Flácido | <strong>1</strong> = Alguna flexión de extremidades | <strong>2</strong> = Movimientos activos en flexión.</li><li><strong>R — Respiración / Esfuerzo respiratorio:</strong> <strong>0</strong> = Ausente | <strong>1</strong> = Lenta, irregular, llanto débil | <strong>2</strong> = Buena, llanto fuerte.</li></ul><p><em>Interpretación Apgar:</em> <strong>7 a 10 puntos = Normal / Buena adaptación</strong> | <strong>4 a 6 puntos = Depresión moderada</strong> | <strong>0 a 3 puntos = Depresión neonatal grave</strong>.</p><h4>2. Somatometría, Profilaxis Inmediatas y Cuidado del Cordón Umbilical</h4><ul><li><strong>Valores normales del RN a término:</strong> Peso <strong>2.500 - 4.000 g</strong> (media ~3.300 g; pierde fisiológicamente hasta un <strong>7 %-10 % de su peso en los primeros días</strong> recuperándolo hacia el día 10-14); Talla <strong>48 - 52 cm</strong> (~50 cm); Perímetro Cefálico <strong>33 - 35/36 cm</strong> (mayor que el perímetro torácico ~31-33 cm); FC <strong>120-160 lpm</strong>; FR <strong>30-60 rpm</strong>.</li><li><strong>Primera deposición y orina:</strong> Primeras heces = <strong>MECONIO</strong> (negro-verdoso viscoso estéril expulsado en las primeras 24-48 h; su retraso obliga a descartar tapón meconial, Hirschsprung o fibrosis quística). La piel viene recubierta del unto sebáceo protector blanquecino (<strong>vérnix caseosa</strong>, que NO debe frotarse ni retirarse agresivamente al nacer porque protege frente a hipotermia e infecciones).</li><li><strong>Doble Profilaxis Neonatal Universal:</strong> 1) <strong>Vitamina K intramuscular</strong> (1 mg IM en cara anterolateral del muslo/vasto externo) para prevenir la <strong>enfermedad hemorrágica del recién nacido</strong>; y 2) <strong>Profilaxis ocular de Credé</strong> (pomada oftálmica antibiótica de eritromicina o tetraciclina) para prevenir la <strong>conjuntivitis gonocócica/clamidial neonatal</strong>. Identificación inequívoca madre-hijo antes de salir jamás de paritorio.</li><li><strong>Cuidado actual del Cordón Umbilical (Cura Seca OMS / SAS):</strong> El cordón normal tiene <strong>3 vasos: 2 ARTERIAS y 1 VENA</strong> (regla «AVA»). Hoy la evidencia en países con parto hospitalario higiénico recomienda la <strong>cura en seco</strong>: lavar únicamente con <strong>agua tibia y jabón neutro</strong>, secar perfectamente con gasa estéril y mantener limpio, seco y fuera del roce húmedo del pañal hasta su caída espontánea (~5-15 días). <strong>¡PROHIBIDOS los antisépticos yodados (povidona yodada)!</strong> porque bloquean el tiroides del bebé y falsean la prueba del talón (solo en ambientes de riesgo infeccioso se pauta clorhexidina acuosa).</li><li><strong>Prevención de la Muerte Súbita del Lactante (SMSL):</strong> Dormir <strong>SIEMPRE BOCA ARRIBA (decúbito supino)</strong> sobre colchón firme, sin almohadas/peluches sueltos, sin sobrecalentar y ambiente libre de humo de tabaco.</li></ul>",
+      "tcaeRole": "En maternidad y neonatos el TCAE protege la pérdida de calor neonatal al nacer (secado suave respetando la vérnix caseosa + gorrito + contacto piel con piel), vigila la eliminación del primer meconio y primera diuresis en <24-48 h, enseña a la familia la cura limpia y seca del cordón sin povidona yodada y coloca siempre al bebé en decúbito supino para dormir.",
+      "keyTrap": "CUATRO CLÁSICOS DE NEONATOLOGÍA EN EL SAS: 1) Vasos del cordón umbilical = 2 ARTERIAS y 1 VENA ('AVA': mucha gente responde al revés). 2) En el Test de Apgar NO se mide la temperatura ni la tensión arterial: mide Color, Frecuencia cardíaca (corte 100 lpm), Reflejos, Tono muscular y Respiración (0-10 pts; 7-10 normal). 3) Prohibido usar Betadine/povidona yodada en el cordón umbilical o piel del RN (altera la prueba del talón de hipotiroidismo). 4) Posición para dormir previniendo muerte súbita del lactante = DECÚBITO SUPINO (boca arriba).",
+      "mnemonics": [
+        "APGAR (0 a 10 pts; 7-10 normal): A-pariencia (color), P-ulso (< o >=100), G-esto (reflejos), A-ctividad (tono), R-espiración.",
+        "Cordón umbilical = 'A-V-A' (2 Arterias y 1 Vena) + Cura SECA (agua y jabón, CERO yodo). Dormir = SUPINO (boca arriba)."
+      ],
+      "normativeRefs": [
+        "Proyecto Humanización Atención Perinatal en Andalucía"
+      ]
+    },
+    {
+      "id": "T28-EP3",
+      "title": "T28-EP3: Cribado Neonatal (Prueba del Talón e Hipoacusia), Lactancia Materna y Planificación Familiar",
+      "contentHtml": "<h4>1. Cribado Neonatal Universal en Andalucía («Prueba del Talón» e Hipoacusia)</h4><ul><li><strong>Cribado Endocrino-Metabólico («Prueba del Talón» en papel de filtro Whatman):</strong><ul><li><em>¿Cuándo se extrae en Andalucía?</em> Muestra única de sangre capilar tomada en la <strong>cara lateral externa o interna de la planta del talón</strong> (nunca en el centro posterior del calcáneo por riesgo de osteomielitis) <strong>entre las 36-48 y las 72 horas de vida</strong> (idealmente a las <strong>48 horas</strong> antes del alta maternal, tras haber iniciado alimentación).</li><li><em>¿Qué detecta?</em> Más de 30 metabolopatías congénitas en Andalucía (ampliación de cartera SSPA), destacando las clásicas: <strong>Hipotiroidismo congénito, Fenilcetonuria, Fibrosis Quística, Hiperplasia suprarrenal congénita, Anemia falciforme, Déficit de acil-CoA deshidrogenasa (MCADD) y Acidemias orgánicas</strong>.</li></ul></li><li><strong>Cribado Universal de Hipoacusia Neonatal:</strong> Realizado antes del alta hospitalaria mediante <strong>Otoemisiones Acústicas (OEA)</strong> y/o Potenciales Evocados Auditivos de Tronco Cerebral Automatizados (PEATC-A).</li></ul><h4>2. Lactancia Materna (OMS / IHAN / SSPA) vs Artificial</h4><ul><li><strong>Recomendación OMS:</strong> <strong>Lactancia materna EXCLUSIVA a demanda durante los primeros 6 meses</strong> de vida (sin agua, sueros ni infusiones adicionales) y complementada con otros alimentos hasta los 2 años o más.</li><li><strong>Las 3 Fases de la Leche Materna (¡Diferencias de examen!):</strong><ol><li><strong>Calostro (primeros 3 - 5 días postparto):</strong> Líquido amarillento espeso de escaso volumen pero <strong>mucho más rico en PROTEÍNAS, minerales, vitaminas liposolubles (A, E) e Inmunoglobulinas (especialmente IgA secretora)</strong> y con <strong>menos grasa y lactosa</strong> que la leche madura («primera vacuna» del RN que además facilita la expulsión del meconio).</li><li><strong>Leche de Transición (días 5 a 10-15):</strong> Aumenta volumen, lactosa y grasas.</li><li><strong>Leche Madura (a partir de los 15 días):</strong> Más rica en <strong>grasas y lactosa</strong> (energética) y menor concentración proteica que el calostro.</li></ol></li><li><strong>Lactancia artificial (biberón):</strong> Fórmulas de inicio (Tipo 1: 0-6 meses) y continuación (Tipo 2: &gt;6 meses). Regla exacta de reconstitución: <strong>1 cacito raso por cada 30 ml de agua</strong> (poniendo siempre primero el agua en el biberón y luego el polvo, nunca concentrar añadiendo cacitos extra porque provoca deshidratación hipernatrémica).</li></ul><h4>3. Planificación Familiar y Reproducción Asistida</h4><p>Métodos <em>naturales</em> (Ogino, Billings moco cervical, temperatura basal), de <em>barrera</em> (preservativo masculino y femenino: <strong>únicos que previenen a la vez embarazo e Infecciones de Transmisión Sexual —ITS—</strong>; diafragma), <em>hormonales</em> (anovulatorios combinados, gestágenos, implante subdérmico, anillo, parche), <em>DIU</em> (cobre o hormonal levonorgestrel) y <em>quirúrgicos definitivos</em> (ligadura tubárica / salpingectomía y vasectomía —que exige espermiograma de control a los ~3 meses para confirmar azoospermia—).</p>",
+      "keyTrap": "TRES PREGUNTAS ESTRELLA DE LACTANCIA Y CRIBADO: 1) El CALOSTRO (días 1-4) tiene MÁS PROTEÍNAS y MÁS IgA secretora (inmunidad) y MENOS grasa/lactosa que la leche madura. 2) La prueba del talón se pincha en las zonas LATERALES del talón (nunca en el centro del hueso calcáneo) idealmente entre las 36-48 y 72 horas de vida. 3) El ÚNICO método anticonceptivo que protege frente a ITS (VIH, gonococo, sífilis, clamidia) es el método de BARRERA (preservativo).",
+      "mnemonics": [
+        "Calostro (días 1-4) = 'Súper Proteico + Súper IgA' (menos grasa/lactosa que la madura). OMS = Exclusiva 6 meses a demanda.",
+        "Prueba del Talón Andalucía = Caras LATERALES del talón a las 48-72 horas de vida."
+      ],
+      "normativeRefs": [
+        "Programa Cribado Neonatal Andalucía",
+        "Guía Lactancia Materna SSPA"
+      ]
+    }
+  ],
+  "expressSummary": [
+    "Embarazo y Parto: A término 37-42 semanas (Regla Naegele: FUR + 7 días - 3 meses). Decúbito lateral izquierdo en 3.er trimestre. 3 fases del parto: 1.ª Dilatación (hasta 10 cm), 2.ª Expulsivo (nacimiento bebé + piel con piel), 3.ª Alumbramiento (expulsión de la PLACENTA). Loquios: Rubra (rojos 1-3d) -> Serosa (4-10d) -> Alba (blancos >10d).",
+    "Test de Apgar (al minuto 1 y 5): 5 ítems de 0 a 2 pts (Color, FC < o >=100, Reflejos, Tono, Respiración) -> 7-10 normal, 4-6 depresión moderada, 0-3 grave.",
+    "Recién Nacido: Peso 2.500-4.000 g (pérdida fisiológica inicial 7-10 %), talla ~50 cm, PC 33-35 cm. Meconio <24-48 h. No frotar vérnix caseosa. Profilaxis: Vitamina K IM (antihemorrágica) + pomada eritromicina ocular. Cordón umbilical = 2 ARTERIAS y 1 VENA ('AVA'), cura limpia y seca con agua y jabón (PROHIBIDA povidona yodada). Dormir boca arriba (supino).",
+    "Cribado neonatal Andalucía: Prueba del talón (caras laterales, entre 36-48 y 72 h de vida: hipotiroidismo, fenilcetonuria, fibrosis quística y >30 metabolopatías) + Otoemisiones acústicas (hipoacusia).",
+    "Lactancia materna: Exclusiva a demanda 6 meses. Calostro (1-4 días) = más proteínas e IgA secretora y menos grasas/lactosa que la leche madura. Biberón: 1 cacito raso por cada 30 ml de agua. Preservativo = único método que previene ITS."
+  ],
+  "examRadar": [
+    {
+      "questionPattern": "Parámetros del Test de Apgar, vasos del cordón umbilical y composición del Calostro",
+      "whatTribunalAsks": "¿Cuántos vasos sanguíneos tiene el cordón umbilical normal, qué parámetros mide el Test de Apgar y qué caracteriza al calostro frente a la leche madura?",
+      "classicTrap": "Decir que el cordón tiene 2 venas y 1 arteria, meter la temperatura en el Apgar, o decir que el calostro tiene más grasa que la leche madura.",
+      "goldenAnswer": "El cordón tiene 2 ARTERIAS y 1 VENA (AVA). El Apgar mide 5 signos (Color, FC, Reflejos, Tono y Respiración, de 0 a 10 pts al 1' y 5'). El calostro tiene MÁS proteínas, minerales e IgA secretora y MENOS grasa y lactosa que la leche madura.",
+      "frequencyTag": "Cae de forma constante en oposiciones TCAE SAS"
+    },
+    {
+      "questionPattern": "Zona anatómica, momento de la Prueba del Talón y prohibición del yodo en neonatos",
+      "whatTribunalAsks": "¿Dónde se realiza la punción capilar de la prueba del talón, a qué horas de vida y por qué está contraindicada la povidona yodada en el recién nacido?",
+      "classicTrap": "Puncionar la zona central posterior del talón nada más cortar el cordón en el minuto 1 y desinfectar con povidona yodada.",
+      "goldenAnswer": "Se puncionan las caras LATERALES de la planta del talón (evitando osteomielitis del calcáneo) entre las 36-48 y 72 horas de vida. La povidona yodada se absorbe por la piel neonatal alterando el tiroides y falseando el cribado de hipotiroidismo congénito.",
+      "frequencyTag": "Frecuencia muy alta"
+    }
+  ],
+  "comparisonTables": [
+    {
+      "title": "Puntuación Exacta del Test de APGAR (Minuto 1 y Minuto 5)",
+      "headers": [
+        "Signo Evaluado",
+        "0 Puntos",
+        "1 Punto",
+        "2 Puntos"
+      ],
+      "rows": [
+        [
+          "Apariencia (Color)",
+          "Cianosis generalizada o palidez",
+          "Cuerpo rosado, manos/pies azules (acrocianosis)",
+          "Completamente rosado"
+        ],
+        [
+          "Pulso (Frecuencia Cardíaca)",
+          "Ausente (0)",
+          "Menor de 100 lpm",
+          "Mayor o igual a 100 lpm"
+        ],
+        [
+          "Gesto (Irritabilidad refleja)",
+          "Sin respuesta",
+          "Mueca / gesto débil",
+          "Llanto vigoroso, tos o estornudo"
+        ],
+        [
+          "Actividad (Tono muscular)",
+          "Flacidez total",
+          "Cierta flexión de extremidades",
+          "Movimientos activos en flexión"
+        ],
+        [
+          "Respiración (Esfuerzo)",
+          "Ausente",
+          "Lenta, irregular, llanto débil",
+          "Buena, llanto fuerte"
+        ]
+      ]
+    }
+  ],
+  "mindMap": {
+    "id": "mm-t28",
+    "label": "Tema 28: Embarazo, Parto, Recién Nacido y Lactancia",
+    "detail": "Apgar 0-10 · Cordón AVA · Talón 48-72h · Calostro IgA",
+    "children": [
+      {
+        "id": "mm-t28-1",
+        "label": "Parto y Puerperio",
+        "detail": "1.Dilatación(10cm) -> 2.Expulsivo -> 3.Alumbramiento(placenta) · Loquios: Rubra->Serosa->Alba"
+      },
+      {
+        "id": "mm-t28-2",
+        "label": "Recién Nacido y Apgar",
+        "detail": "Apgar 7-10 normal · Vit.K + Eritromicina · Cordón 2 Arterias 1 Vena (cura seca, NO yodo) · Dormir supino"
+      },
+      {
+        "id": "mm-t28-3",
+        "label": "Cribado y Lactancia",
+        "detail": "Talón lateral 48-72h + OEA · Exclusiva 6m · Calostro (+Proteínas +IgA -Grasa) · Biberón 1 cacito/30ml"
+      }
+    ]
+  },
+  "visualThinkingType": "materno_apgar_paliativos"
+}

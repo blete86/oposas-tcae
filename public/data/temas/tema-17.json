@@ -1,0 +1,141 @@
+{
+  "id": 17,
+  "code": "T17",
+  "title": "Higiene hospitalaria: limpieza, desinfección, antisépticos, clasificación de Spaulding y Central de Esterilización",
+  "block": "especifico",
+  "version": "1.1.0",
+  "lastReviewed": "2026-12-10",
+  "status": "validado",
+  "sources": [
+    "Estándares de la Central de Esterilización del SNS / SSPA",
+    "Clasificación de Spaulding y Normas UNE-EN ISO 11140 (indicadores químicos) y 11138 (indicadores biológicos)"
+  ],
+  "objectives": [
+    "Dominar la limpieza previa obligatoria (agua fría/templada <40 ºC + detergente enzimático, ultrasonidos y termodesinfección a 90-93 ºC).",
+    "Aplicar la Clasificación de Spaulding (crítico, semicrítico, no crítico) y reglas de antisépticos (clorhexidina, alcohol 70º, povidona).",
+    "Memorizar métodos físicos/químicos de esterilización, Test de Bowie-Dick y esporas biológicas exactas por método."
+  ],
+  "sections": [
+    {
+      "id": "T17-EP1",
+      "title": "T17-EP1: Limpieza y Descontaminación Previa del Material Sanitario",
+      "contentHtml": "<p><strong>Regla absoluta:</strong> No existe desinfección ni esterilización eficaz sin limpieza previa que elimine la materia orgánica/biofilm.</p><ul><li><strong>Lavado manual:</strong> Desmontar/abrir pinzas y sumergir inicialmente en <strong>agua fría o tibia (&lt; 40 °C)</strong> con <strong>detergente enzimático</strong> (el agua caliente coagula las proteínas de la sangre fijándolas al acero). Cepillar sumergido con cerdas blandas no metálicas, aclarar con agua desmineralizada, <strong>secar exhaustivamente</strong> y lubricar solo con aceite hidrosoluble permeable al vapor (jamás vaselina).</li><li><strong>Ultrasonidos (cavitación 20-40 kHz):</strong> Instrumental abierto y sumergido; prohibido en ópticas, espejos, gomas elásticas y motores.</li><li><strong>Lavadora termodesinfectadora:</strong> Prelavado frío -> lavado enzimático -> <strong>termodesinfección térmica a 90 °C - 93 °C</strong> (5-10 min) -> secado.</li></ul>",
+      "keyTrap": "Usar agua caliente (>45 ºC) al inicio sobre sangre coagula proteínas; usar vaselina impermeabiliza la bacteria e impide esterilizar.",
+      "mnemonics": [
+        "Sangre reciente = Agua FRÍA/TIBIA (<40 ºC) + Enzimático + Secado total."
+      ],
+      "normativeRefs": [
+        "Guía Central de Esterilización SNS"
+      ]
+    },
+    {
+      "id": "T17-EP2",
+      "title": "T17-EP2: Clasificación de Spaulding, Niveles de Desinfección y Antisépticos",
+      "contentHtml": "<ul><li><strong>Clasificación de Spaulding:</strong><ol><li><strong>CRÍTICO</strong> (tejido/cavidad estéril o sistema vascular: bisturí, agujas, catéteres, sondas urinarias, implantes, laparoscopio) -> <strong>Esterilización</strong>.</li><li><strong>SEMICRÍTICO</strong> (mucosas íntegras o piel no intacta: gastroscopio, colonoscopio, broncoscopio, laringoscopio, espéculo) -> Mínimo <strong>Desinfección de Alto Nivel (DAN)</strong> (OPA, ácido peracético, glutaraldehído 2 %).</li><li><strong>NO CRÍTICO</strong> (piel intacta: fonendoscopio, manguito TA, cuña, termómetro axilar) -> <strong>Desinfección de Bajo o Intermedio Nivel</strong> (hipoclorito, alcohol 70º, amonios).</li></ol></li><li><strong>Antisépticos (tejidos vivos):</strong><ul><li><strong>Clorhexidina:</strong> De elección en el SAS (rápida 15-30 s, efecto residual 6 h, no se inactiva apenas por sangre). <strong>Ototóxica</strong> en oído medio perforado y <strong>mancha de marrón indeleble la lencería si se lava con lejía</strong>.</li><li><strong>Alcohol 70º:</strong> Más bactericida que el de 96º (el agua retrasa la evaporación y permite penetrar al interior bacteriano sin coagular solo la cápsula externa).</li><li><strong>Povidona yodada:</strong> Se inactiva con sangre/pus y está <strong>contraindicada en neonatos, embarazadas y lactancia</strong> (altera tiroides / prueba del talón).</li></ul></li></ul>",
+      "keyTrap": "Endoscopio digestivo / broncoscopio / pala laringoscopio = SEMICRÍTICO (DAN). Ropa con clorhexidina + lejía = mancha marrón.",
+      "mnemonics": [
+        "Spaulding: Estéril/Vascular = Crítico | Mucosa = Semicrítico (DAN) | Piel sana = No crítico."
+      ],
+      "normativeRefs": [
+        "Clasificación de Spaulding",
+        "Guía Antisépticos SSPA"
+      ]
+    },
+    {
+      "id": "T17-EP3",
+      "title": "T17-EP3: Central de Esterilización, Métodos y Controles (Bowie-Dick y Esporas Biológicas)",
+      "contentHtml": "<ul><li><strong>Flujo unidireccional:</strong> Zona Sucia (presión negativa) -> Zona Limpia -> Zona Estéril (<strong>presión positiva</strong>, HEPA, 18-22 °C, humedad 35-55 %, estantes a 20-25 cm del suelo y 40-45 cm del techo). Paquete húmedo, roto o caído al suelo = <strong>NO estéril</strong>.</li><li><strong>Métodos Físicos:</strong> <strong>Autoclave de vapor</strong> (elección hospitalaria: <strong>121 °C / 15-20 min</strong> o <strong>134 °C / 3-7 min</strong>; ciclo especial priones: <strong>134 °C durante 18 min</strong>). Calor seco Poupinel (160 °C/120m o 170 °C/60m). Radiación Gamma (industrial desechables).</li><li><strong>Métodos Químicos (Baja T.ª termosensibles):</strong><ul><li><strong>Gas Plasma / Vapor de Peróxido de Hidrógeno ($H_2O_2$, 45-55 °C, ~28-75 min):</strong> Atóxico, <strong>SIN aireación</strong>. <strong>¡PROHIBIDA LA CELULOSA!</strong> (papel, gasas, algodón, lino) y líquidos; empaquetar en Tyvek®/polipropileno.</li><li><strong>Óxido de Etileno (37-55 °C):</strong> Tóxico, mutagénico e inflamable -> exige <strong>aireación obligatoria de 8-12 horas</strong>.</li></ul></li><li><strong>Controles de Esterilización:</strong><ol><li><em>Físicos:</em> Gráficas de presión, tiempo y temperatura.</li><li><em>Químicos:</em> Externos Clase 1 (solo paso por máquina), <strong>Test de Bowie-Dick (Clase 2: diario a primera hora con autoclave de prevacío VACÍO para comprobar extracción de aire/vacío y penetración de vapor)</strong> e Internos (Clases 4-6).</li><li><em>Biológicos (esporas — únicos que certifican muerte microbiana real):</em> <strong><em>Geobacillus stearothermophilus</em></strong> (Autoclave de Vapor, Peróxido de Hidrógeno y Formaldehído) y <strong><em>Bacillus atrophaeus / subtilis</em></strong> (Óxido de Etileno y Calor Seco Poupinel).</li></ol></li></ul>",
+      "tcaeRole": "Ejecutar cada mañana el Test de Bowie-Dick en cámara vacía en autoclaves de prevacío, vigilar que ningún textil o papel entre al esterilizador de Peróxido de Hidrógeno y registrar controles biológicos de todo lote con implantes.",
+      "keyTrap": "1) Bowie-Dick es químico Clase 2 en cámara vacía (comprueba vacío/burbujas de aire, NO lleva esporas). 2) Vapor y Peróxido = Geobacillus stearothermophilus; Óxido de Etileno y Poupinel = Bacillus atrophaeus (subtilis). 3) Plasma de Peróxido = prohibida celulosa.",
+      "mnemonics": [
+        "Vapor/Peróxido ('Steam') = STEAROTHERMOPHILUS | OE/Poupinel = ATROPHAEUS (subtilis)."
+      ],
+      "normativeRefs": [
+        "UNE-EN ISO 11140 y 11138"
+      ]
+    }
+  ],
+  "expressSummary": [
+    "Limpieza previa obligatoria: agua fría/tibia (<40 ºC) + detergente enzimático + secado completo.",
+    "Spaulding: Crítico (vascular/tejido estéril -> Esterilización), Semicrítico (mucosas, ej. endoscopio -> DAN), No crítico (piel intacta -> DBN/DNI).",
+    "Clorhexidina: elección SAS, residual 6 h, ototóxica en oído medio y mancha marrón con lejía. Alcohol 70º > 96º. Povidona prohibida en neonatos.",
+    "Autoclave vapor: 121 ºC (15-20m) o 134 ºC (3-7m; priones 18m). Peróxido de Hidrógeno (45-55 ºC): sin aireación, PROHIBIDA celulosa (usar Tyvek®). Óxido Etileno: tóxico, aireación 8-12 h.",
+    "Bowie-Dick: control químico Clase 2 diario en autoclave vacío (verifica vacío/ausencia de aire). Biológicos: Geobacillus stearothermophilus (Vapor y Peróxido) vs Bacillus atrophaeus/subtilis (OE y Poupinel)."
+  ],
+  "examRadar": [
+    {
+      "questionPattern": "Esporas biológicas por método y Test de Bowie-Dick",
+      "whatTribunalAsks": "¿Qué espora controla el autoclave de vapor y qué verifica el test de Bowie-Dick?",
+      "classicTrap": "Asignar B. subtilis al vapor o decir que Bowie-Dick es un control biológico.",
+      "goldenAnswer": "Autoclave de vapor y Peróxido usan Geobacillus stearothermophilus (OE y Poupinel usan Bacillus atrophaeus/subtilis). Bowie-Dick es un control químico Clase 2 diario en cámara vacía que comprueba la extracción de aire.",
+      "frequencyTag": "Pregunta fija en exámenes TCAE"
+    },
+    {
+      "questionPattern": "Material incompatible con Gas Plasma de Peróxido de Hidrógeno",
+      "whatTribunalAsks": "¿Qué envoltorio o material está contraindicado en el esterilizador de peróxido de hidrógeno?",
+      "classicTrap": "Marcar Tyvek o polipropileno.",
+      "goldenAnswer": "La celulosa y sus derivados (papel, algodón, gasas, lino) y líquidos, porque absorben el peróxido y anulan el ciclo.",
+      "frequencyTag": "Frecuencia muy alta"
+    }
+  ],
+  "comparisonTables": [
+    {
+      "title": "Métodos de Esterilización y Controles Biológicos",
+      "headers": [
+        "Método",
+        "Temperatura",
+        "Espora Biológica",
+        "Clave de Examen"
+      ],
+      "rows": [
+        [
+          "Autoclave Vapor",
+          "121 ºC (15-20m) / 134 ºC (3-7m)",
+          "Geobacillus stearothermophilus",
+          "Elección hospitalaria · Bowie-Dick diario · Priones 134 ºC 18m"
+        ],
+        [
+          "Plasma Peróxido H2O2",
+          "45 - 55 ºC",
+          "Geobacillus stearothermophilus",
+          "Termosensibles · SIN aireación · PROHIBIDA celulosa"
+        ],
+        [
+          "Óxido de Etileno",
+          "37 - 55 ºC",
+          "Bacillus atrophaeus (subtilis)",
+          "Tóxico/cancerígeno · Aireación obligatoria 8-12 h"
+        ],
+        [
+          "Poupinel (Calor seco)",
+          "160 ºC (120m) / 170 ºC (60m)",
+          "Bacillus atrophaeus (subtilis)",
+          "Aceites/polvos/vidrio · Desafila instrumental"
+        ]
+      ]
+    }
+  ],
+  "mindMap": {
+    "id": "mm-t17",
+    "label": "Tema 17: Limpieza, Spaulding y Esterilización",
+    "detail": "Central unidireccional · Bowie-Dick · Esporas",
+    "children": [
+      {
+        "id": "mm-t17-1",
+        "label": "Limpieza y Spaulding",
+        "detail": "Agua <40 ºC enzimático · Crítico (Esteril.) / Semicrítico (DAN) / No crítico"
+      },
+      {
+        "id": "mm-t17-2",
+        "label": "Vapor vs Baja Temperatura",
+        "detail": "Vapor 121/134 ºC · Peróxido H2O2 (sin celulosa, sin aireación) · OE (aireación 8-12h)"
+      },
+      {
+        "id": "mm-t17-3",
+        "label": "Controles",
+        "detail": "Bowie-Dick (químico vacío) · G. stearothermophilus (Vapor/H2O2) · B. atrophaeus (OE/Poupinel)"
+      }
+    ]
+  },
+  "visualThinkingType": "esterilizacion_spaulding"
+}
