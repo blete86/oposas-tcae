@@ -20,7 +20,7 @@ import {
 } from 'lucide-react';
 import { CATALOG_29_TOPICS } from '../data/catalog29';
 import { loadTopicData } from '../services/topicLoader';
-import { TopicFullData, HighlightColor } from '../types/domain';
+import { TopicFullData, HighlightColor, EpigraphHighlight } from '../types/domain';
 import { db } from '../db/database';
 import { InteractiveMindMap } from '../components/InteractiveMindMap';
 import { VisualThinkingCanvas } from '../components/VisualThinkingCanvas';
@@ -49,14 +49,14 @@ export const SyllabusPage: React.FC = () => {
   const [toastMsg, setToastMsg] = useState('');
 
   const attempts = useLiveQuery(() => db.examAttempts.toArray(), []) || [];
-  const highlights =
-    useLiveQuery(
+  const highlights: EpigraphHighlight[] =
+    useLiveQuery<EpigraphHighlight[]>(
       () =>
         selectedTopicId
           ? db.highlights.where('topicId').equals(selectedTopicId).toArray()
-          : Promise.resolve([]),
+          : Promise.resolve<EpigraphHighlight[]>([]),
       [selectedTopicId]
-    ) || [];
+    ) ?? [];
   const progressList = useLiveQuery(() => db.topicProgress.toArray(), []) || [];
 
   // Map failures per epigraph & topic for Heatmap alerts inside the reader
